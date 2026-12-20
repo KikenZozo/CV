@@ -3,97 +3,98 @@
 <head>
 <meta charset="utf-8">
 <title>Enzo Bouarab, CV</title>
-<meta name="description" content="Enzo Bouarab, développeur web et technicien systèmes et réseaux dans le Var. Son parcours en cinq étoiles, en français, anglais et japonais.">
+<meta name="description" content="Enzo Bouarab, développeur web et technicien systèmes et réseaux dans le Var. Son parcours en cinq actes et cinq étoiles, en français, anglais et japonais.">
 <meta name="author" content="Enzo Bouarab">
 <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
-<meta name="theme-color" content="#14202f"><meta name="color-scheme" content="dark">
+<meta name="theme-color" content="#0a1634"><meta name="color-scheme" content="dark">
 <link rel="canonical" href="https://kikenzozo.github.io/CV/">
 <meta property="og:type" content="profile"><meta property="og:locale" content="fr_FR"><meta property="og:url" content="https://kikenzozo.github.io/CV/"><meta property="og:title" content="Enzo Bouarab, CV"><meta property="og:description" content="Développeur web et technicien systèmes et réseaux dans le Var."><meta property="og:image" content="https://kikenzozo.github.io/CV/images/apercu.jpg"><meta property="og:image:width" content="1200"><meta property="og:image:height" content="630"><meta name="twitter:card" content="summary_large_image">
 <link rel="icon" href="images/favicon.svg" type="image/svg+xml"><link rel="icon" href="images/favicon-32x32.png" sizes="32x32" type="image/png"><link rel="apple-touch-icon" href="images/apple-touch-icon.png"><link rel="manifest" href="site.webmanifest">
 <link rel="preconnect" href="https://fonts.googleapis.com"><link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
 <link href="https://fonts.googleapis.com/css2?family=Shippori+Mincho:wght@400;500;600&family=Zen+Kaku+Gothic+New:wght@400;500;700&display=swap" rel="stylesheet">
+<link rel="preload" as="image" href="images/fleurs.webp">
 <script type="application/ld+json">{"@context":"https://schema.org","@type":"Person","name":"Enzo Bouarab","jobTitle":"Développeur web, technicien systèmes et réseaux","url":"https://kikenzozo.github.io/CV/","email":"mailto:Bouarab.Enzo@proton.me","address":{"@type":"PostalAddress","addressRegion":"Var","addressCountry":"FR"},"knowsLanguage":["fr","en","ja"]}</script>
 <style>
-:root{--nuit:#14202f;--blanc:#f4f2ec;--doux:#c9d2de;--lampe:#ffbf6b;--m:clamp(18px,4.4vw,84px);--s:"Shippori Mincho","Yu Mincho",Georgia,serif;--t:"Zen Kaku Gothic New","Yu Gothic",system-ui,sans-serif}
+:root{--nuit:#0a1634;--blanc:#f6f8ff;--doux:#cdd9f3;--rose:#ffb3dc;--m:clamp(18px,4.4vw,84px);--s:"Shippori Mincho","Yu Mincho",Georgia,serif;--t:"Zen Kaku Gothic New","Yu Gothic",system-ui,sans-serif}
 *{box-sizing:border-box;min-width:0}
 html{background:var(--nuit);color:var(--blanc);-webkit-text-size-adjust:100%}
 body{margin:0;font:400 18px/1.6 var(--t);overflow-x:clip}
-h1,h2,p,dl,dd,ul{margin:0;padding:0}
-h1,h2,.an{font-family:var(--s);font-weight:400;letter-spacing:-.035em;line-height:1}
+h1,h2,h3,p,dl,dd,ul{margin:0;padding:0}
+h1,h2{font-family:var(--s);font-weight:400;letter-spacing:-.035em;line-height:1;text-wrap:balance}
 a{color:inherit;text-underline-offset:.25em;text-decoration-thickness:1px}
 button{font:inherit;color:inherit;background:none;border:0;padding:0;cursor:pointer}
-:focus-visible{outline:2px solid var(--lampe);outline-offset:5px}
+:focus-visible{outline:2px solid var(--rose);outline-offset:5px}
 .saut{position:fixed;left:-999px}.saut:focus{left:12px;top:12px;z-index:20;background:var(--blanc);color:var(--nuit);padding:12px}
 #ciel,#fil{position:fixed;inset:0;width:100%;height:100vh;height:100lvh;pointer-events:none}
-#ciel{background:linear-gradient(#111b2b,#1d2c40 62%,#33465a)}
+#ciel{background:#0a1634 url(images/decor.webp) 50% 100%/cover}
 #fil{z-index:1;stroke:#fff;stroke-width:1;fill:none;opacity:0}
-#sol{position:fixed;bottom:0;left:50%;width:max(100vw,calc(50svh*3.95));max-width:1920px;transform:translateX(-50%);pointer-events:none;will-change:translate}
-#sol img{display:block;width:100%;height:auto}
-@media(min-width:1921px){#sol{-webkit-mask:linear-gradient(90deg,transparent,#000 12%,#000 88%,transparent);mask:linear-gradient(90deg,transparent,#000 12%,#000 88%,transparent)}}
 .eti{position:fixed;left:0;top:0;z-index:4;text-align:left;line-height:1.25;padding:10px;font-size:15px;color:var(--doux);opacity:0;visibility:hidden;white-space:nowrap}
-.eti b{display:block;font:500 23px/1.1 var(--s);color:#fff;letter-spacing:-.02em}
-.eti:hover b{color:var(--lampe)}
+.eti b{display:block;font:500 26px/1.1 var(--s);color:#fff;letter-spacing:-.02em}
+.eti:hover b{color:var(--rose)}
 .h{position:fixed;inset:0 0 auto;z-index:10;display:flex;justify-content:space-between;align-items:center;gap:16px;padding:14px var(--m);font-size:16px}
-/* voile léger pour lire le menu devant un soleil */
-.h::before{content:"";position:absolute;z-index:-1;inset:0 0 -34px;background:linear-gradient(#0c1420b3,#0c142000);opacity:0;transition:opacity .4s}.parti .h::before{opacity:1}
+.h::before{content:"";position:absolute;z-index:-1;inset:0 0 -34px;background:linear-gradient(#081230a6,#08123000);opacity:.6}
 .h a,.h button{min-height:44px;display:inline-flex;align-items:center;text-decoration:none;white-space:nowrap}
 .h a:hover,.h button:hover{text-decoration:underline}
 .h div{display:flex;gap:clamp(12px,1.7vw,28px);align-items:center}
 .h .nom{font:500 21px var(--s);letter-spacing:-.02em;opacity:0;visibility:hidden;transition:opacity .4s}.parti .h .nom{opacity:1;visibility:visible}
-.langues button{opacity:.75}.langues [aria-pressed=true]{opacity:1;text-decoration:underline}
-#mvt:not([hidden]){border:1px solid #ffffff73;padding:0 14px;min-height:40px}#mvt[hidden]{display:none}
-main{position:relative;z-index:3}
+.langues button{opacity:.8}.langues [aria-pressed=true]{opacity:1;text-decoration:underline}
+#mvt:not([hidden]){border:1px solid #ffffff8c;padding:0 14px;min-height:40px}#mvt[hidden]{display:none}
+main{position:relative;z-index:3;text-shadow:0 0 22px #08123080}
 section{position:relative}
 .vue{position:sticky;top:0;min-height:100svh;padding:88px var(--m) 8svh;display:flex;flex-direction:column;justify-content:center}
-#accueil{height:130svh}
-#accueil .vue{justify-content:flex-start;padding-top:clamp(84px,14svh,170px)}
-h1{font-size:min(12.2vw,25svh);letter-spacing:-.055em;line-height:.95;white-space:nowrap;margin-left:-.04em}
-#accueil p{font-size:clamp(18px,1.6vw,25px);line-height:1.45;max-width:34em;text-wrap:balance;margin-top:clamp(12px,2svh,26px)}
-#cassiopee,#savoir{height:150svh;margin-top:30svh}
+.sur{font:500 clamp(18px,1.5vw,24px)/1.3 var(--s)}
+#prologue{height:130svh}
+#prologue .vue{justify-content:flex-start;padding-top:clamp(78px,11svh,140px)}
+h1{font-size:min(12.6vw,25svh);letter-spacing:-.055em;line-height:.98;white-space:nowrap;margin-left:-.04em}
+#prologue .role{font-size:clamp(18px,1.6vw,25px);line-height:1.45;margin-top:clamp(8px,1.4svh,18px)}
+#rideau{height:150svh;margin-top:40svh}#rideau .vue{justify-content:center;padding-bottom:30svh;align-items:center;text-align:center}
+#rideau h2{font-size:min(9.6vw,20svh);letter-spacing:-.05em}#rideau p{font-size:clamp(18px,1.5vw,24px);margin-top:20px;max-width:34em;text-wrap:balance}
+#cassiopee,#savoir{height:150svh;margin-top:60svh}
 #cassiopee .vue>*{max-width:min(31vw,560px)}
-h2{font-size:clamp(38px,4.6vw,86px);text-wrap:balance}
+h2{font-size:clamp(38px,4.6vw,86px)}
 #cassiopee p{margin-top:26px}
-.etape{height:155svh;margin-top:45svh}
-.etape .vue{width:min(50vw,820px);padding-right:0}
-.etape.d .vue{margin-left:auto;padding:88px var(--m) 8svh 0;width:min(46vw,780px)}
-.an{font-size:clamp(84px,12.5vw,236px);letter-spacing:-.065em;line-height:.84;margin-left:-.04em;white-space:nowrap}
-.an small{font-size:.36em;letter-spacing:-.03em;margin-left:.35em}
-.etape h2{font-size:clamp(28px,2.9vw,54px);line-height:1.08;margin-top:.7em;letter-spacing:-.03em}
-.etape .lieu{font-weight:700;margin:.9em 0 .5em;color:#fff}
-.etape p:not(.an){max-width:32em}
-.etape .astre{margin-top:2em;padding-top:1em;border-top:1px solid #ffffff59;font-size:16px;color:var(--doux)}
-.b{display:inline-flex;align-items:center;min-height:50px;padding:0 24px;background:var(--blanc);color:var(--nuit);font-weight:700;text-decoration:none}
-.b:hover{background:var(--lampe)}.b.v{background:#14202fb3;color:#fff;box-shadow:inset 0 0 0 1px #ffffff8c}.b.v:hover{background:#fff;color:var(--nuit)}
-.etape .b{margin-top:26px;align-self:flex-start}
+.etape{height:165svh;margin-top:50svh}
+.etape .vue{width:min(49vw,840px);padding-right:0}
+.etape.d h2{font-size:min(8.6vw,21svh,168px)}
+.etape.d .vue{margin-left:auto;padding:88px var(--m) 8svh 0;width:min(46vw,800px)}
+.etape h2{font-size:min(10.4vw,24svh,200px);letter-spacing:-.06em;line-height:1.04;margin:0 0 0 -.04em;white-space:nowrap;color:var(--c)}
+.fiche{display:grid;grid-template-columns:auto minmax(0,1fr);gap:4px clamp(18px,2.2vw,40px);margin-top:clamp(18px,3.6svh,44px);padding-top:clamp(14px,2.2svh,24px);border-top:1px solid #ffffff66}
+.an{font:500 clamp(26px,2.4vw,44px)/1.05 var(--s);letter-spacing:-.04em}.an small{display:block;font-size:.55em;letter-spacing:-.01em;margin-top:.25em}
+h3{font-size:clamp(18px,1.35vw,23px);font-weight:700;line-height:1.35}
+.fiche .b{margin-top:16px}
+.astre{font-size:16px;color:var(--doux);margin-top:clamp(12px,2.4svh,28px)}
+.b{display:inline-flex;align-items:center;min-height:50px;padding:0 24px;background:var(--blanc);color:#0d2350;font-weight:700;text-decoration:none;text-shadow:none}
+.b:hover{background:var(--rose)}.b.v{background:#0d2350c7;color:#fff;box-shadow:inset 0 0 0 1px #ffffffa6}.b.v:hover{background:#fff;color:#0d2350}
 #savoir .vue>*{max-width:min(43vw,820px)}
-#savoir dl{margin-top:clamp(18px,3.4svh,42px);border-top:1px solid #ffffff59}
-#savoir dl div{display:grid;grid-template-columns:minmax(0,.8fr) minmax(0,2.2fr);gap:6px 24px;padding:clamp(8px,1.5svh,17px) 0;border-bottom:1px solid #ffffff2e;line-height:1.45}
+#savoir dl{margin-top:clamp(14px,2.8svh,34px);border-top:1px solid #ffffff66}
+#savoir dl div{display:grid;grid-template-columns:minmax(0,.8fr) minmax(0,2.2fr);gap:6px 24px;padding:clamp(7px,1.35svh,15px) 0;border-bottom:1px solid #ffffff33;line-height:1.45}
 dt{font:500 21px/1.3 var(--s)}
-#contact{min-height:100svh;margin-top:70svh;padding:clamp(80px,12svh,140px) var(--m) 0;display:flex;flex-direction:column;background:linear-gradient(#0c142000 86%,#0c1420d9)}
-#contact h2{font-size:min(8.6vw,17svh);letter-spacing:-.05em}
-.qui{display:grid;grid-template-columns:auto auto minmax(0,1fr);gap:20px 40px;align-items:center;margin-top:clamp(18px,3.4svh,40px)}
-.qui img{width:clamp(84px,14svh,150px);height:auto;display:block}
+#contact{min-height:100svh;margin-top:90svh;padding:clamp(74px,10.5svh,124px) var(--m) 0;display:flex;flex-direction:column;text-shadow:0 0 20px #0b2a6b99}
+#contact h2{font-size:min(9vw,17svh);letter-spacing:-.05em}
+.qui{display:grid;grid-template-columns:auto auto minmax(0,1fr);gap:18px 40px;align-items:center;margin-top:clamp(12px,2.2svh,28px)}
+.qui img{width:clamp(80px,12.5svh,140px);height:auto;display:block}
 .qui ul{list-style:none;font:500 clamp(21px,2.1vw,36px)/1.35 var(--s);letter-spacing:-.02em;overflow-wrap:anywhere}
-.qui p{max-width:28em;font-size:17px;line-height:1.5}
-.bs{display:flex;flex-wrap:wrap;gap:12px;margin-top:clamp(16px,3svh,30px)}
-footer{margin-top:auto;padding:24px 0;display:flex;flex-wrap:wrap;gap:4px 26px;justify-content:space-between;font-size:15px;color:#dfe5ec}
-:lang(ja) h1{letter-spacing:-.055em}:lang(ja) h2,:lang(ja) .an small{letter-spacing:0}:lang(ja) h2{line-height:1.3;word-break:auto-phrase}:lang(ja) #contact h2{font-size:min(8vw,13svh);letter-spacing:0}
+.qui p{max-width:27em;font-size:17px;line-height:1.5;font-weight:500}
+.bs{display:flex;flex-wrap:wrap;gap:12px;margin-top:clamp(12px,2.2svh,26px)}
+footer{margin:auto calc(var(--m)*-1) 0;padding:13px var(--m);display:flex;flex-wrap:wrap;gap:4px 26px;justify-content:space-between;font-size:15px;color:#fff;background:#0d2c6b;text-shadow:none}
+:lang(ja) h1{letter-spacing:-.055em}:lang(ja) h2{letter-spacing:0;word-break:auto-phrase}:lang(ja) .etape h2{letter-spacing:-.05em}:lang(ja) #cassiopee h2{line-height:1.3}:lang(ja) #rideau h2,:lang(ja) #contact h2{font-size:min(9vw,15svh);letter-spacing:0}
+@media(max-width:1180px){#savoir .vue>*{max-width:39vw}#savoir dl div{grid-template-columns:minmax(0,1fr);gap:0}}
 @media(max-width:860px){
  body{font-size:17px}
- #sol{width:calc(44svh*3.95);transform:translateX(-39%)}
  .h{padding:8px var(--m);font-size:15px}.h .nom{font-size:18px}
- h1{white-space:normal;font-size:min(24vw,17svh);line-height:.86}
- .vue,.etape.d .vue,.etape .vue{width:auto;margin:0;padding:72px var(--m) max(26px,4svh);justify-content:flex-end}
- #accueil .vue{padding-top:82px}
- .etape .vue,.etape.d .vue,#cassiopee .vue{background:linear-gradient(#101a2800 46%,#101a28b8 72%)}#savoir .vue{background:linear-gradient(#101a2800 50svh,#101a28b8 72svh 92%,#101a2800)}
+ h1{white-space:normal;font-size:min(24vw,17svh);line-height:.88}
+ .vue,.etape.d .vue,.etape .vue{width:auto;margin:0;padding:72px var(--m) max(24px,3.6svh);justify-content:flex-end}
+ #prologue .vue{padding-top:74px}
+ #rideau h2{font-size:17vw}#rideau .vue{padding-bottom:12svh}
  #cassiopee .vue>*,#savoir .vue>*{max-width:none}
- .an{font-size:min(25vw,15svh);text-shadow:0 0 22px #101a28,0 0 5px #101a2899}.etape h2{font-size:29px;margin-top:.5em}.etape .lieu{margin:.5em 0 .3em}.etape p{line-height:1.5}.etape .astre{margin-top:1.1em;padding-top:.7em;font-size:15px}.etape .b{margin-top:16px}
+ .etape h2,.etape.d h2{font-size:min(21vw,13svh)}.etape.d h2{font-size:min(17.4vw,12svh)}.fiche{margin-top:16px;padding-top:14px}.an{font-size:27px}
+ .etape .vue,.etape.d .vue,#cassiopee .vue{background:linear-gradient(#08123000 44%,#081230a6 70%)}#savoir .vue{background:linear-gradient(#08123000 50svh,#081230a6 72svh 92%,#08123000)}
  #cassiopee p{margin-top:14px}
- #savoir{height:auto;margin-top:60svh}#savoir .vue{position:relative;padding-top:63svh}
+ #savoir{height:auto}#savoir .vue{position:relative;padding-top:63svh}
  #savoir dl div{grid-template-columns:minmax(0,1fr);gap:0}
- .eti{font-size:13px}.eti b{font-size:19px}
- #contact{padding-top:76px}#contact h2{font-size:15vw}
- .qui{grid-template-columns:auto minmax(0,1fr);gap:14px 16px}.qui img{width:76px}.qui ul{font-size:min(20px,5vw)}.qui p{grid-column:1/-1}
+ .eti{font-size:13px}.eti b{font-size:21px}
+ #contact{padding-top:70px}#contact h2{font-size:14.4vw}
+ .qui{grid-template-columns:auto minmax(0,1fr);gap:12px 16px}.qui img{width:72px}.qui ul{font-size:min(20px,5vw)}.qui p{grid-column:1/-1;font-size:16px}
  footer{font-size:14px;gap:0 18px}
 }
 @media(max-width:420px){.h .nom{display:none}.h>div{width:100%;justify-content:space-between}}
@@ -103,25 +104,25 @@ footer{margin-top:auto;padding:24px 0;display:flex;flex-wrap:wrap;gap:4px 26px;j
 <a class="saut" href="#cassiopee" data-t="saut">Aller au parcours</a>
 <canvas id="ciel" aria-hidden="true"></canvas>
 <svg id="fil" aria-hidden="true"><path/></svg>
-<picture id="sol"><source media="(max-width:860px)" srcset="images/observatoire-tel.webp"><img src="images/observatoire.webp" width="1920" height="486" alt="" fetchpriority="high"></picture>
 <div id="etis"></div>
-<header class="h"><a class="nom" href="#accueil">Enzo Bouarab</a><div><button type="button" id="mvt" hidden data-t="mvt">Activer les animations</button><div class="langues" role="group" aria-label="Langue"><button type="button" data-l="fr" lang="fr" aria-pressed="true">FR</button><button type="button" data-l="en" lang="en" aria-pressed="false">EN</button><button type="button" data-l="ja" lang="ja" aria-pressed="false">日本語</button></div><a href="#contact" data-t="contact">Contact</a></div></header>
+<header class="h"><a class="nom" href="#prologue">Enzo Bouarab</a><div><button type="button" id="mvt" hidden data-t="mvt">Activer les animations</button><div class="langues" role="group" aria-label="Langue"><button type="button" data-l="fr" lang="fr" aria-pressed="true">FR</button><button type="button" data-l="en" lang="en" aria-pressed="false">EN</button><button type="button" data-l="ja" lang="ja" aria-pressed="false">日本語</button></div><a href="#contact" data-t="contact">Contact</a></div></header>
 <main>
-<section id="accueil"><div class="vue"><h1>Enzo Bouarab</h1><p data-t="role">Développeur web, technicien systèmes et réseaux. Dans le Var.</p></div></section>
-<section id="cassiopee"><div class="vue"><h2 data-t="c1">Cinq étoiles, cinq étapes</h2><p data-t="c2">Cassiopée, vue du Var le 20 décembre à 19 h, vers le nord et très haut. Chaque étoile est une étape de mon parcours.</p></div></section>
-<section class="etape" id="e1"><div class="vue"><p class="an">2019</p><h2 data-t="a1">Bac technologique STI2D</h2><p class="lieu" data-t="b1">Lycée Jean-Perrin</p><p data-t="d1">Sciences et technologies de l'industrie et du développement durable. Mes premiers systèmes techniques.</p><p class="astre" data-t="s1">Caph, à 55 années-lumière. Environ 6 800 °C en surface.</p></div></section>
-<section class="etape d" id="e2"><div class="vue"><p class="an">2022<small data-t="j2">à 2023</small></p><h2 data-t="a2">Employé polyvalent</h2><p class="lieu" data-t="b2">MSGEAR, sport automobile</p><p data-t="d2">Un poste polyvalent dans une entreprise du sport automobile.</p><p class="astre" data-t="s2">Schedar, à 228 années-lumière. Une géante orange, environ 4 300 °C.</p></div></section>
-<section class="etape" id="e3"><div class="vue"><p class="an">2026</p><h2 data-t="a3">Technicien supérieur systèmes et réseaux</h2><p class="lieu" data-t="b3">MODE 83, Draguignan</p><p data-t="d3">Titre professionnel de niveau 5 (bac+2), fin de formation en décembre 2026. Systèmes, réseaux, sécurité et maintenance.</p><p class="astre" data-t="s3">Gamma Cassiopeiae, à 550 années-lumière. Elle tourne si vite qu'un disque de gaz l'entoure.</p></div></section>
-<section class="etape d" id="e4"><div class="vue"><p class="an">2026<small data-t="j3">août</small></p><h2 data-t="a4">Stage technicien systèmes et réseaux</h2><p class="lieu" data-t="b4">XEFI, Aubagne</p><p data-t="d4">Huit semaines chez un prestataire de services informatiques pour les entreprises, du 31 août au 23 octobre.</p><p class="astre" data-t="s4">Ruchbah, à 99 années-lumière. Blanche, environ 7 700 °C.</p></div></section>
-<section class="etape" id="e5"><div class="vue"><p class="an">2026<small data-t="j5">décembre</small></p><h2 data-t="a5">Développeur web indépendant</h2><p class="lieu" data-t="b5">Var</p><p data-t="d5">Des sites pour les artisans et les commerces, en ligne en 3 jours.</p><a class="b" href="https://kikenzozo.github.io/" data-t="pf">Voir le portfolio</a><p class="astre" data-t="s5">Segin, à 410 années-lumière environ. Bleue, environ 15 000 °C.</p></div></section>
-<section id="savoir"><div class="vue"><h2 data-t="k0">Ce que je sais faire</h2><dl>
+<section id="prologue"><div class="vue"><p class="sur" data-t="piece">Pièce en cinq actes</p><h1>Enzo Bouarab</h1><p class="role" data-t="role">Développeur web, technicien systèmes et réseaux. Dans le Var.</p></div></section>
+<section id="rideau"><div class="vue"><h2 data-t="r1">Le rideau se lève</h2><p data-t="r2">Une nuit d'hiver, une aurore s'ouvre sur le champ de fleurs. Derrière elle, Cassiopée.</p></div></section>
+<section id="cassiopee"><div class="vue"><h2 data-t="c1">Cinq étoiles, cinq actes</h2><p data-t="c2">Une étoile par étape de mon parcours.</p></div></section>
+<section class="etape" id="e1" style="--c:#ffe0a3"><div class="vue"><p class="sur" data-t="n1">Acte I</p><h2>Caph</h2><div class="fiche"><p class="an">2019</p><div><h3 data-t="a1">Bac technologique STI2D</h3><p data-t="b1">Lycée Jean-Perrin</p><p data-t="d1">Sciences et technologies de l'industrie et du développement durable.</p></div></div><p class="astre" data-t="s1">À 55 années-lumière. Environ 6 800 °C en surface.</p></div></section>
+<section class="etape d" id="e2" style="--c:#ffb199"><div class="vue"><p class="sur" data-t="n2">Acte II</p><h2>Schedar</h2><div class="fiche"><p class="an">2022<small data-t="j2">à 2023</small></p><div><h3 data-t="a2">Employé polyvalent</h3><p data-t="b2">MSGEAR, sport automobile</p></div></div><p class="astre" data-t="s2">À 228 années-lumière. Une géante orange, environ 4 300 °C.</p></div></section>
+<section class="etape" id="e3" style="--c:#bcd6ff"><div class="vue"><p class="sur" data-t="n3">Acte III</p><h2>Tsih</h2><div class="fiche"><p class="an">2026</p><div><h3 data-t="a3">Technicien supérieur systèmes et réseaux</h3><p data-t="b3">MODE 83, Draguignan</p><p data-t="d3">Titre professionnel de niveau 5 (bac+2), fin de formation en décembre 2026.</p></div></div><p class="astre" data-t="s3">À 550 années-lumière. Elle tourne si vite qu'un disque de gaz l'entoure.</p></div></section>
+<section class="etape d" id="e4" style="--c:#c4ffe9"><div class="vue"><p class="sur" data-t="n4">Acte IV</p><h2>Ruchbah</h2><div class="fiche"><p class="an">2026<small data-t="j4">août</small></p><div><h3 data-t="a4">Stage technicien systèmes et réseaux</h3><p data-t="b4">XEFI, Aubagne</p><p data-t="d4">Huit semaines chez un prestataire informatique pour les entreprises, du 31 août au 23 octobre.</p></div></div><p class="astre" data-t="s4">À 99 années-lumière. Blanche, environ 7 700 °C.</p></div></section>
+<section class="etape" id="e5" style="--c:#ecc6ff"><div class="vue"><p class="sur" data-t="n5">Acte V</p><h2>Segin</h2><div class="fiche"><p class="an">2026<small data-t="j5">décembre</small></p><div><h3 data-t="a5">Développeur web indépendant</h3><p data-t="d5">Des sites pour les artisans et les commerces, en ligne en 3 jours.</p><a class="b" href="https://kikenzozo.github.io/" data-t="pf">Voir le portfolio</a></div></div><p class="astre" data-t="s5">À 410 années-lumière environ. Bleue, environ 15 000 °C.</p></div></section>
+<section id="savoir"><div class="vue"><h2 data-t="k0">En coulisses</h2><dl>
 <div><dt data-t="k1">Web</dt><dd data-t="v1">HTML, CSS, JavaScript, WebGL. Hébergement, nom de domaine, mise en ligne.</dd></div>
 <div><dt data-t="k2">Systèmes</dt><dd data-t="v2">Windows Server, Linux, Active Directory, machines virtuelles, PowerShell, Bash.</dd></div>
 <div><dt data-t="k3">Réseaux</dt><dd data-t="v3">LAN, WAN, VLAN, TCP/IP, DNS, DHCP, VPN, Wi-Fi d'entreprise.</dd></div>
 <div><dt data-t="k4">Équipe</dt><dd data-t="v4">Encadrement, relation client, support aux utilisateurs.</dd></div>
 <div><dt data-t="k5">Langues</dt><dd data-t="v5">Français maternel, anglais courant, japonais niveau N2.</dd></div>
 <div><dt data-t="k6">Certifications</dt><dd data-t="v6">Google IT Support, Cisco IT Essentials. CompTIA A+ en préparation.</dd></div></dl></div></section>
-<section id="contact"><h2 data-t="t0">On en parle&nbsp;?</h2><div class="qui"><img src="images/portrait.webp" width="360" height="360" alt="Enzo Bouarab" loading="lazy"><ul><li><a href="tel:+33743555679">07 43 55 56 79</a></li><li><a href="mailto:Bouarab.Enzo@proton.me">Bouarab.Enzo@proton.me</a></li></ul><p data-t="t1">Pour un site, dès maintenant. Pour un poste en systèmes et réseaux en région PACA, dès fin décembre 2026. Permis B.</p></div><div class="bs"><a class="b" href="enzo-bouarab-cv.pdf" data-t="t2">CV en PDF</a><a class="b v" href="https://kikenzozo.github.io/" data-t="pf">Voir le portfolio</a></div><footer><span data-t="f1">Les positions des étoiles sont réelles, les distances entre elles sont rapprochées.</span><a href="https://kikenzozo.github.io/#legal" data-t="f2">Mentions légales</a></footer></section>
+<section id="contact"><h2 data-t="t0">Le jour se lève</h2><div class="qui"><img src="images/portrait.webp" width="360" height="360" alt="Enzo Bouarab" loading="lazy"><ul><li><a href="tel:+33743555679">07 43 55 56 79</a></li><li><a href="mailto:Bouarab.Enzo@proton.me">Bouarab.Enzo@proton.me</a></li></ul><p data-t="t1">Pour un site, dès maintenant. Pour un poste en systèmes et réseaux en région PACA, dès fin décembre 2026. Permis B.</p></div><div class="bs"><a class="b" href="enzo-bouarab-cv.pdf" data-t="t2">CV en PDF</a><a class="b v" href="https://kikenzozo.github.io/" data-t="pf">Voir le portfolio</a></div><footer><span data-t="f1">Cassiopée est placée comme on la voit du Var le 20 décembre à 19 h. Les distances sont rapprochées.</span><a href="https://kikenzozo.github.io/#legal" data-t="f2">Mentions légales</a></footer></section>
 </main>
 <script>
 {
@@ -130,11 +131,12 @@ const borne = (x, a = 0, b = 1) => Math.min(b, Math.max(a, x)), mix = (a, b, t) 
 let garde = {}; try { garde = {anim: localStorage.anim, langue: localStorage.langue}; } catch {}
 const ANIM = garde.anim === '1' || !matchMedia('(prefers-reduced-motion:reduce)').matches;
 if (!ANIM) { $('#mvt').hidden = false; $('#mvt').onclick = () => { try { localStorage.anim = '1'; } catch {} location.reload(); }; }
+const sections = ['#prologue', '#rideau', '#cassiopee', '#e1', '#e2', '#e3', '#e4', '#e5', '#savoir', '#contact'].map($), vues = sections.map(s => s.querySelector('.vue') || s);
 
 /* Langues : le français est dans la page */
 const T = {fr: {},
-en: {saut: 'Skip to my career', mvt: 'Turn on animations', contact: 'Contact', role: 'Web developer, systems and network technician. Based in the Var, southern France.', c1: 'Five stars, five steps', c2: 'Cassiopeia, seen from the Var on 20 December at 7 pm, facing north and very high up. Each star is a step in my career.', a1: 'Technological baccalaureate, STI2D', b1: 'Lycée Jean-Perrin', d1: 'Science and technology for industry and sustainable development. My first technical systems.', s1: 'Caph, 55 light years away. About 6,800 °C at the surface.', j2: 'to 2023', a2: 'General staff', b2: 'MSGEAR, motorsport', d2: 'A varied role in a motorsport company.', s2: 'Schedar, 228 light years away. An orange giant, about 4,300 °C.', j3: 'August', a3: 'Systems and network technician', b3: 'MODE 83, Draguignan', d3: 'Level 5 professional title (two years of higher education), ending in December 2026. Systems, networks, security and maintenance.', s3: 'Gamma Cassiopeiae, 550 light years away. It spins so fast that a disc of gas surrounds it.', a4: 'Placement, systems and network technician', b4: 'XEFI, Aubagne', d4: 'Eight weeks with an IT services provider for businesses, from 31 August to 23 October.', s4: 'Ruchbah, 99 light years away. White, about 7,700 °C.', j5: 'December', a5: 'Freelance web developer', b5: 'Var, France', d5: 'Websites for tradespeople and shops, online in 3 days.', pf: 'See the portfolio', s5: 'Segin, about 410 light years away. Blue, about 15,000 °C.', k0: 'What I can do', k1: 'Web', v1: 'HTML, CSS, JavaScript, WebGL. Hosting, domain names, launch.', k2: 'Systems', v2: 'Windows Server, Linux, Active Directory, virtual machines, PowerShell, Bash.', k3: 'Networks', v3: 'LAN, WAN, VLAN, TCP/IP, DNS, DHCP, VPN, business Wi-Fi.', k4: 'Team', v4: 'Team leadership, customer service, user support.', k5: 'Languages', v5: 'French (native), English (fluent), Japanese (N2).', k6: 'Certificates', v6: 'Google IT Support, Cisco IT Essentials. Preparing CompTIA A+.', t0: "Let's talk", t1: 'For a website, available now. For a systems and network job in the south of France, from the end of December 2026. Full driving licence.', t2: 'CV as PDF (French)', f1: 'Star positions are real, the distances between them are shortened.', f2: 'Legal notice'},
-ja: {saut: '経歴へ移動', mvt: 'アニメーションを有効にする', contact: '連絡先', role: 'Web開発者、システム・ネットワーク技術者。南フランス・ヴァール県。', c1: '五つの星、五つの歩み', c2: '12月20日19時、ヴァール県から見たカシオペヤ座。北の空、とても高い位置にあります。星のひとつひとつが、私の経歴の一歩です。', a1: '技術バカロレア（STI2D）', b1: 'ジャン・ペラン高校', d1: '産業技術と持続可能な開発を学び、初めて技術システムに触れました。', s1: 'カフ。55光年先、表面温度は約6,800℃。', j2: '〜2023', a2: '総合スタッフ', b2: 'MSGEAR（モータースポーツ）', d2: 'モータースポーツ関連の会社で、幅広い業務を担当しました。', s2: 'シェダル。228光年先、約4,300℃のオレンジ色の巨星。', j3: '8月', a3: 'システム・ネットワーク技術者', b3: 'MODE 83（ドラギニャン）', d3: '国家職業資格レベル5（高校卒業後2年相当）の課程を2026年12月に修了予定。システム、ネットワーク、セキュリティ、保守を学びました。', s3: 'カシオペヤ座ガンマ星。550光年先。自転がとても速く、ガスの円盤に囲まれています。', a4: 'システム・ネットワーク技術者の企業研修', b4: 'XEFI（オーバーニュ）', d4: '8月31日から10月23日までの8週間、企業向けITサービス会社で研修しました。', s4: 'ルクバー。99光年先、約7,700℃の白い星。', j5: '12月', a5: 'フリーランスWeb開発者', b5: 'フランス・ヴァール県', d5: '職人やお店のサイトを、3日で公開します。', pf: 'ポートフォリオを見る', s5: 'セギン。約410光年先、約15,000℃の青い星。', k0: 'できること', k1: 'Web', v1: 'HTML、CSS、JavaScript、WebGL。ホスティング、ドメイン、公開作業。', k2: 'システム', v2: 'Windows Server、Linux、Active Directory、仮想マシン、PowerShell、Bash。', k3: 'ネットワーク', v3: 'LAN、WAN、VLAN、TCP/IP、DNS、DHCP、VPN、企業向けWi-Fi。', k4: 'チーム', v4: 'チームの統率、接客、ユーザーサポート。', k5: '言語', v5: 'フランス語（母語）、英語（流暢）、日本語（N2）。', k6: '資格', v6: 'Google IT Support、Cisco IT Essentials。CompTIA A+は準備中。', t0: 'お話ししましょう', t1: 'Webサイトのご依頼は、今すぐ承ります。南フランスでのシステム・ネットワークの仕事は、2026年12月末から可能です。運転免許あり。', t2: '履歴書PDF（フランス語）', f1: '星の位置は実際のもの、星どうしの距離は縮めてあります。', f2: '法的表示'}};
+en: {saut: 'Skip to my career', mvt: 'Turn on animations', contact: 'Contact', piece: 'A play in five acts', role: 'Web developer, systems and network technician. Based in the Var, southern France.', r1: 'The curtain rises', r2: 'On a winter night, an aurora opens above the field. Behind it, Cassiopeia.', c1: 'Five stars, five acts', c2: 'One star for each step of my career.', n1: 'Act I', n2: 'Act II', n3: 'Act III', n4: 'Act IV', n5: 'Act V', a1: 'Technological baccalaureate, STI2D', b1: 'Lycée Jean-Perrin', d1: 'Science and technology for industry and sustainable development.', s1: '55 light years away. About 6,800 °C at the surface.', j2: 'to 2023', a2: 'General staff', b2: 'MSGEAR, motorsport', s2: '228 light years away. An orange giant, about 4,300 °C.', a3: 'Systems and network technician', b3: 'MODE 83, Draguignan', d3: 'Level 5 professional title (two years of higher education), ending in December 2026.', s3: '550 light years away. It spins so fast that a disc of gas surrounds it.', j4: 'August', a4: 'Placement, systems and network technician', b4: 'XEFI, Aubagne', d4: 'Eight weeks with an IT provider for businesses, from 31 August to 23 October.', s4: '99 light years away. White, about 7,700 °C.', j5: 'December', a5: 'Freelance web developer', d5: 'Websites for tradespeople and shops, online in 3 days.', pf: 'See the portfolio', s5: 'About 410 light years away. Blue, about 15,000 °C.', k0: 'Backstage', k1: 'Web', v1: 'HTML, CSS, JavaScript, WebGL. Hosting, domain names, launch.', k2: 'Systems', v2: 'Windows Server, Linux, Active Directory, virtual machines, PowerShell, Bash.', k3: 'Networks', v3: 'LAN, WAN, VLAN, TCP/IP, DNS, DHCP, VPN, business Wi-Fi.', k4: 'Team', v4: 'Team leadership, customer service, user support.', k5: 'Languages', v5: 'French (native), English (fluent), Japanese (N2).', k6: 'Certificates', v6: 'Google IT Support, Cisco IT Essentials. Preparing CompTIA A+.', t0: 'Day breaks', t1: 'For a website, available now. For a systems and network job in the south of France, from the end of December 2026. Full driving licence.', t2: 'CV as PDF (French)', f1: 'Cassiopeia is placed as seen from the Var on 20 December at 7 pm. Distances are shortened.', f2: 'Legal notice'},
+ja: {saut: '経歴へ移動', mvt: 'アニメーションを有効にする', contact: '連絡先', piece: '五幕の物語', role: 'Web開発者、システム・ネットワーク技術者。南フランス・ヴァール県。', r1: '幕が上がる', r2: '冬の夜、雪の花畑の上にオーロラが広がります。その向こうに、カシオペヤ座。', c1: '五つの星、五つの幕', c2: '星ひとつが、経歴のひとつの段階です。', n1: '第一幕', n2: '第二幕', n3: '第三幕', n4: '第四幕', n5: '第五幕', a1: '技術バカロレア（STI2D）', b1: 'ジャン・ペラン高校', d1: '産業技術と持続可能な開発を学びました。', s1: '55光年先、表面温度は約6,800℃。', j2: '〜2023', a2: '総合スタッフ', b2: 'MSGEAR（モータースポーツ）', s2: '228光年先、約4,300℃のオレンジ色の巨星。', a3: 'システム・ネットワーク技術者', b3: 'MODE 83（ドラギニャン）', d3: '国家職業資格レベル5（高校卒業後2年相当）の課程を、2026年12月に修了予定。', s3: '550光年先。自転がとても速く、ガスの円盤に囲まれています。', j4: '8月', a4: 'システム・ネットワーク技術者の企業研修', b4: 'XEFI（オーバーニュ）', d4: '企業向けITサービス会社で、8月31日から10月23日までの8週間。', s4: '99光年先、約7,700℃の白い星。', j5: '12月', a5: 'フリーランスWeb開発者', d5: '職人やお店のサイトを、3日で公開します。', pf: 'ポートフォリオを見る', s5: '約410光年先、約15,000℃の青い星。', k0: '舞台裏', k1: 'Web', v1: 'HTML、CSS、JavaScript、WebGL。ホスティング、ドメイン、公開作業。', k2: 'システム', v2: 'Windows Server、Linux、Active Directory、仮想マシン、PowerShell、Bash。', k3: 'ネットワーク', v3: 'LAN、WAN、VLAN、TCP/IP、DNS、DHCP、VPN、企業向けWi-Fi。', k4: 'チーム', v4: 'チームの統率、接客、ユーザーサポート。', k5: '言語', v5: 'フランス語（母語）、英語（流暢）、日本語（N2）。', k6: '資格', v6: 'Google IT Support、Cisco IT Essentials。CompTIA A+は準備中。', t0: '夜が明ける', t1: 'Webサイトのご依頼は、今すぐ承ります。南フランスでのシステム・ネットワークの仕事は、2026年12月末から可能です。運転免許あり。', t2: '履歴書PDF（フランス語）', f1: 'カシオペヤ座は、12月20日19時にヴァール県から見える向きに置いています。距離は縮めてあります。', f2: '法的表示'}};
 $$('[data-t]').forEach(e => { T.fr[e.dataset.t] = e.textContent; });
 const parle = l => {
   if (!T[l]) l = 'fr';
@@ -142,119 +144,203 @@ const parle = l => {
   $$('[data-l]').forEach(b => b.setAttribute('aria-pressed', b.dataset.l === l)); mesure();
 };
 
-/* Les cinq étoiles. x, y : position dans le ciel du Var le 20/12/2026 à 19 h (projection centrale, agrandie 8 fois) */
-const E = [{n: 'Bac STI2D', a: '2019', x: -.790, y: .434, z: 8, r: .5, c: [[.78, .42, .14], [1, .80, .50], [1, .97, .88]], m: 1},
- {n: 'MSGEAR', a: '2022', x: -.127, y: .624, z: 13, r: .62, c: [[.40, .07, .015], [.93, .33, .07], [1, .78, .42]], m: 1.08},
- {n: 'MODE 83', a: '2026', x: -.062, y: -.027, z: 19, r: .36, c: [[.22, .40, .84], [.62, .78, 1], [.96, .98, 1]], m: 1.1, disque: 1},
- {n: 'XEFI', a: '2026', x: .418, y: -.186, z: 25, r: .5, c: [[.36, .46, .70], [.74, .82, .96], [1, 1, 1]], m: .9},
- {n: 'Web', a: '2026', x: .561, y: -.846, z: 32, r: .52, c: [[.10, .22, .62], [.42, .62, 1], [.90, .95, 1]], m: .78}];
-E.forEach(e => { e.p = [e.x * e.z, e.y * e.z, e.z]; e.r *= .1; });
-let w, h, F, tel, sale = true, A = [], Z = [];
-/* Les neuf arrêts de la caméra : le sol, la constellation, cinq étoiles, la constellation, le sol */
+/* Les cinq étoiles. x, y : position dans le ciel du Var le 20/12/2026 à 19 h (projection centrale, agrandie 8 fois) */
+const E = [{n: 'Caph', a: '2019', x: -.790, y: .434, z: 8, r: .05, c: [[.80, .40, .10], [1, .78, .44], [1, .97, .86]], m: 1},
+ {n: 'Schedar', a: '2022', x: -.127, y: .624, z: 13, r: .05, c: [[.45, .04, .03], [1, .27, .12], [1, .74, .46]], m: 1.08},
+ {n: 'Tsih', a: '2026', x: -.062, y: -.027, z: 19, r: .05, c: [[.20, .32, .95], [.50, .72, 1], [.96, .98, 1]], m: 1.1},
+ {n: 'Ruchbah', a: '2026', x: .418, y: -.186, z: 25, r: .05, c: [[.14, .62, .52], [.62, 1, .86], [1, 1, 1]], m: .9},
+ {n: 'Segin', a: '2026', x: .561, y: -.846, z: 32, r: .05, c: [[.40, .12, .62], [.86, .50, 1], [1, .93, 1]], m: .78}];
+E.forEach((e, i) => { e.p = [e.x * e.z, e.y * e.z, e.z]; e.forme = i + 1; });
+let w, h, F, tel, sale = true, A = [], Z = [], T0 = 2.6;
+/* Les dix tableaux : prologue, rideau, constellation, cinq actes, coulisses, épilogue */
+const DER = 9, acte = i => i > 2 && i < 8, ciel = i => i === 2 || i === 8;
 const arret = i => {
-  if (i === 0 || i === 8) return {p: [0, 0, 0], tilt: 2.25, sx: 0, sy: 0, roll: 0};
-  if (i === 1 || i === 7) return {p: [0, 0, 0], tilt: 0, sx: tel ? .06 : i === 1 ? .17 : .27, sy: tel ? (i === 1 ? -.16 : -.2) : 0, roll: 0};
-  const e = E[i - 2], cote = i % 2 ? -1 : 1, H2 = h / 2 / F, L2 = w / 2 / F;
-  const taille = (tel ? Math.min(.74 * L2, .34 * H2) : .92 * H2) * e.r / .05, d = e.r / taille;
-  const ex = cote * (tel ? L2 * .3 : Math.max(L2 * .52, taille - L2 * .03)), ey = tel ? H2 * .58 : -H2 * .06;
-  return {p: [e.p[0] - ex * d, e.p[1] - ey * d, e.p[2] - d], d, cote, e, tilt: 0, sx: 0, sy: 0, roll: 0};
+  const o = {p: [0, 0, 0], tilt: 0, sx: 0, sy: 0, roll: 0, H: 3.4, zc: 5, jour: 0, aur: .62, ouv: 1};
+  if (i === 0) return {...o, tilt: T0, H: .95, zc: 0, aur: 1, ouv: 0};
+  if (i === 1) return {...o, tilt: T0 - (tel ? 1.15 : .74), H: 1.8, zc: 3, aur: 1.25, ouv: 0};
+  if (i === 9) return {...o, tilt: T0 - .16, H: 1.15, zc: 1, jour: 1, aur: 0};
+  if (ciel(i)) return {...o, sx: tel ? .06 : i === 2 ? .17 : .27, sy: tel ? (i === 2 ? -.16 : -.2) : 0};
+  const e = E[i - 3], cote = i % 2 ? 1 : -1, H2 = h / 2 / F, L2 = w / 2 / F, taille = tel ? Math.min(.40 * L2, .2 * H2) : .40 * H2, d = e.r / taille;
+  const ex = cote * L2 * (tel ? .12 : .5), ey = tel ? H2 * .56 : H2 * .02;
+  return {...o, p: [e.p[0] - ex * d, e.p[1] - ey * d, e.p[2] - d], d, cote, e, aur: .16};
 };
-const sections = ['#accueil', '#cassiopee', '#e1', '#e2', '#e3', '#e4', '#e5', '#savoir', '#contact'].map($), vues = sections.map(s => s.querySelector('.vue') || s);
 const mesure = () => {
-  w = innerWidth; h = $('#ciel').clientHeight || innerHeight; tel = w <= 860; F = Math.min(h / 2, w * (tel ? .6 : .29));
+  w = innerWidth; h = $('#ciel').clientHeight || innerHeight; tel = w <= 860; F = Math.min(h / 2, w * (tel ? .6 : .29)); T0 = h / 2 / F + 1.6;
   A = sections.map((_, i) => arret(i));
   const vh = innerHeight, fin = document.documentElement.scrollHeight - vh;
-  Z = sections.map((s, i) => { const t = s.getBoundingClientRect().top + scrollY, b = Math.max(t, t + s.offsetHeight - vh); return i === 0 ? [0, vh * .06] : i === 8 ? [Math.min(t, fin - 1), 1e9] : [t, b]; });
+  Z = sections.map((s, i) => { const t = s.getBoundingClientRect().top + scrollY, b = Math.max(t, t + s.offsetHeight - vh); return i === 0 ? [0, vh * .06] : i === DER ? [Math.min(t, fin - 1), 1e9] : [t, b]; });
   sale = true;
 };
 const etat = y => {
-  let i = 0; while (i < 8 && y >= Z[i + 1][0]) i++;
+  let i = 0; while (i < DER && y >= Z[i + 1][0]) i++;
   const [a, b] = Z[i];
-  if (y <= b || i === 8) return {i, j: i, t: 0, u: i === 8 ? 0 : borne((y - a) / Math.max(1, b - a))};
+  if (y <= b || i === DER) return {i, j: i, t: 0, u: i === DER ? 0 : borne((y - a) / Math.max(1, b - a))};
   return {i, j: i + 1, t: borne((y - b) / (Z[i + 1][0] - b)), u: 1};
 };
-const pres = (a, k) => a.e ? a.p.map((v, n) => a.e.p[n] + (v - a.e.p[n]) * k) : a.p;
+const pres = (a, k) => a.e ? a.p.map((v, n) => a.e.p[n] + (v - a.e.p[n]) * k) : a.p, SCAL = ['tilt', 'sx', 'sy', 'roll', 'H', 'zc', 'jour', 'aur', 'ouv'];
 const camera = ({i, j, t, u}) => {
-  if (i === j) return {...A[i], p: pres(A[i], 1.035 - .07 * u)};
-  if (!ANIM) return A[t < .5 ? i : j];
-  const a = A[i], b = A[j], g = doux(t), pa = pres(a, .965), pb = pres(b, 1.035), o = {};
-  for (const k of ['tilt', 'sx', 'sy', 'roll']) o[k] = mix(a[k], b[k], g);
+  if (i === j) return {...A[i], p: pres(A[i], 1.05 - .1 * u), u};
+  if (!ANIM) return {...A[t < .5 ? i : j], u: t < .5 ? 1 : 0};
+  const a = A[i], b = A[j], g = doux(t), pa = pres(a, .95), pb = pres(b, 1.05), o = {u: t};
+  for (const k of SCAL) o[k] = mix(a[k], b[k], g);
+  /* le rideau s'ouvre avant la montée ; l'aube vient en fin de descente */
+  if (i === 1) o.ouv = doux(borne(t * 1.5));
+  if (j === DER) o.jour = doux(borne((t - .1) / .9));
   let s = g;
-  /* d'une étoile à l'autre : on s'éloigne doucement, on accélère, on ralentit */
   if (a.e && b.e) { const k = (pb[2] - pa[2]) / 2 / a.d, f = x => (k ** x - 1) / (k - 1); s = g < .5 ? .5 * f(2 * g) : 1 - .5 * f(2 - 2 * g); }
   else if (b.e) { const L = pb[2] - pa[2] + b.d; s = 1 - (L * (b.d / L) ** g - b.d) / (L - b.d); }
   else if (a.e) { const L = pa[2] - pb[2] + a.d; s = (a.d * (L / a.d) ** g - a.d) / (L - a.d); }
-  /* d'abord se placer en face de l'étoile suivante, puis plonger vers elle */
   const cap = a.e && b.e ? 1 - (1 - s) * (1 - doux(borne((g - .06) / .32))) : s;
   o.p = pa.map((v, n) => mix(v, pb[n], n < 2 ? cap : s));
-  if (a.e && b.e) { const q = t * (1 - t) ** 3 / .1055; o.p[0] -= a.cote * a.e.r * 4.4 * q; o.p[2] -= .5 * a.d * q; o.roll = a.cote * .16 * Math.sin(Math.PI * g); }
+  if (a.e && b.e) { const q = t * (1 - t) ** 3 / .1055; o.p[0] -= a.cote * a.e.r * 5 * q; o.p[2] -= .5 * a.d * q; o.roll = a.cote * .16 * Math.sin(Math.PI * g); }
   return o;
 };
 
-/* WebGL */
-const toile = $('#ciel'), gl = toile.getContext('webgl', {antialias: false, alpha: false, powerPreference: 'high-performance'});
+/* ---------- WebGL 2 ---------- */
+const toile = $('#ciel'), gl = toile.getContext('webgl2', {antialias: false, alpha: false, powerPreference: 'high-performance'});
 let G = null, ech = 1;
-const BRUIT = `precision highp float;
+const TETE = '#version 300 es\nprecision highp float;\n', SORTIE = 'out vec4 sortie;\n';
+const BRUIT = `
 float ha(vec3 p){p=fract(p*.1031);p+=dot(p,p.zyx+31.32);return fract((p.x+p.y)*p.z);}
 float no(vec3 x){vec3 i=floor(x),f=fract(x);f=f*f*(3.-2.*f);return mix(mix(mix(ha(i),ha(i+vec3(1,0,0)),f.x),mix(ha(i+vec3(0,1,0)),ha(i+vec3(1,1,0)),f.x),f.y),mix(mix(ha(i+vec3(0,0,1)),ha(i+vec3(1,0,1)),f.x),mix(ha(i+vec3(0,1,1)),ha(i+vec3(1,1,1)),f.x),f.y),f.z);}
 float fb(vec3 p){float s=0.,a=.5;for(int i=0;i<5;i++){s+=a*no(p);p=p*2.03+vec3(3.1,1.7,5.3);a*=.5;}return s;}
+float ph(vec2 p){p=fract(p*vec2(.1031,.1030));p+=dot(p,p.yx+33.33);return fract((p.x+p.y)*p.x);}
+float n2(vec2 x){vec2 i=floor(x),f=fract(x);f=f*f*(3.-2.*f);return mix(mix(ph(i),ph(i+vec2(1,0)),f.x),mix(ph(i+vec2(0,1)),ph(i+vec2(1,1)),f.x),f.y);}
 `;
-const PLEIN = 'attribute vec2 a;varying vec2 v;void main(){v=a;gl_Position=vec4(a,0.,1.);}';
-/* Le ciel, peint une seule fois dans une texture : x de -2.9 à 2.9, y de -3.6 à 2.2 */
-const CIEL = BRUIT + `varying vec2 v;
+const PLEIN = TETE + 'in vec2 a;out vec2 v;void main(){v=a;gl_Position=vec4(a,0.,1.);}';
+/* Voie lactée, peinte une seule fois : x de -2.9 à 2.9, y de -3.6 à 2.2 */
+const VOIE = TETE + BRUIT + SORTIE + `in vec2 v;
 void main(){vec2 p=vec2(v.x*2.9,v.y*2.9-.7);
  float ligne=p.x+.72*p.y+.62+.16*sin(p.y*1.4+1.);float larg=.62+.16*sin(p.y*1.1);
  vec3 q=vec3(p*1.15,2.);vec3 w1=vec3(fb(q*1.6+4.),fb(q*1.6+9.),0.);
  float nua=fb(q*2.1+w1*1.7);float fin=fb(q*7.+w1*3.);float b=ligne/1.23;
  float voie=exp(-b*b/(larg*larg*.42));float coeur=exp(-b*b/.05);
- float pou=no(vec3(p*150.,3.))*no(vec3(p*63.,8.));float lum=voie*(.26+.74*smoothstep(.26,.80,nua)*(.55+.9*fin))+coeur*.22*smoothstep(.3,.7,fin);lum*=.80+.95*pou;
+ float pou=no(vec3(p*150.,3.))*no(vec3(p*63.,8.));
+ float lum=voie*(.26+.74*smoothstep(.26,.80,nua)*(.55+.9*fin))+coeur*.22*smoothstep(.3,.7,fin);lum*=.80+.95*pou;
  float pous=smoothstep(.5,.72,fb(vec3(p.x*1.5+p.y*.5,p.y*1.3-p.x*.4,7.)*1.7+w1*1.5))*exp(-(b+.06)*(b+.06)/.075);
  lum*=1.-.86*pous;
- vec3 fond=mix(vec3(.052,.083,.135),vec3(.094,.148,.215),smoothstep(1.4,-2.6,p.y));
- fond=mix(fond,vec3(.235,.285,.335),smoothstep(-2.35,-3.35,p.y)*.75);
- vec3 teinte=mix(vec3(.40,.46,.62),vec3(.80,.62,.50),smoothstep(.12,.75,lum));
- vec3 c=fond+teinte*lum*.47*smoothstep(-3.5,-2.3,p.y);
- float em=smoothstep(.62,.82,fb(q*3.3+21.))*voie;c+=vec3(.34,.07,.16)*em*.55;
- c+=vec3(.10,.16,.34)*smoothstep(.5,.85,fb(q*1.3+33.))*.22;
- c-=vec3(.03,.026,.02)*pous*voie;
- gl_FragColor=vec4(max(c,0.),1.);}`;
-const FOND = `precision highp float;varying vec2 v;uniform sampler2D s;uniform vec2 dem,dep,rot;
-float h(vec2 p){return fract(sin(dot(p,vec2(12.9898,78.233)))*43758.5453);}
-void main(){vec2 p=v*dem;p=vec2(p.x*rot.x+p.y*rot.y,-p.x*rot.y+p.y*rot.x)+dep;vec2 u=vec2(p.x/2.9,(p.y+.7)/2.9)*.5+.5;
- gl_FragColor=vec4(texture2D(s,u).rgb+(h(gl_FragCoord.xy)-.5)/110.,1.);}`;
-const PTS = `attribute vec4 a;attribute vec3 c;uniform vec2 dem,rot,dec;uniform vec3 cam;uniform float mode,ech,tps;varying vec3 k;varying float g;
+ vec3 teinte=mix(vec3(.34,.42,.72),vec3(.78,.60,.66),smoothstep(.12,.75,lum));
+ vec3 c=teinte*lum*.44;
+ float em=smoothstep(.62,.82,fb(q*3.3+21.))*voie;c+=vec3(.34,.07,.22)*em*.5;
+ c+=vec3(.06,.14,.36)*smoothstep(.5,.85,fb(q*1.3+33.))*.26;
+ sortie=vec4(max(c,0.),1.);}`;
+/* Ciel et aurore, en demi-définition */
+const CIEL = TETE + BRUIT + SORTIE + `in vec2 v;uniform sampler2D voie;uniform vec2 dem,dep,rot;uniform float hor,tps,aur,ouv,jour,cx;
+float drap(vec2 p){p.x+=tps*.012;vec2 q=vec2(n2(p*.42+tps*.016),n2(p*.42+vec2(31.,7.)-tps*.012))-.5;p+=q*2.3;
+ float a=n2(p*vec2(.34,.95)+3.)*.66+n2(p*vec2(.8,1.9)+11.)*.34;float l=1.-abs(a*2.-1.);l=pow(l,15.);
+ return l*(.42+.58*smoothstep(.15,.85,n2(vec2(p.x*7.+p.y*2.,p.y*5.)+tps*.12)))*smoothstep(.25,.65,n2(p*.33+50.)+.12);}
+void main(){vec2 e=v*dem;vec2 p=vec2(e.x*rot.x+e.y*rot.y,-e.x*rot.y+e.y*rot.x)+dep;
+ float y=e.y-hor;
+ vec3 nuit=mix(vec3(.030,.072,.185),vec3(.017,.036,.110),smoothstep(.1,2.4,y));
+ nuit+=vec3(.07,.15,.27)*exp(-(e.x*e.x*.28+y*y*7.))*.8+vec3(.02,.07,.13)*exp(-max(y,0.)*1.7);
+ nuit+=texture(voie,vec2(p.x/2.9,(p.y+.7)/2.9)*.5+.5).rgb*smoothstep(.1,1.1,y);
+ vec3 c=nuit;
+ if(aur>.01&&y>.0){vec3 s=vec3(0.);float acc=0.;float xr=mix(e.x,-sqrt(e.x*e.x+.05)*(e.x>0.?mix(1.,.90,min(1.,e.x)):1.),smoothstep(.15,1.75,y));float g=ph(gl_FragCoord.xy+fract(tps)*61.);
+  for(int i=0;i<46;i++){float f=float(i)+g;float k=.62+pow(f,1.28)*.0062;vec2 q=vec2(xr+y*.16,1.55)*k/(y*.62+.20);
+   float d=drap(q*1.75);acc=mix(acc,d,.42);float t=f/46.;
+   vec3 col=mix(vec3(.16,1.,.36),vec3(.14,.95,.58),smoothstep(.0,.16,t));col=mix(col,vec3(1.,.26,.66),smoothstep(.10,.34,t));col=mix(col,vec3(1.,.06,.14),smoothstep(.36,.72,t));
+   s+=acc*col*exp(-t*1.15)*smoothstep(0.,4.,f);}
+  float bord=mix(1.,smoothstep(.55,1.15,abs(e.x)/dem.x),ouv);s*=.20*aur*bord*smoothstep(0.,.26,y);float mx=max(s.r,max(s.g,s.b));s*=1./(1.+mx*.85);
+  c=c*(1.-.62*min(1.,mx))+s*1.06;c+=vec3(.02,.15,.10)*aur*(1.-ouv)*exp(-y*.8);}
+ if(jour>.001){float t=y/1.15;vec3 j=mix(vec3(.50,.79,1.),vec3(.22,.52,.90),smoothstep(.04,.40,t));j=mix(j,vec3(.075,.185,.52),smoothstep(.30,.95,t));
+  j=mix(j,vec3(1.,.95,1.),exp(-(e.x*e.x*.42+y*y*8.5))*.95);c=mix(c,j,jour);}
+ sortie=vec4(c,1.);}`;
+const COPIE = TETE + SORTIE + 'in vec2 v;uniform sampler2D s;void main(){sortie=texture(s,v*.5+.5);}';
+/* Montagnes enneigées et sol */
+const SOL = TETE + BRUIT + SORTIE + `in vec2 v;uniform sampler2D s;uniform vec2 dem;uniform float hor,H,zc,jour;
+float crete(float x,float k){return n2(vec2(x*1.1+k,k))*.60+n2(vec2(x*2.7+k*3.,k))*.27+n2(vec2(x*8.+k,k))*.09+n2(vec2(x*22.,k))*.04;}
+void main(){vec2 e=v*dem;float y=e.y-hor;if(y>.5)discard;vec3 c=vec3(0.);float al=0.;
+ vec3 halo=texture(s,vec2(e.x/dem.x*.5+.5,clamp((hor+.5)/dem.y*.5+.5,0.,.99))).rgb;
+ for(int i=0;i<2;i++){float k=i==0?4.:9.;float ht=i==0?.30:.15;float r=crete(e.x+(i==0?.0:3.),k)*ht+.012;float m=smoothstep(.004,-.004,y-r);
+  vec3 pm=vec3(e.x*6.+y*7.,y*13.-e.x*2.,k);float rel=fb(pm);float pente=rel-fb(pm+vec3(.22,.30,0.));
+  float neige=smoothstep(.34,.56,rel+(y/r-.5)*.45)*clamp(.66+pente*3.2,.12,1.3);
+  vec3 n=mix(i==0?vec3(.035,.075,.185):vec3(.020,.048,.130),vec3(.36,.48,.72)*(i==0?1.:.8),neige*.85)+halo*neige*.30;
+  vec3 j=mix(i==0?vec3(.26,.52,.86):vec3(.16,.40,.78),vec3(.62,.82,1.),neige*.55);
+  vec3 q=mix(n,j,jour);q=mix(q,mix(vec3(.26,.38,.60)+halo*.25,vec3(.92,.96,1.04),jour),exp(-max(y,0.)*26.)*.8);c=mix(c,q,m);al=max(al,m);}
+ if(y<.004){float z=H/max(-y,.0005);vec2 q=vec2(e.x*z,z+zc);float n=n2(q*1.6)*.5+n2(q*5.)*.3+n2(q*17.)*.2;float loin=1.-exp(-z*.055);
+  vec3 nu=mix(vec3(.16,.25,.46),vec3(.50,.62,.86),smoothstep(.25,.75,n));nu+=halo*.35*n;
+  vec3 jo=mix(vec3(.13,.52,.86),vec3(.66,.90,1.),smoothstep(.30,.75,n));
+  nu=mix(nu,vec3(.36,.48,.72)+halo*.30,loin*.9);jo=mix(jo,vec3(1.05,1.04,1.08),loin);
+  float m=smoothstep(.004,-.004,y);c=mix(c,mix(nu,jo,jour),m);al=max(al,m);}
+ sortie=vec4(c*al,al);}`;
+/* Fleurs : un bouquet par instance, trois niveaux de flou comme un objectif photo */
+const FLV = TETE + `in vec2 a;in vec4 f;uniform sampler2D s;uniform vec2 dem;uniform float hor,H,zc,tps;out vec2 uv;out vec3 tein;out vec3 k;
+void main(){float z=f.y-zc;uv=vec2(0.);tein=vec3(0.);k=vec3(0.);if(z<.42){gl_Position=vec4(9.,9.,9.,1.);return;}
+ float r=f.w,va=floor(r*4.),m=f.z/z;float cxx=f.x/z,cy=hor-H/z+m*.42;
+ vec2 c=a*m;c.x+=(a.y+1.)*.5*m*(.10*sin(tps*.9+f.x*1.3+f.y*.7)+.05*sin(tps*2.3+r*40.));
+ vec2 pos=vec2(cxx,cy)+c;gl_Position=vec4(pos/dem,0.,1.);if(cy+m<-dem.y||abs(cxx)-m>dem.x)gl_Position=vec4(9.,9.,9.,1.);
+ float sens=fract(r*17.)<.5?-1.:1.;uv=vec2((a.x*sens*.5+.5+va)*.25,(.5-a.y*.5)/3.);
+ float flou=clamp((1.-smoothstep(.62,1.75,z))*2.1,0.,1.999);
+ k=vec3(flou,1.-exp(-z*.050),.74+.26*fract(r*53.));
+ tein=texture(s,vec2(clamp(cxx/dem.x*.5+.5,0.,1.),clamp((hor+.55)/dem.y*.5+.5,0.,.99))).rgb;}`;
+const FLF = TETE + SORTIE + `in vec2 uv;in vec3 tein;in vec3 k;uniform sampler2D fl;uniform float jour;
+void main(){float n=floor(k.x);vec4 t=mix(texture(fl,uv+vec2(0.,n/3.)),texture(fl,uv+vec2(0.,(n+1.)/3.)),k.x-n);if(t.a<.004)discard;
+ float l=t.r*k.z;vec3 nu=mix(vec3(.050,.095,.230),vec3(.90,.95,1.06)+tein*.40,l*l*.85+l*.15);nu=mix(nu,vec3(.012,.060,.100),t.g*.9);nu=mix(nu,vec3(.42,.54,.78)+tein*.35,k.y*.6);
+ vec3 jo=mix(vec3(.10,.52,.88),vec3(1.16,1.18,1.22),smoothstep(.25,.95,l));jo=mix(jo,vec3(.10,.50,.80),t.g*.8);jo=mix(jo,vec3(1.12,1.1,1.15),k.y*.7);
+ t.a*=1.-smoothstep(.72,.90,k.y);sortie=vec4(mix(nu,jo,jour)*t.a,t.a);}`;
+const PTS = TETE + `in vec4 a;in vec3 c;uniform vec2 dem,rot,dec;uniform vec3 cam;uniform float mode,ech,tps,op0;out vec3 k;out float g;
 void main(){vec2 p;float s=a.w,op=1.;
- if(mode<.5){p=a.xy-cam.xy;op=.82+.18*sin(tps*(1.+fract(a.z*7.)*2.)+a.z*40.);}
- else{vec3 r=a.xyz-cam;if(r.z<.02){gl_Position=vec4(9.);gl_PointSize=0.;return;}p=r.xy/r.z;s=max(.9,a.w*min(3.4,2.6/r.z));op=smoothstep(.02,.6,r.z)*smoothstep(34.,12.,r.z);}
- p=vec2(p.x*rot.x-p.y*rot.y,p.x*rot.y+p.y*rot.x)+dec;gl_Position=vec4(p/dem,0.,1.);gl_PointSize=s*ech;k=c*op;g=s;}`;
-const PTF = `precision highp float;varying vec3 k;varying float g;
-void main(){vec2 p=gl_PointCoord*2.-1.;float d=dot(p,p);if(d>1.)discard;float i=exp(-d*5.5);if(g>15.){float q=sqrt(d);i=exp(-d*260.)*3.+exp(-q*9.)*.72+(exp(-abs(p.x)*75.)*exp(-abs(p.y)*5.5)+exp(-abs(p.y)*75.)*exp(-abs(p.x)*5.5))*.30;}i*=1.-d;gl_FragColor=vec4(k*i+vec3(max(i-.8,0.)*.6),1.);}`;
-const SOV = 'attribute vec2 a;varying vec2 v;uniform vec2 c,dem;uniform float r,et;void main(){v=a*et;gl_Position=vec4((c+a*et*r)/dem,0.,1.);}';
-const SOF = BRUIT + `varying vec2 v;uniform vec3 c0,c1,c2;uniform float px,tps,gra,disque,gain;
-void main(){float d=length(v);float aa=1.6/px;vec3 col=vec3(0.);float al=0.;
- if(d<1.+aa){float z=sqrt(max(0.,1.-d*d));vec3 n=vec3(v,z);float t=tps*.02+gra;n=vec3(n.x*cos(t)+n.z*sin(t),n.y,-n.x*sin(t)+n.z*cos(t));
-  vec3 q=n*3.2+gra*5.;vec3 wa=vec3(fb(q+tps*.015),fb(q+11.),fb(q+23.));
-  float gros=fb(q*1.3+wa*2.2);float fin=fb(n*17.+wa*3.+tps*.03);float cel=abs(no(n*46.+wa*4.)-.5)*2.;
-  float grain=no(n*95.+wa*6.);
-  float i=.60+(gros-.5)*.60+(fin-.5)*.62+(1.-cel-.5)*.20+(grain-.5)*.16;
-  float act=smoothstep(.62,.80,gros*.8+fin*.34);float tache=smoothstep(.345,.25,gros*.75+fin*.22);
-  float lim=.34+.66*pow(z,.62);i=i*lim+act*.34*(1.25-.5*z);i*=1.-.66*tache;
-  col=mix(c0*.5,c1,smoothstep(.06,.56,i));col=mix(col,c2,smoothstep(.50,1.,i));
-  col=mix(c0*.75,col,smoothstep(0.,.5,z));col+=c1*pow(1.-z,6.)*.38;al=smoothstep(1.+aa,1.-aa,d);col*=al;}
- float an=atan(v.y,v.x);float e=max(d-1.,0.);
- float jet=fb(vec3(cos(an)*2.4,sin(an)*2.4,gra+tps*.02-e*.8));
- float cour=exp(-e*(5.2-jet*3.8))*(.34+jet*.5)+exp(-e*26.)*.55;
- float pro=smoothstep(.56,.74,fb(vec3(v*5.5,tps*.03+gra)))*smoothstep(.17,.0,e)*smoothstep(-.001,.012,d-1.);
- col+=(1.-al)*(mix(c1,c0,.35)*cour*smoothstep(3.1,1.6,d)+mix(c0,vec3(1.,.34,.22),.45)*pro*.9)*gain;
- if(disque>.5){vec3 N=normalize(vec3(.34,.90,.27));vec3 p=vec3(v,-(v.x*N.x+v.y*N.y)/N.z);float r=length(p);
-  if(r>1.3&&r<4.2){float a=atan(p.x,p.z);float ang=a+tps*.05/pow(r,1.5);vec3 s=vec3(cos(ang)*r*.7,sin(ang)*r*.7,r*3.4);
-   float den=(.35+.9*fb(vec3(r*7.,cos(ang)*1.2,sin(ang)*1.2)))*(.55+.7*fb(s*1.5));
-   den*=smoothstep(1.3,1.62,r)*exp(-(r-1.4)*.95)*smoothstep(4.2,2.8,r)*(1.+.35*sin(a+.8));
-   float dev=(d<1.&&p.z<sqrt(max(0.,1.-d*d)))?0.:1.;float o=clamp(den*1.5,0.,.93)*dev;
-   vec3 k=mix(vec3(.98,.28,.42),vec3(1.,.86,.90),smoothstep(2.4,1.35,r));k=mix(k,vec3(.36,.34,.86),smoothstep(2.2,4.,r)*.7);
-   col=col*(1.-o)+k*den*1.45*dev;al=max(al,o);}}
- gl_FragColor=vec4(col,al);}`;
-const prog = (vs, fs, at) => {
+ if(mode<.5){p=a.xy-cam.xy;op=.80+.20*sin(tps*(1.+fract(a.z*7.)*2.)+a.z*40.);}
+ else{vec3 r=a.xyz-cam;if(r.z<.02){gl_Position=vec4(9.,9.,9.,1.);gl_PointSize=1.;k=vec3(0.);g=0.;return;}p=r.xy/r.z;s=max(.9,a.w*min(3.4,2.6/r.z));op=smoothstep(.02,.6,r.z)*smoothstep(34.,12.,r.z);}
+ p=vec2(p.x*rot.x-p.y*rot.y,p.x*rot.y+p.y*rot.x)+dec;gl_Position=vec4(p/dem,0.,1.);gl_PointSize=s*ech;k=c*op*op0;g=s;}`;
+const PTF = TETE + SORTIE + `in vec3 k;in float g;
+void main(){vec2 p=gl_PointCoord*2.-1.;float d=dot(p,p);if(d>1.)discard;float i=exp(-d*5.5);
+ if(g>15.){float q=sqrt(d);i=exp(-d*260.)*3.+exp(-q*9.)*.60+(exp(-abs(p.x)*70.)*exp(-abs(p.y)*4.2)+exp(-abs(p.y)*70.)*exp(-abs(p.x)*4.2))*.75;vec2 o=vec2(p.x+p.y,p.x-p.y)*.707;i+=(exp(-abs(o.x)*90.)*exp(-abs(o.y)*9.)+exp(-abs(o.y)*90.)*exp(-abs(o.x)*9.))*.35;}
+ i*=1.-d;sortie=vec4(k*i+vec3(max(i-.8,0.)*.6),1.);}`;
+/* Pétales et neige */
+const PEV = TETE + `in vec4 a;uniform vec2 dem;uniform float ech,tps,mont,neige,F;out vec2 k;out float g;
+void main(){float z=.7+a.z*a.z*5.;float pet=step(a.w,.46);float t=tps*(pet>.5?.05:.085)*(1.+a.w);
+ float x=(fract(a.x+sin(tps*.35+a.w*30.)*.015+t*.35*(pet>.5?1.:.25))-.5)*2.*(dem.x+.3);float y=(fract(a.y-t+mont*.34/z*(.6+a.w))-.5)*2.*(dem.y+.2);
+ gl_Position=vec4(vec2(x,y)/dem,0.,1.);float s=(pet>.5?.026:.011)*F*2./z;gl_PointSize=max(1.5,s)*ech;k=vec2(a.w*6.28*7.+tps*(.5+a.w),smoothstep(0.,.05,min(x+dem.x+.3,dem.x+.3-x)));g=pet>.5?1.:-1.;k.y*=pet>.5?1.:neige;if(z>4.)k.y*=.6;}`;
+const PEF = TETE + SORTIE + `in vec2 k;in float g;uniform float jour,op0;
+void main(){vec2 p=gl_PointCoord*2.-1.;float a;vec3 c=mix(vec3(.66,.80,1.),vec3(1.15),jour);
+ if(g>0.){float s=sin(k.x),o=cos(k.x);p=vec2(p.x*o-p.y*s,p.x*s+p.y*o);p.y/=.45+.5*abs(sin(k.x*.63));float r=length(vec2(p.x*1.02,p.y*(1.25+.55*p.x)));a=smoothstep(.92,.66,r);c*=.74+.34*smoothstep(-.8,.8,p.x);}
+ else a=exp(-dot(p,p)*3.5)*(1.-dot(p,p))*.85;
+ a=max(a,0.)*k.y*op0;if(a<.003)discard;sortie=vec4(c*a,a);}`;
+/* Les étoiles des cinq actes : un astre, et une forme tirée du sens de son nom */
+const ASV = TETE + 'in vec2 a;out vec2 v;uniform vec2 c,dem;uniform float r,et;void main(){v=a*et;gl_Position=vec4((c+a*et*r)/dem,0.,1.);}';
+const ASF = TETE + BRUIT + SORTIE + `in vec2 v;uniform vec3 c0,c1,c2;uniform float px,tps,forme,gain,u,et;
+float tr(vec2 p,float larg,float lon){return exp(-abs(p.y)/(larg*(.35+max(p.x,0.)*.10)))*exp(-max(p.x,0.)/lon)*smoothstep(-.1,.3,p.x);}
+float seg(vec2 p,vec2 a,vec2 b){vec2 d=b-a;float t=clamp(dot(p-a,d)/dot(d,d),0.,1.);return length(p-a-d*t);}
+mat2 ro(float a){return mat2(cos(a),-sin(a),sin(a),cos(a));}
+void main(){float d=length(v);float aa=1.6/px;vec3 col=vec3(0.);float al=0.;float bat=1.;
+ if(forme==2.){float t=fract(tps*.42);bat=1.+.075*exp(-pow((t-.10)*14.,2.))+.055*exp(-pow((t-.30)*14.,2.));}
+ float R=d/bat;
+ if(forme<4.5){if(R<1.+aa){float z=sqrt(max(0.,1.-R*R));vec3 n=vec3(v/bat,z);float t=tps*.03+forme;n=vec3(n.x*cos(t)+n.z*sin(t),n.y,-n.x*sin(t)+n.z*cos(t));
+   vec3 q=n*2.4+forme*5.;vec3 wa=vec3(fb(q+tps*.02),fb(q+11.),fb(q+23.));float g1=fb(q*1.3+wa*2.4),g2=fb(n*11.+wa*3.+tps*.03);
+   float i=.52+(g1-.5)*1.05+(g2-.5)*.62;i*=.60+.40*pow(z,.7);
+   col=mix(c0,c1,smoothstep(.12,.56,i));col=mix(col,c2*1.12,smoothstep(.48,.92,i));col=col*.82+c1*pow(1.-z,3.)*.55;al=smoothstep(1.+aa,1.-aa,R);col*=al;}}
+ float e=max(R-1.,0.);float an=atan(v.y,v.x);float jet=fb(vec3(cos(an)*2.2,sin(an)*2.2,forme+tps*.03-e*.7));vec3 g=vec3(0.);
+ if(forme<4.5)g+=mix(c1,c0,.30)*(exp(-e*(3.4-jet*2.))*(.30+jet*.45)+exp(-e*20.)*.6);
+ /* éclat en croix, comme dans les yeux quand on plisse */
+ float cr=exp(-abs(v.x)*9.)*exp(-abs(v.y)*.62)+exp(-abs(v.y)*9.)*exp(-abs(v.x)*.50);if(forme!=1.&&forme<3.5)g+=c2*cr*.55;
+ if(forme==1.){for(int i=0;i<5;i++){float f=float(i);float ang=i==0?.34:1.02+(f-1.)*.36;float lon=i==0?1.25:(i==2||i==3?2.35:1.95);
+    vec2 p=ro(ang)*v;p=vec2(p.x,p.y);p.x-=.8;float o=.88+.12*sin(tps*.8+f*1.3);g+=mix(c2,c1,smoothstep(0.,3.,p.x))*tr(p,.20,lon)*smoothstep(lon*2.1,lon*1.2,p.x)*1.15*o;
+    vec2 bt=p-vec2(lon*1.62,0.);g+=c2*exp(-dot(bt,bt)*70.)*1.4*o;}
+   vec2 p=ro(-1.57)*v;g+=c1*tr(p-vec2(.8,0.),.34,.9)*.5;}
+ else if(forme==2.){float t=fract(tps*.42);for(int i=0;i<4;i++){float ph0=float(i/2)*2.4+(i%2==0?.10:.30);float a=t*2.4-ph0*1.+(i<2?0.:2.4*2.);a=(t-(i%2==0?.10:.30)+float(i/2))*2.1;if(a<0.)continue;
+    float r=1.+a;float l=exp(-pow((R-r)*(7.-a),2.));g+=mix(c1,vec3(1.,.16,.34),a*.25)*l*exp(-a*.75)*.95*(.7+.6*jet);}}
+ else if(forme==3.){vec3 N=normalize(vec3(.30,.88,.36));vec3 X=normalize(cross(vec3(0.,0.,1.),N)),Y=cross(N,X);vec3 p=vec3(v,-(v.x*N.x+v.y*N.y)/N.z);vec2 q=vec2(dot(p,X),dot(p,Y));float r=length(q),a=atan(q.y,q.x)-tps*.35;
+   float k=.060;for(int i=0;i<3;i++){float th=a+6.2832*float(i);th=mod(a,6.2832)+6.2832*float(i);float rr=1.45*exp(k*th)+.045*sin(th*4.+tps*2.)*smoothstep(2.,9.,th);float ep=.030+.030*th*.12;float df=abs(r-rr);float l=exp(-df/ep)+exp(-df*df/(ep*ep*40.))*.22;
+     float fin=smoothstep(13.4,10.6,th)*(.45+.55*smoothstep(0.,3.,th));float dev=(d<1.&&p.z<sqrt(max(0.,1.-d*d)))?0.:1.;
+     vec3 k0=mix(c2,vec3(1.,.34,.66),smoothstep(2.,13.,th));g+=k0*l*fin*dev*1.15;
+     vec2 bt=vec2(r-rr,(th-12.7)*r);g+=vec3(1.,.8,.9)*exp(-dot(bt,bt)*9.)*1.6*dev;}}
+ else if(forme==4.){vec2 A0=vec2(-3.0,2.75),K=vec2(.0,.0),B=vec2(-1.5,-3.9);float d1=seg(v,A0,K),d2=seg(v,K,B);float l1=1.-clamp(dot(v-K,A0-K)/dot(A0-K,A0-K),0.,1.),l2=1.-clamp(dot(v-K,B-K)/dot(B-K,B-K),0.,1.);
+   float f=exp(-d1*11.)*l1*l1+exp(-d2*11.)*l2*l2;float la=exp(-d1*2.6)*l1*.30+exp(-d2*2.6)*l2*.30;g+=c2*f*1.7+c1*la;
+   vec2 n1=normalize(A0),n2v=normalize(B);float dans=smoothstep(-.1,.5,dot(v,normalize(n1+n2v)))*exp(-d*.62);g+=c0*dans*.30*(.5+jet);
+   vec2 p1=v-A0*.62,p2=v-B*.62;g+=c2*(exp(-dot(p1,p1)*60.)+exp(-dot(p2,p2)*60.))*1.3;}
+ else{al=smoothstep(1.+aa,1.-aa,d);float cour=exp(-e*(3.0-jet*1.8))*(.16+jet*.75);float hors=smoothstep(.985,1.02,d);cour*=hors;float fil=hors*pow(fb(vec3(cos(an)*7.,sin(an)*7.,e*.35+tps*.015)),2.4)*exp(-e*1.05)*1.7;
+   g+=mix(c1,vec3(.55,.72,1.),smoothstep(.2,2.2,e))*(cour+fil)+c2*exp(-e*34.)*.9*hors;g+=vec3(1.,.20,.42)*smoothstep(.55,.74,fb(vec3(v*5.,tps*.03)))*smoothstep(.15,0.,e)*smoothstep(0.,.02,d-1.)*1.4;
+   vec2 o=v-vec2(.707,.707)*1.0;float q=length(o);float p=smoothstep(.15,.65,u);vec2 oo=ro(.5)*o;g+=(c2*(exp(-q*11.)*2.6+exp(-q*3.4)*.30)+vec3(1.)*(exp(-abs(oo.x)*16.)*exp(-abs(oo.y)*1.1)+exp(-abs(oo.y)*16.)*exp(-abs(oo.x)*.75))*1.2)*p*max(1.-al,.0+smoothstep(.22,.0,q));}
+ col+=g*(forme>4.5?1.:(1.-al*.82))*gain;col*=smoothstep(et,et*.72,d);
+ sortie=vec4(col,al*smoothstep(et,et*.72,d));}`;
+/* Halo lumineux puis assemblage final */
+const CLAIR = TETE + SORTIE + 'in vec2 v;uniform sampler2D s;uniform vec2 px;uniform float seuil;void main(){vec2 u=v*.5+.5;vec3 c=vec3(0.);for(int i=0;i<4;i++)c+=min(texture(s,u+px*vec2(i%2==0?-1.:1.,i<2?-1.:1.)).rgb,vec3(6.));c*.25;c=c*.25;float m=max(c.r,max(c.g,c.b));sortie=vec4(c*smoothstep(seuil,seuil+.5,m),1.);}';
+const FLOU = TETE + SORTIE + 'in vec2 v;uniform sampler2D s;uniform vec2 px;void main(){vec2 u=v*.5+.5;vec3 c=texture(s,u).rgb*.19;float p[6]=float[6](.17,.126,.077,.039,.0165,.0065);for(int i=0;i<6;i++){vec2 o=px*float(i+1)*1.35;c+=(texture(s,u+o).rgb+texture(s,u-o).rgb)*p[i]*.94;}sortie=vec4(c,1.);}';
+const FIN = TETE + BRUIT + SORTIE + `in vec2 v;uniform sampler2D s,b1,b2;uniform float jour,grain;
+void main(){vec2 u=v*.5+.5;vec3 c=texture(s,u).rgb+texture(b1,u).rgb*.30+texture(b2,u).rgb*.40;c*=1.-.26*(1.-jour*.8)*smoothstep(.5,1.7,length(v));
+ vec3 x=max(c-.72,0.);c=min(c,.72)+.28*(1.-exp(-x/.34));sortie=vec4(c+(ph(gl_FragCoord.xy+grain)-.5)/90.,1.);}`;
+const prog = (vs, fs, at = ['a']) => {
   const p = gl.createProgram();
   for (const [t, s] of [[gl.VERTEX_SHADER, vs], [gl.FRAGMENT_SHADER, fs]]) { const o = gl.createShader(t); gl.shaderSource(o, s); gl.compileShader(o); if (!gl.getShaderParameter(o, gl.COMPILE_STATUS)) throw new Error(gl.getShaderInfoLog(o)); gl.attachShader(p, o); }
   at.forEach((n, i) => gl.bindAttribLocation(p, i, n)); gl.linkProgram(p); if (!gl.getProgramParameter(p, gl.LINK_STATUS)) throw new Error(gl.getProgramInfoLog(p));
@@ -264,73 +350,101 @@ const prog = (vs, fs, at) => {
 let graine = 7; const al = () => (graine = graine * 16807 % 2147483647) / 2147483647, nor = () => Math.sqrt(-2 * Math.log(al() + 1e-9)) * Math.cos(6.2832 * al());
 const tampon = d => { const b = gl.createBuffer(); gl.bindBuffer(gl.ARRAY_BUFFER, b); gl.bufferData(gl.ARRAY_BUFFER, new Float32Array(d), gl.STATIC_DRAW); return b; };
 const teintes = [[.72, .82, 1], [.86, .91, 1], [1, 1, 1], [1, .95, .86], [1, .82, .62]];
-const carre = () => { gl.bindBuffer(gl.ARRAY_BUFFER, G.q); gl.vertexAttribPointer(0, 2, gl.FLOAT, false, 0, 0); };
-const prepare = () => {
-  const N = tel ? 6000 : 24000, M = 2600, ciel = [], vol = [];
+const texture = (W, H, fin) => { const t = gl.createTexture(); gl.bindTexture(gl.TEXTURE_2D, t); for (const [a, b] of [[gl.TEXTURE_MIN_FILTER, gl.LINEAR], [gl.TEXTURE_MAG_FILTER, gl.LINEAR], [gl.TEXTURE_WRAP_S, gl.CLAMP_TO_EDGE], [gl.TEXTURE_WRAP_T, gl.CLAMP_TO_EDGE]]) gl.texParameteri(gl.TEXTURE_2D, a, b); if (W) { if (fin) gl.texImage2D(gl.TEXTURE_2D, 0, gl.RGBA16F, W, H, 0, gl.RGBA, gl.HALF_FLOAT, null); else gl.texImage2D(gl.TEXTURE_2D, 0, gl.RGBA8, W, H, 0, gl.RGBA, gl.UNSIGNED_BYTE, null); } return t; };
+const cible = (W, H) => { const t = texture(W, H, G.demi), f = gl.createFramebuffer(); gl.bindFramebuffer(gl.FRAMEBUFFER, f); gl.framebufferTexture2D(gl.FRAMEBUFFER, gl.COLOR_ATTACHMENT0, gl.TEXTURE_2D, t, 0); return {t, f, W, H}; };
+const vers = c => { gl.bindFramebuffer(gl.FRAMEBUFFER, c ? c.f : null); gl.viewport(0, 0, c ? c.W : toile.width, c ? c.H : toile.height); };
+const lie = (u, t, n) => { gl.activeTexture(gl.TEXTURE0 + n); gl.bindTexture(gl.TEXTURE_2D, t); gl.uniform1i(u, n); };
+const carre = () => { gl.bindBuffer(gl.ARRAY_BUFFER, G.q); gl.enableVertexAttribArray(0); gl.vertexAttribPointer(0, 2, gl.FLOAT, false, 0, 0); gl.drawArrays(gl.TRIANGLE_STRIP, 0, 4); };
+const prepare = async () => {
+  const image = new Image(); image.src = 'images/fleurs.webp'; await image.decode();
+  const N = tel ? 5000 : 13000, M = 2600, NP = tel ? 150 : 330, dots = [], vol = [], pet = [], fl = [];
   for (let k = 0; k < N; k++) {
-    const y = -3.4 + al() * 5.4, x = al() < .58 ? -.62 - .72 * y - .16 * Math.sin(y * 1.4 + 1) + nor() * .40 : -2.9 + al() * 5.8;
-    const l = al() ** 9, t = teintes[al() * 5 | 0], br = (.14 + .42 * al() + l * 1.5) * borne((y + 3.4) / .9, .1);
-    ciel.push(x, y, al() * 10, 1.5 + al() * .9 + l * 5.5, t[0] * br, t[1] * br, t[2] * br);
+    const y = -3.4 + al() * 5.4, x = al() < .45 ? -.62 - .72 * y - .16 * Math.sin(y * 1.4 + 1) + nor() * .40 : -2.9 + al() * 5.8, l = al() ** 9, t = teintes[al() * 5 | 0], br = .16 + .46 * al() + l * 1.6;
+    dots.push(x, y, al() * 10, 1.5 + al() * .9 + l * 5.5, t[0] * br, t[1] * br, t[2] * br);
   }
   for (let k = 0; k < M; k++) { const z = 1 + al() * 46, t = teintes[al() * 5 | 0], br = .4 + .6 * al(); vol.push((al() * 2 - 1) * (3 + z * 1.5), (al() * 2 - 1) * (3 + z * 1.2), z, 1.2 + al() * 2.2, t[0] * br, t[1] * br, t[2] * br); }
-  const tx = gl.createTexture(), cote = tel ? 1024 : 1536; gl.bindTexture(gl.TEXTURE_2D, tx); gl.texImage2D(gl.TEXTURE_2D, 0, gl.RGBA, cote, cote, 0, gl.RGBA, gl.UNSIGNED_BYTE, null);
-  for (const [a, b] of [[gl.TEXTURE_MIN_FILTER, gl.LINEAR], [gl.TEXTURE_MAG_FILTER, gl.LINEAR], [gl.TEXTURE_WRAP_S, gl.CLAMP_TO_EDGE], [gl.TEXTURE_WRAP_T, gl.CLAMP_TO_EDGE]]) gl.texParameteri(gl.TEXTURE_2D, a, b);
-  G = {q: tampon([-1, -1, 1, -1, -1, 1, 1, 1]), ciel: [tampon(ciel), N], vol: [tampon(vol), M], feu: gl.createBuffer(), fond: prog(PLEIN, FOND, ['a']), pts: prog(PTS, PTF, ['a', 'c']), sol: prog(SOV, SOF, ['a'])};
-  const pc = prog(PLEIN, CIEL, ['a']), fbo = gl.createFramebuffer(); gl.bindFramebuffer(gl.FRAMEBUFFER, fbo); gl.framebufferTexture2D(gl.FRAMEBUFFER, gl.COLOR_ATTACHMENT0, gl.TEXTURE_2D, tx, 0);
-  gl.disable(gl.BLEND); gl.viewport(0, 0, cote, cote); gl.useProgram(pc.p); gl.enableVertexAttribArray(0); carre(); gl.drawArrays(gl.TRIANGLE_STRIP, 0, 4); gl.bindFramebuffer(gl.FRAMEBUFFER, null);
+  for (let k = 0; k < NP; k++) pet.push(al(), al(), al(), al());
+  const lg = tel ? .95 : 2.15, pas = [];
+  for (let z = 50; z > .5; z -= Math.max(.018, z * .011)) pas.push(z);
+  for (const z of pas) { const dz = Math.max(.018, z * .011), dens = 40 * (z < 8 ? 1 : (8 / z) ** 1.5), n = 2 * (lg * z + .4) * dz * dens; for (let k = 0, m = Math.floor(n + al()); k < m; k++) { const x = (al() * 2 - 1) * (lg * z + .4), v = Math.sin(x * 1.3 + 1.7 * Math.sin(z * .9)) + Math.sin(z * 2.1 + x * .6 + 2) + .5 * Math.sin(x * 3.1 - z * 1.7); if (v > 1.15 + al() * .5) continue; fl.push(x, z - al() * dz, .19 + al() * .10, al()); } }
+  G = {demi: !!(gl.getExtension('EXT_color_buffer_float') || gl.getExtension('EXT_color_buffer_half_float')), q: tampon([-1, -1, 1, -1, -1, 1, 1, 1]), dots: [tampon(dots), N], vol: [tampon(vol), M], pet: [tampon(pet), NP], fl: [tampon(fl), fl.length / 4], feu: gl.createBuffer(), C: null,
+    pciel: prog(PLEIN, CIEL), copie: prog(PLEIN, COPIE), psol: prog(PLEIN, SOL), pfl: prog(FLV, FLF, ['a', 'f']), pts: prog(PTS, PTF, ['a', 'c']), ppe: prog(PEV, PEF), past: prog(ASV, ASF), pclair: prog(PLEIN, CLAIR), pflou: prog(PLEIN, FLOU), pfin: prog(PLEIN, FIN)};
+  gl.getExtension('OES_texture_float_linear');
+  G.atlas = texture(); gl.pixelStorei(gl.UNPACK_PREMULTIPLY_ALPHA_WEBGL, false); gl.texImage2D(gl.TEXTURE_2D, 0, gl.RGBA, gl.RGBA, gl.UNSIGNED_BYTE, image); gl.generateMipmap(gl.TEXTURE_2D); gl.texParameteri(gl.TEXTURE_2D, gl.TEXTURE_MIN_FILTER, gl.LINEAR_MIPMAP_LINEAR);
+  const pv = prog(PLEIN, VOIE), demi = G.demi; G.demi = false; const c = cible(tel ? 1024 : 1536, tel ? 1024 : 1536); G.demi = demi; gl.disable(gl.BLEND); vers(c); gl.useProgram(pv.p); carre(); G.voie = c.t; vers(null);
 };
-const points = (b, n) => { gl.bindBuffer(gl.ARRAY_BUFFER, b); gl.enableVertexAttribArray(1); gl.vertexAttribPointer(0, 4, gl.FLOAT, false, 28, 0); gl.vertexAttribPointer(1, 3, gl.FLOAT, false, 28, 16); gl.drawArrays(gl.POINTS, 0, n); gl.disableVertexAttribArray(1); };
+const taille = (W, H) => {
+  if (G.C) for (const c of Object.values(G.C)) { gl.deleteTexture(c.t); gl.deleteFramebuffer(c.f); }
+  const d = (k, n = 1) => cible(Math.max(8, Math.round(W / k)), Math.max(8, Math.round(H / k))); G.C = {scene: d(1), ciel: d(tel ? 3 : 2), a1: d(4), a2: d(4), b1: d(16), b2: d(16)}; G.W = W; G.H = H;
+};
+const points = (b, n) => { gl.bindBuffer(gl.ARRAY_BUFFER, b); gl.enableVertexAttribArray(0); gl.enableVertexAttribArray(1); gl.vertexAttribPointer(0, 4, gl.FLOAT, false, 28, 0); gl.vertexAttribPointer(1, 3, gl.FLOAT, false, 28, 16); gl.drawArrays(gl.POINTS, 0, n); gl.disableVertexAttribArray(1); };
 const decale = c => [c.sx * w / F, -c.sy * h / F + c.tilt];
 const projette = (c, p) => { const z = p[2] - c.p[2]; if (z <= .0005) return null; const x = (p[0] - c.p[0]) / z, y = (p[1] - c.p[1]) / z, co = Math.cos(c.roll), si = Math.sin(c.roll), [dx, dy] = decale(c); return [x * co - y * si + dx, x * si + y * co + dy, z]; };
+const ETENDUE = [0, 5.2, 4.6, 5.2, 5.4, 5.4];
 const peint = (c, tps) => {
-  const d = Math.min(devicePixelRatio || 1, tel ? 2 : 1.5) * ech, W = Math.round(w * d), H = Math.round(h * d); if (toile.width !== W || toile.height !== H) { toile.width = W; toile.height = H; }
-  const dem = [w / 2 / F, h / 2 / F], rot = [Math.cos(c.roll), Math.sin(c.roll)], pan = [c.p[0] * .016, c.p[1] * .016], dec = decale(c);
-  gl.viewport(0, 0, W, H); gl.disable(gl.BLEND);
-  let o = G.fond; gl.useProgram(o.p); gl.uniform2fv(o.u.dem, dem); gl.uniform2fv(o.u.rot, rot); gl.uniform2f(o.u.dep, pan[0] - dec[0], pan[1] - dec[1]); carre(); gl.drawArrays(gl.TRIANGLE_STRIP, 0, 4);
+  const d = Math.min(devicePixelRatio || 1, tel ? 1.75 : 1.5) * ech, W = Math.round(w * d), H = Math.round(h * d); if (toile.width !== W || toile.height !== H) { toile.width = W; toile.height = H; } if (!G.C || G.W !== W || G.H !== H) taille(W, H);
+  const dem = [w / 2 / F, h / 2 / F], rot = [Math.cos(c.roll), Math.sin(c.roll)], pan = [c.p[0] * .016, c.p[1] * .016], dec = decale(c), hor = c.tilt - T0 - (tel ? .30 : .16) * dem[1], sol = hor > -dem[1] - .5;
+  gl.disable(gl.BLEND);
+  let o = G.pciel; vers(G.C.ciel); gl.useProgram(o.p); lie(o.u.voie, G.voie, 0); gl.uniform2fv(o.u.dem, dem); gl.uniform2fv(o.u.rot, rot); gl.uniform2f(o.u.dep, pan[0] - dec[0], pan[1] - dec[1]);
+  for (const [k, v] of Object.entries({hor, tps, aur: c.aur, ouv: c.ouv, jour: c.jour, cx: dec[0]})) gl.uniform1f(o.u[k], v); carre();
+  vers(G.C.scene); o = G.copie; gl.useProgram(o.p); lie(o.u.s, G.C.ciel.t, 0); carre();
   gl.enable(gl.BLEND); gl.blendFunc(gl.ONE, gl.ONE); o = G.pts; gl.useProgram(o.p); gl.uniform2fv(o.u.dem, dem); gl.uniform2fv(o.u.rot, rot); gl.uniform2fv(o.u.dec, dec); gl.uniform1f(o.u.ech, d); gl.uniform1f(o.u.tps, tps);
-  gl.uniform1f(o.u.mode, 0); gl.uniform3f(o.u.cam, pan[0], pan[1], 0); points(...G.ciel);
-  if (c.tilt < 1.2) { gl.uniform1f(o.u.mode, 1); gl.uniform3fv(o.u.cam, c.p); points(...G.vol); }
-  /* les cinq étoiles, de loin puis de près */
-  const P = E.map(e => ({e, q: projette(c, e.p)})).filter(s => s.q).map(s => ({...s, r: s.e.r / s.q[2]})).sort((a, b) => b.q[2] - a.q[2]), loin = [];
-  for (const {e, q, r} of P) { const px = r * F, f = borne(1 - (px - 16) / 50); if (f > 0) { const k = f * (.55 + .45 * e.m); loin.push(q[0], q[1], 1, (tel ? 96 : 150) * e.m + px * 3, ...e.c[1].map(v => (v * .75 + .25) * k)); } }
-  if (loin.length) { gl.bindBuffer(gl.ARRAY_BUFFER, G.feu); gl.bufferData(gl.ARRAY_BUFFER, new Float32Array(loin), gl.DYNAMIC_DRAW); gl.uniform1f(o.u.mode, 0); gl.uniform3f(o.u.cam, 0, 0, 0); gl.uniform2f(o.u.rot, 1, 0); gl.uniform2f(o.u.dec, 0, 0); points(G.feu, loin.length / 7); }
-  gl.blendFunc(gl.ONE, gl.ONE_MINUS_SRC_ALPHA); o = G.sol; gl.useProgram(o.p); gl.uniform2fv(o.u.dem, dem); gl.uniform1f(o.u.tps, tps); carre();
-  for (const {e, q, r} of P) {
-    const px = r * F; if (px < 6 || Math.abs(q[0]) - r * (e.disque ? 4.2 : 3.1) > dem[0] || Math.abs(q[1]) - r * (e.disque ? 4.2 : 3.1) > dem[1]) continue;
-    gl.uniform2f(o.u.c, q[0], q[1]); gl.uniform1f(o.u.r, r); gl.uniform1f(o.u.et, e.disque ? 4.2 : 3.1); gl.uniform1f(o.u.px, px * d); gl.uniform1f(o.u.gra, e.z * .37); gl.uniform1f(o.u.disque, e.disque ? 1 : 0); gl.uniform1f(o.u.gain, borne((px - 6) / 30));
-    e.c.forEach((k, n) => gl.uniform3fv(o.u['c' + n], k)); gl.drawArrays(gl.TRIANGLE_STRIP, 0, 4);
+  const nuit = 1 - c.jour; gl.uniform1f(o.u.op0, nuit);
+  if (nuit > .01) {
+    gl.uniform1f(o.u.mode, 0); gl.uniform3f(o.u.cam, pan[0], pan[1], 0); points(...G.dots);
+    if (c.tilt < 1.2) { gl.uniform1f(o.u.mode, 1); gl.uniform3fv(o.u.cam, c.p); points(...G.vol); }
   }
+  const P = E.map(e => ({e, q: projette(c, e.p)})).filter(s => s.q).map(s => ({...s, r: s.e.r / s.q[2]})).sort((a, b) => b.q[2] - a.q[2]), loin = [];
+  for (const {e, q, r} of P) { const px = r * F, f = borne(1 - (px - 14) / 40) * nuit; if (f > 0) { const k = f * (.6 + .5 * e.m); loin.push(q[0], q[1], 1, (tel ? 110 : 190) * e.m + px * 3, ...e.c[1].map(v => (v * .85 + .15) * k)); } }
+  if (loin.length) { gl.bindBuffer(gl.ARRAY_BUFFER, G.feu); gl.bufferData(gl.ARRAY_BUFFER, new Float32Array(loin), gl.DYNAMIC_DRAW); gl.uniform1f(o.u.op0, 1); gl.uniform1f(o.u.mode, 0); gl.uniform3f(o.u.cam, 0, 0, 0); gl.uniform2f(o.u.rot, 1, 0); gl.uniform2f(o.u.dec, 0, 0); points(G.feu, loin.length / 7); }
+  gl.blendFunc(gl.ONE, gl.ONE_MINUS_SRC_ALPHA);
+  if (sol) {
+    o = G.psol; gl.useProgram(o.p); lie(o.u.s, G.C.ciel.t, 0); gl.uniform2fv(o.u.dem, dem); for (const [k, v] of Object.entries({hor, H: c.H, zc: c.zc, jour: c.jour})) gl.uniform1f(o.u[k], v); carre();
+    o = G.pfl; gl.useProgram(o.p); lie(o.u.s, G.C.ciel.t, 0); lie(o.u.fl, G.atlas, 1); gl.uniform2fv(o.u.dem, dem); for (const [k, v] of Object.entries({hor, H: c.H, zc: c.zc, jour: c.jour, tps})) gl.uniform1f(o.u[k], v);
+    gl.bindBuffer(gl.ARRAY_BUFFER, G.q); gl.vertexAttribPointer(0, 2, gl.FLOAT, false, 0, 0); gl.bindBuffer(gl.ARRAY_BUFFER, G.fl[0]); gl.enableVertexAttribArray(1); gl.vertexAttribPointer(1, 4, gl.FLOAT, false, 0, 0); gl.vertexAttribDivisor(1, 1); gl.drawArraysInstanced(gl.TRIANGLE_STRIP, 0, 4, G.fl[1]); gl.vertexAttribDivisor(1, 0); gl.disableVertexAttribArray(1);
+  }
+  o = G.past; gl.useProgram(o.p); gl.uniform2fv(o.u.dem, dem); gl.uniform1f(o.u.tps, tps); gl.uniform1f(o.u.u, c.u || 0);
+  for (const {e, q, r} of P) {
+    const px = r * F, et = ETENDUE[e.forme]; if (px < 5 || Math.abs(q[0]) - r * et > dem[0] || Math.abs(q[1]) - r * et > dem[1]) continue;
+    gl.uniform2f(o.u.c, q[0], q[1]); gl.uniform1f(o.u.r, r); gl.uniform1f(o.u.et, et); gl.uniform1f(o.u.px, px * d); gl.uniform1f(o.u.forme, e.forme); gl.uniform1f(o.u.gain, borne((px - 5) / 40)); e.c.forEach((k, n) => gl.uniform3fv(o.u['c' + n], k)); carre();
+  }
+  o = G.ppe; gl.useProgram(o.p); gl.uniform2fv(o.u.dem, dem); const bas = borne(c.tilt / T0 * 1.6 - .35); for (const [k, v] of Object.entries({ech: d, tps, mont: (T0 - c.tilt) * 2.2 + c.p[2] * .10, neige: bas, jour: c.jour, F, op0: mix(.16, 1, bas)})) gl.uniform1f(o.u[k], v);
+  gl.bindBuffer(gl.ARRAY_BUFFER, G.pet[0]); gl.vertexAttribPointer(0, 4, gl.FLOAT, false, 0, 0); gl.drawArrays(gl.POINTS, 0, G.pet[1]);
+  gl.disable(gl.BLEND);
+  const passe = (pr, src, dst, px, seuil) => { vers(dst); gl.useProgram(pr.p); lie(pr.u.s, src.t, 0); gl.uniform2f(pr.u.px, ...px); if (pr.u.seuil) gl.uniform1f(pr.u.seuil, seuil); carre(); }, {scene, a1, a2, b1, b2} = G.C;
+  passe(G.pclair, scene, a1, [1 / W, 1 / H], mix(.42, .86, c.jour)); passe(G.pflou, a1, a2, [1 / a1.W, 0]); passe(G.pflou, a2, a1, [0, 1 / a1.H]);
+  passe(G.pclair, a1, b1, [1 / a1.W, 1 / a1.H], -1); passe(G.pflou, b1, b2, [1 / b1.W, 0]); passe(G.pflou, b2, b1, [0, 1 / b1.H]);
+  vers(null); o = G.pfin; gl.useProgram(o.p); lie(o.u.s, scene.t, 0); lie(o.u.b1, a1.t, 1); lie(o.u.b2, b1.t, 2); gl.uniform1f(o.u.jour, c.jour); gl.uniform1f(o.u.grain, ANIM ? tps * 60 % 97 : 0); carre();
 };
 
 /* Étiquettes et tracé de la constellation */
-$('#etis').innerHTML = E.map((e, i) => `<button type="button" class="eti" data-i="${i}" tabindex="-1"><b>${e.a}</b>${e.n}</button>`).join('');
-const etis = $$('.eti'), fil = $('#fil'), trait = $('#fil path'), sol = $('#sol'), coteE = [[-1, -1], [1, -1], [-1, 1], [1, -1], [-1, 1]];
-const va = i => scrollTo({top: i === 8 ? 1e9 : i > 1 && i < 7 ? mix(...Z[i], .4) : Z[i][0] + 2, behavior: ANIM ? 'smooth' : 'auto'});
-etis.forEach((b, i) => { b.onclick = () => va(i + 2); });
+$('#etis').innerHTML = E.map((e, i) => `<button type="button" class="eti" data-i="${i}" tabindex="-1"><b>${e.n}</b>${e.a}</button>`).join('');
+const etis = $$('.eti'), fil = $('#fil'), trait = $('#fil path'), coteE = [[-1, -1], [1, -1], [-1, 1], [1, -1], [-1, 1]];
+const va = i => scrollTo({top: i === DER ? 1e9 : acte(i) ? mix(...Z[i], .45) : Z[i][0] + 2, behavior: ANIM ? 'smooth' : 'auto'});
+etis.forEach((b, i) => { b.onclick = () => va(i + 3); });
 $$('a[href^="#"]').forEach(a => a.addEventListener('click', e => { const i = sections.findIndex(s => '#' + s.id === a.getAttribute('href')); if (i >= 0) { e.preventDefault(); va(i); } }));
 let lisse = null, deb = 0, dernier = 0, lent = 16, avant = -1;
 const image = t => {
   requestAnimationFrame(image); if (document.hidden) return; deb ||= t;
-  const y = scrollY; if (lisse === null || !ANIM) lisse = y; const ecart = y - lisse; lisse = Math.abs(ecart) < .4 ? y : lisse + ecart * .14;
+  const y = scrollY; if (lisse === null || !ANIM) lisse = y; const ecart = y - lisse; lisse = Math.abs(ecart) < .4 ? y : lisse + ecart * .12;
   if (!ANIM && !sale && y === avant) return; avant = y; sale = false;
   const s = etat(lisse), c = camera(s), fixe = s.i === s.j;
-  vues.forEach((v, k) => { const o = k === 8 || (k === 7 && tel) ? 1 : fixe ? +(k === s.i) : k === s.i ? borne(1 - s.t * 5) : k === s.j ? borne((s.t - .76) / .2) : 0; v.style.opacity = o; v.style.visibility = o > .01 ? '' : 'hidden'; });
-  const ciel = k => k === 1 || k === 7, W1 = fixe ? +ciel(s.i) : ciel(s.j) ? borne((s.t - .72) / .25) : ciel(s.i) ? borne(1 - s.t * 5) : 0;
+  vues.forEach((v, k) => { const o = k === DER ? (s.j === DER ? (fixe ? 1 : borne((s.t - .55) / .35)) : 0) : k === 8 && tel ? 1 : fixe ? +(k === s.i) : k === s.i ? borne(1 - s.t * 5) : k === s.j ? borne((s.t - .76) / .2) : 0; v.style.opacity = o; v.style.visibility = o > .01 ? '' : 'hidden'; });
+  const W1 = fixe ? +ciel(s.i) : ciel(s.j) ? borne((s.t - .72) / .25) : ciel(s.i) ? borne(1 - s.t * 5) : 0;
   const pos = E.map(e => { const q = projette(c, e.p); return q && [w / 2 + q[0] * F, h / 2 - q[1] * F]; });
   fil.style.opacity = W1 * .62;
-  etis.forEach((b, k) => { const p = pos[k], vu = W1 > .02 && p; b.style.opacity = W1; b.style.visibility = vu ? 'visible' : 'hidden'; b.tabIndex = W1 > .5 ? 0 : -1; if (vu) { const [a, d] = tel && !k ? [1, 1] : coteE[k], g = tel ? 8 : 16; b.style.transform = `translate(${p[0] + (a < 0 ? -b.offsetWidth - g : g)}px,${p[1] + (d < 0 ? -b.offsetHeight + 8 : -8)}px)`; } });
-  if (W1 > .01 && pos.every(Boolean)) trait.setAttribute('d', pos.slice(1).map((p, k) => { const a = pos[k], n = 16 / Math.hypot(p[0] - a[0], p[1] - a[1]), f = s.j === 1 && s.i === 0 ? borne(W1 * 4 - k) : 1, m = n + (1 - 2 * n) * f; return f ? `M${mix(a[0], p[0], n)} ${mix(a[1], p[1], n)}L${mix(a[0], p[0], m)} ${mix(a[1], p[1], m)}` : ''; }).join(''));
-  const bas = 1 - c.tilt / 2.25; sol.style.translate = `0 ${bas * h * .95}px`; sol.style.visibility = bas > .8 ? 'hidden' : '';
+  etis.forEach((b, k) => { const p = pos[k], vu = W1 > .02 && p; b.style.opacity = W1; b.style.visibility = vu ? 'visible' : 'hidden'; b.tabIndex = W1 > .5 ? 0 : -1; if (vu) { const [a, d] = w <= 1180 && !k ? [1, 1] : w <= 1180 && k === 3 ? [-1, 1] : coteE[k], g = tel ? 8 : 18; b.style.transform = `translate(${p[0] + (a < 0 ? -b.offsetWidth - g : g)}px,${p[1] + (d < 0 ? -b.offsetHeight + 8 : -8)}px)`; } });
+  if (W1 > .01 && pos.every(Boolean)) trait.setAttribute('d', pos.slice(1).map((p, k) => { const a = pos[k], n = 20 / Math.hypot(p[0] - a[0], p[1] - a[1]), f = s.j === 2 && s.i === 1 ? borne(W1 * 4 - k) : 1, m = n + (1 - 2 * n) * f; return f ? `M${mix(a[0], p[0], n)} ${mix(a[1], p[1], n)}L${mix(a[0], p[0], m)} ${mix(a[1], p[1], m)}` : ''; }).join(''));
   document.documentElement.classList.toggle('parti', s.i > 0);
   if (!ANIM) toile.style.opacity = fixe ? 1 : Math.abs(2 * s.t - 1) ** .6;
-  if (G) { peint(c, ANIM ? (t - deb) / 1000 : 20); if (ANIM) { lent = mix(lent, Math.min(80, t - dernier), .05); if (lent > 27 && ech > .5 && t - deb > 3000) { ech *= .8; lent = 16; } } }
+  if (G?.atlas && G.voie) { peint(c, ANIM ? (t - deb) / 1000 + 20 : 20); if (ANIM) { lent = mix(lent, Math.min(80, t - dernier), .05); if (lent > 27 && ech > .5 && t - deb > 3000) { ech *= .8; lent = 16; } } }
   dernier = t;
 };
 addEventListener('resize', mesure); parle(new URLSearchParams(location.search).get('lang') || garde.langue || 'fr');
 $$('[data-l]').forEach(b => { b.onclick = () => { parle(b.dataset.l); try { localStorage.langue = b.dataset.l; } catch {} }; });
 if (gl) {
-  try { prepare(); } catch (e) { console.error(e); G = null; }
-  toile.addEventListener('webglcontextlost', e => { e.preventDefault(); G = null; }); toile.addEventListener('webglcontextrestored', () => { prepare(); sale = true; });
+  const lance = () => prepare().then(() => { sale = true; }).catch(e => { console.error(e); G = null; });
+  lance(); toile.addEventListener('webglcontextlost', e => { e.preventDefault(); G = null; }); toile.addEventListener('webglcontextrestored', lance);
 }
 document.fonts?.ready.then(mesure); addEventListener('load', mesure); requestAnimationFrame(image);
 }
