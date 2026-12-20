@@ -1,652 +1,339 @@
-<!doctype html>
-<html lang="fr" dir="ltr">
+<!DOCTYPE html>
+<html lang="fr">
 <head>
-  <meta charset="utf-8">
-  <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
-  <title>Enzo Bouarab — Technicien Supérieur Systèmes &amp; Réseaux</title>
-  <meta name="description" content="Portfolio d'Enzo Bouarab, Technicien Supérieur Systèmes et Réseaux (TSSR, titre pro niveau 5, MODE 83), stage chez XEFI Aubagne. Active Directory, réseaux LAN/WAN, TCP/IP, PowerShell. Disponible fin décembre 2026 en région PACA.">
-  <meta name="author" content="Enzo Bouarab">
-  <meta name="robots" content="index, follow">
-  <meta name="color-scheme" content="dark light">
-  <meta name="theme-color" content="#050a1c">
-
-  <link rel="canonical" href="https://kikenzozo.github.io/CV/">
-  <meta property="og:type" content="website">
-  <meta property="og:url" content="https://kikenzozo.github.io/CV/">
-  <meta property="og:locale" content="fr_FR">
-  <meta property="og:title" content="Enzo Bouarab — Technicien Supérieur Systèmes &amp; Réseaux">
-  <meta property="og:description" content="Technicien systèmes &amp; réseaux, stage chez XEFI Aubagne. Disponible fin décembre 2026 — région PACA.">
-  <meta property="og:image" content="https://kikenzozo.github.io/CV/images/og-cover.png">
-  <meta property="og:image:width" content="1200">
-  <meta property="og:image:height" content="630">
-  <meta property="og:image:alt" content="Enzo Bouarab, Technicien Systèmes &amp; Réseaux">
-  <meta name="twitter:card" content="summary_large_image">
-
-  <link rel="icon" href="images/favicon.svg" type="image/svg+xml">
-  <link rel="icon" href="images/favicon-32x32.png" sizes="32x32" type="image/png">
-  <link rel="apple-touch-icon" href="images/apple-touch-icon.png">
-  <link rel="manifest" href="site.webmanifest">
-
-  <!-- Thème appliqué avant la première peinture : aucun flash. Choix mémorisé, sinon préférence système. -->
-  <script>
-    (function () {
-      var t;
-      try { t = localStorage.getItem('theme'); } catch (e) {}
-      if (t !== 'light' && t !== 'dark') t = matchMedia('(prefers-color-scheme: light)').matches ? 'light' : 'dark';
-      document.documentElement.dataset.theme = t;
-      try {
-        if (!sessionStorage.getItem('booted') && !matchMedia('(prefers-reduced-motion: reduce)').matches) {
-          document.documentElement.classList.add('is-booting');
-          sessionStorage.setItem('booted', '1');
-        }
-      } catch (e) {}
-    })();
-  </script>
-  <link rel="preload" href="fonts/barlow-condensed-800i.woff2" as="font" type="font/woff2" crossorigin>
-  <link rel="preload" href="fonts/barlow-400.woff2" as="font" type="font/woff2" crossorigin>
-  <link rel="stylesheet" href="css/styles.css">
-  <link rel="stylesheet" href="css/fx.css">
-  <script type="module" src="js/main.js"></script>
-  <script type="module" src="js/fx.js"></script>
-
-  <script type="application/ld+json">
-  {
-    "@context": "https://schema.org",
-    "@type": "Person",
-    "url": "https://kikenzozo.github.io/CV/",
-    "name": "Enzo Bouarab",
-    "jobTitle": "Technicien Supérieur Systèmes et Réseaux",
-    "email": "mailto:enzo.bouarab1@gmail.com",
-    "telephone": "+33743555679",
-    "address": { "@type": "PostalAddress", "addressLocality": "Saint-Maximin-la-Sainte-Baume", "postalCode": "83470", "addressCountry": "FR" },
-    "knowsLanguage": ["fr", "en", "ja"],
-    "alumniOf": { "@type": "EducationalOrganization", "name": "MODE 83", "url": "https://mode83.net/site/" },
-    "knowsAbout": ["Active Directory", "PowerShell", "Bash", "TCP/IP", "DNS", "DHCP", "Réseaux LAN/WAN", "Virtualisation", "Sécurité informatique"]
-  }
-  </script>
+<meta charset="utf-8">
+<title>Enzo Bouarab, CV</title>
+<meta name="description" content="Enzo Bouarab, développeur web et technicien systèmes et réseaux dans le Var. Son parcours en cinq étoiles, en français, anglais et japonais.">
+<meta name="author" content="Enzo Bouarab">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<meta name="theme-color" content="#14202f"><meta name="color-scheme" content="dark">
+<link rel="canonical" href="https://kikenzozo.github.io/CV/">
+<meta property="og:type" content="profile"><meta property="og:locale" content="fr_FR"><meta property="og:url" content="https://kikenzozo.github.io/CV/"><meta property="og:title" content="Enzo Bouarab, CV"><meta property="og:description" content="Développeur web et technicien systèmes et réseaux dans le Var."><meta property="og:image" content="https://kikenzozo.github.io/CV/images/apercu.jpg"><meta property="og:image:width" content="1200"><meta property="og:image:height" content="630"><meta name="twitter:card" content="summary_large_image">
+<link rel="icon" href="images/favicon.svg" type="image/svg+xml"><link rel="icon" href="images/favicon-32x32.png" sizes="32x32" type="image/png"><link rel="apple-touch-icon" href="images/apple-touch-icon.png"><link rel="manifest" href="site.webmanifest">
+<link rel="preconnect" href="https://fonts.googleapis.com"><link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Shippori+Mincho:wght@400;500;600&family=Zen+Kaku+Gothic+New:wght@400;500;700&display=swap" rel="stylesheet">
+<script type="application/ld+json">{"@context":"https://schema.org","@type":"Person","name":"Enzo Bouarab","jobTitle":"Développeur web, technicien systèmes et réseaux","url":"https://kikenzozo.github.io/CV/","email":"mailto:Bouarab.Enzo@proton.me","address":{"@type":"PostalAddress","addressRegion":"Var","addressCountry":"FR"},"knowsLanguage":["fr","en","ja"]}</script>
+<style>
+:root{--nuit:#14202f;--blanc:#f4f2ec;--doux:#c9d2de;--lampe:#ffbf6b;--m:clamp(18px,4.4vw,84px);--s:"Shippori Mincho","Yu Mincho",Georgia,serif;--t:"Zen Kaku Gothic New","Yu Gothic",system-ui,sans-serif}
+*{box-sizing:border-box;min-width:0}
+html{background:var(--nuit);color:var(--blanc);-webkit-text-size-adjust:100%}
+body{margin:0;font:400 18px/1.6 var(--t);overflow-x:clip}
+h1,h2,p,dl,dd,ul{margin:0;padding:0}
+h1,h2,.an{font-family:var(--s);font-weight:400;letter-spacing:-.035em;line-height:1}
+a{color:inherit;text-underline-offset:.25em;text-decoration-thickness:1px}
+button{font:inherit;color:inherit;background:none;border:0;padding:0;cursor:pointer}
+:focus-visible{outline:2px solid var(--lampe);outline-offset:5px}
+.saut{position:fixed;left:-999px}.saut:focus{left:12px;top:12px;z-index:20;background:var(--blanc);color:var(--nuit);padding:12px}
+#ciel,#fil{position:fixed;inset:0;width:100%;height:100vh;height:100lvh;pointer-events:none}
+#ciel{background:linear-gradient(#111b2b,#1d2c40 62%,#33465a)}
+#fil{z-index:1;stroke:#fff;stroke-width:1;fill:none;opacity:0}
+#sol{position:fixed;bottom:0;left:50%;width:max(100vw,calc(50svh*3.95));max-width:1920px;transform:translateX(-50%);pointer-events:none;will-change:translate}
+#sol img{display:block;width:100%;height:auto}
+@media(min-width:1921px){#sol{-webkit-mask:linear-gradient(90deg,transparent,#000 12%,#000 88%,transparent);mask:linear-gradient(90deg,transparent,#000 12%,#000 88%,transparent)}}
+.eti{position:fixed;left:0;top:0;z-index:4;text-align:left;line-height:1.25;padding:10px;font-size:15px;color:var(--doux);opacity:0;visibility:hidden;white-space:nowrap}
+.eti b{display:block;font:500 23px/1.1 var(--s);color:#fff;letter-spacing:-.02em}
+.eti:hover b{color:var(--lampe)}
+.h{position:fixed;inset:0 0 auto;z-index:10;display:flex;justify-content:space-between;align-items:center;gap:16px;padding:14px var(--m);font-size:16px}
+/* voile léger pour lire le menu devant un soleil */
+.h::before{content:"";position:absolute;z-index:-1;inset:0 0 -34px;background:linear-gradient(#0c1420b3,#0c142000);opacity:0;transition:opacity .4s}.parti .h::before{opacity:1}
+.h a,.h button{min-height:44px;display:inline-flex;align-items:center;text-decoration:none;white-space:nowrap}
+.h a:hover,.h button:hover{text-decoration:underline}
+.h div{display:flex;gap:clamp(12px,1.7vw,28px);align-items:center}
+.h .nom{font:500 21px var(--s);letter-spacing:-.02em;opacity:0;visibility:hidden;transition:opacity .4s}.parti .h .nom{opacity:1;visibility:visible}
+.langues button{opacity:.75}.langues [aria-pressed=true]{opacity:1;text-decoration:underline}
+#mvt:not([hidden]){border:1px solid #ffffff73;padding:0 14px;min-height:40px}#mvt[hidden]{display:none}
+main{position:relative;z-index:3}
+section{position:relative}
+.vue{position:sticky;top:0;min-height:100svh;padding:88px var(--m) 8svh;display:flex;flex-direction:column;justify-content:center}
+#accueil{height:130svh}
+#accueil .vue{justify-content:flex-start;padding-top:clamp(84px,14svh,170px)}
+h1{font-size:min(12.2vw,25svh);letter-spacing:-.055em;line-height:.95;white-space:nowrap;margin-left:-.04em}
+#accueil p{font-size:clamp(18px,1.6vw,25px);line-height:1.45;max-width:34em;text-wrap:balance;margin-top:clamp(12px,2svh,26px)}
+#cassiopee,#savoir{height:150svh;margin-top:30svh}
+#cassiopee .vue>*{max-width:min(31vw,560px)}
+h2{font-size:clamp(38px,4.6vw,86px);text-wrap:balance}
+#cassiopee p{margin-top:26px}
+.etape{height:155svh;margin-top:45svh}
+.etape .vue{width:min(50vw,820px);padding-right:0}
+.etape.d .vue{margin-left:auto;padding:88px var(--m) 8svh 0;width:min(46vw,780px)}
+.an{font-size:clamp(84px,12.5vw,236px);letter-spacing:-.065em;line-height:.84;margin-left:-.04em;white-space:nowrap}
+.an small{font-size:.36em;letter-spacing:-.03em;margin-left:.35em}
+.etape h2{font-size:clamp(28px,2.9vw,54px);line-height:1.08;margin-top:.7em;letter-spacing:-.03em}
+.etape .lieu{font-weight:700;margin:.9em 0 .5em;color:#fff}
+.etape p:not(.an){max-width:32em}
+.etape .astre{margin-top:2em;padding-top:1em;border-top:1px solid #ffffff59;font-size:16px;color:var(--doux)}
+.b{display:inline-flex;align-items:center;min-height:50px;padding:0 24px;background:var(--blanc);color:var(--nuit);font-weight:700;text-decoration:none}
+.b:hover{background:var(--lampe)}.b.v{background:#14202fb3;color:#fff;box-shadow:inset 0 0 0 1px #ffffff8c}.b.v:hover{background:#fff;color:var(--nuit)}
+.etape .b{margin-top:26px;align-self:flex-start}
+#savoir .vue>*{max-width:min(43vw,820px)}
+#savoir dl{margin-top:clamp(18px,3.4svh,42px);border-top:1px solid #ffffff59}
+#savoir dl div{display:grid;grid-template-columns:minmax(0,.8fr) minmax(0,2.2fr);gap:6px 24px;padding:clamp(8px,1.5svh,17px) 0;border-bottom:1px solid #ffffff2e;line-height:1.45}
+dt{font:500 21px/1.3 var(--s)}
+#contact{min-height:100svh;margin-top:70svh;padding:clamp(80px,12svh,140px) var(--m) 0;display:flex;flex-direction:column;background:linear-gradient(#0c142000 86%,#0c1420d9)}
+#contact h2{font-size:min(8.6vw,17svh);letter-spacing:-.05em}
+.qui{display:grid;grid-template-columns:auto auto minmax(0,1fr);gap:20px 40px;align-items:center;margin-top:clamp(18px,3.4svh,40px)}
+.qui img{width:clamp(84px,14svh,150px);height:auto;display:block}
+.qui ul{list-style:none;font:500 clamp(21px,2.1vw,36px)/1.35 var(--s);letter-spacing:-.02em;overflow-wrap:anywhere}
+.qui p{max-width:28em;font-size:17px;line-height:1.5}
+.bs{display:flex;flex-wrap:wrap;gap:12px;margin-top:clamp(16px,3svh,30px)}
+footer{margin-top:auto;padding:24px 0;display:flex;flex-wrap:wrap;gap:4px 26px;justify-content:space-between;font-size:15px;color:#dfe5ec}
+:lang(ja) h1{letter-spacing:-.055em}:lang(ja) h2,:lang(ja) .an small{letter-spacing:0}:lang(ja) h2{line-height:1.3;word-break:auto-phrase}:lang(ja) #contact h2{font-size:min(8vw,13svh);letter-spacing:0}
+@media(max-width:860px){
+ body{font-size:17px}
+ #sol{width:calc(44svh*3.95);transform:translateX(-39%)}
+ .h{padding:8px var(--m);font-size:15px}.h .nom{font-size:18px}
+ h1{white-space:normal;font-size:min(24vw,17svh);line-height:.86}
+ .vue,.etape.d .vue,.etape .vue{width:auto;margin:0;padding:72px var(--m) max(26px,4svh);justify-content:flex-end}
+ #accueil .vue{padding-top:82px}
+ .etape .vue,.etape.d .vue,#cassiopee .vue{background:linear-gradient(#101a2800 46%,#101a28b8 72%)}#savoir .vue{background:linear-gradient(#101a2800 50svh,#101a28b8 72svh 92%,#101a2800)}
+ #cassiopee .vue>*,#savoir .vue>*{max-width:none}
+ .an{font-size:min(25vw,15svh);text-shadow:0 0 22px #101a28,0 0 5px #101a2899}.etape h2{font-size:29px;margin-top:.5em}.etape .lieu{margin:.5em 0 .3em}.etape p{line-height:1.5}.etape .astre{margin-top:1.1em;padding-top:.7em;font-size:15px}.etape .b{margin-top:16px}
+ #cassiopee p{margin-top:14px}
+ #savoir{height:auto;margin-top:60svh}#savoir .vue{position:relative;padding-top:63svh}
+ #savoir dl div{grid-template-columns:minmax(0,1fr);gap:0}
+ .eti{font-size:13px}.eti b{font-size:19px}
+ #contact{padding-top:76px}#contact h2{font-size:15vw}
+ .qui{grid-template-columns:auto minmax(0,1fr);gap:14px 16px}.qui img{width:76px}.qui ul{font-size:min(20px,5vw)}.qui p{grid-column:1/-1}
+ footer{font-size:14px;gap:0 18px}
+}
+@media(max-width:420px){.h .nom{display:none}.h>div{width:100%;justify-content:space-between}}
+</style>
 </head>
-
 <body>
-  <!-- Sprite d'icônes : un seul bloc inline, zéro requête réseau -->
-  <svg class="sprite" aria-hidden="true" focusable="false">
-    <symbol id="i-arrow" viewBox="0 0 24 24"><path d="M5 12h14M13 6l6 6-6 6"/></symbol>
-    <symbol id="i-download" viewBox="0 0 24 24"><path d="M12 4v11M7 10l5 5 5-5M5 20h14"/></symbol>
-    <symbol id="i-mail" viewBox="0 0 24 24"><rect x="3" y="5" width="18" height="14" rx="2"/><path d="m3 7 9 6 9-6"/></symbol>
-    <symbol id="i-phone" viewBox="0 0 24 24"><path d="M5 4h4l2 5-2.5 1.5a11 11 0 0 0 5 5L15 13l5 2v4a2 2 0 0 1-2 2A16 16 0 0 1 3 6a2 2 0 0 1 2-2"/></symbol>
-    <symbol id="i-pin" viewBox="0 0 24 24"><path d="M12 21s-7-6.2-7-11.5a7 7 0 0 1 14 0C19 14.8 12 21 12 21z"/><circle cx="12" cy="9.5" r="2.5"/></symbol>
-    <symbol id="i-shield" viewBox="0 0 24 24"><path d="M12 3 4 6v6c0 4.5 3.4 8.3 8 9 4.6-.7 8-4.5 8-9V6z"/><path d="m9 12 2 2 4-4"/></symbol>
-    <symbol id="i-server" viewBox="0 0 24 24"><rect x="3" y="4" width="18" height="7" rx="1.5"/><rect x="3" y="13" width="18" height="7" rx="1.5"/><path d="M7 7.5h.01M7 16.5h.01M11 7.5h6M11 16.5h6"/></symbol>
-    <symbol id="i-network" viewBox="0 0 24 24"><rect x="9" y="3" width="6" height="5" rx="1"/><rect x="2" y="16" width="6" height="5" rx="1"/><rect x="16" y="16" width="6" height="5" rx="1"/><path d="M12 8v4M5 16v-4h14v4"/></symbol>
-    <symbol id="i-terminal" viewBox="0 0 24 24"><rect x="3" y="4" width="18" height="16" rx="2"/><path d="m7 9 3 3-3 3M13 15h4"/></symbol>
-    <symbol id="i-lock" viewBox="0 0 24 24"><rect x="4" y="10" width="16" height="11" rx="2"/><path d="M8 10V7a4 4 0 0 1 8 0v3"/></symbol>
-    <symbol id="i-check" viewBox="0 0 24 24"><path d="m5 12 5 5 9-10"/></symbol>
-    <symbol id="i-clock" viewBox="0 0 24 24"><circle cx="12" cy="12" r="9"/><path d="M12 7v5l3 2"/></symbol>
-    <symbol id="i-car" viewBox="0 0 24 24"><path d="M4 16v-4l2-5h12l2 5v4zM4 16v2M20 16v2"/><circle cx="8" cy="13.5" r="1"/><circle cx="16" cy="13.5" r="1"/></symbol>
-    <symbol id="i-lang" viewBox="0 0 24 24"><circle cx="12" cy="12" r="9"/><path d="M3 12h18M12 3c3 3.5 3 14.5 0 18M12 3c-3 3.5-3 14.5 0 18"/></symbol>
-    <symbol id="i-target" viewBox="0 0 24 24"><circle cx="12" cy="12" r="9"/><circle cx="12" cy="12" r="5"/><circle cx="12" cy="12" r="1"/></symbol>
-    <symbol id="i-school" viewBox="0 0 24 24"><path d="m2 9 10-5 10 5-10 5z"/><path d="M6 11v5c3 2.5 9 2.5 12 0v-5"/></symbol>
-    <symbol id="i-cpu" viewBox="0 0 24 24"><rect x="6" y="6" width="12" height="12" rx="1.5"/><rect x="9.5" y="9.5" width="5" height="5"/><path d="M9 2v4M15 2v4M9 18v4M15 18v4M2 9h4M2 15h4M18 9h4M18 15h4"/></symbol>
-    <symbol id="i-file" viewBox="0 0 24 24"><path d="M14 3H6v18h12V7z"/><path d="M14 3v4h4M9 13h6M9 17h6"/></symbol>
-    <symbol id="i-send" viewBox="0 0 24 24"><path d="m3 11 18-8-8 18-2-8z"/></symbol>
-    <symbol id="i-bolt" viewBox="0 0 24 24"><path d="M13 2 4 14h7l-1 8 9-12h-7z"/></symbol>
-    <symbol id="i-sun" viewBox="0 0 24 24"><circle cx="12" cy="12" r="4"/><path d="M12 2v2M12 20v2M4.9 4.9l1.4 1.4M17.7 17.7l1.4 1.4M2 12h2M20 12h2M4.9 19.1l1.4-1.4M17.7 6.3l1.4-1.4"/></symbol>
-    <symbol id="i-moon" viewBox="0 0 24 24"><path d="M20 14.5A8 8 0 0 1 9.5 4a8 8 0 1 0 10.5 10.5z"/></symbol>
-  </svg>
+<a class="saut" href="#cassiopee" data-t="saut">Aller au parcours</a>
+<canvas id="ciel" aria-hidden="true"></canvas>
+<svg id="fil" aria-hidden="true"><path/></svg>
+<picture id="sol"><source media="(max-width:860px)" srcset="images/observatoire-tel.webp"><img src="images/observatoire.webp" width="1920" height="486" alt="" fetchpriority="high"></picture>
+<div id="etis"></div>
+<header class="h"><a class="nom" href="#accueil">Enzo Bouarab</a><div><button type="button" id="mvt" hidden data-t="mvt">Activer les animations</button><div class="langues" role="group" aria-label="Langue"><button type="button" data-l="fr" lang="fr" aria-pressed="true">FR</button><button type="button" data-l="en" lang="en" aria-pressed="false">EN</button><button type="button" data-l="ja" lang="ja" aria-pressed="false">日本語</button></div><a href="#contact" data-t="contact">Contact</a></div></header>
+<main>
+<section id="accueil"><div class="vue"><h1>Enzo Bouarab</h1><p data-t="role">Développeur web, technicien systèmes et réseaux. Dans le Var.</p></div></section>
+<section id="cassiopee"><div class="vue"><h2 data-t="c1">Cinq étoiles, cinq étapes</h2><p data-t="c2">Cassiopée, vue du Var le 20 décembre à 19 h, vers le nord et très haut. Chaque étoile est une étape de mon parcours.</p></div></section>
+<section class="etape" id="e1"><div class="vue"><p class="an">2019</p><h2 data-t="a1">Bac technologique STI2D</h2><p class="lieu" data-t="b1">Lycée Jean-Perrin</p><p data-t="d1">Sciences et technologies de l'industrie et du développement durable. Mes premiers systèmes techniques.</p><p class="astre" data-t="s1">Caph, à 55 années-lumière. Environ 6 800 °C en surface.</p></div></section>
+<section class="etape d" id="e2"><div class="vue"><p class="an">2022<small data-t="j2">à 2023</small></p><h2 data-t="a2">Employé polyvalent</h2><p class="lieu" data-t="b2">MSGEAR, sport automobile</p><p data-t="d2">Un poste polyvalent dans une entreprise du sport automobile.</p><p class="astre" data-t="s2">Schedar, à 228 années-lumière. Une géante orange, environ 4 300 °C.</p></div></section>
+<section class="etape" id="e3"><div class="vue"><p class="an">2026</p><h2 data-t="a3">Technicien supérieur systèmes et réseaux</h2><p class="lieu" data-t="b3">MODE 83, Draguignan</p><p data-t="d3">Titre professionnel de niveau 5 (bac+2), fin de formation en décembre 2026. Systèmes, réseaux, sécurité et maintenance.</p><p class="astre" data-t="s3">Gamma Cassiopeiae, à 550 années-lumière. Elle tourne si vite qu'un disque de gaz l'entoure.</p></div></section>
+<section class="etape d" id="e4"><div class="vue"><p class="an">2026<small data-t="j3">août</small></p><h2 data-t="a4">Stage technicien systèmes et réseaux</h2><p class="lieu" data-t="b4">XEFI, Aubagne</p><p data-t="d4">Huit semaines chez un prestataire de services informatiques pour les entreprises, du 31 août au 23 octobre.</p><p class="astre" data-t="s4">Ruchbah, à 99 années-lumière. Blanche, environ 7 700 °C.</p></div></section>
+<section class="etape" id="e5"><div class="vue"><p class="an">2026<small data-t="j5">décembre</small></p><h2 data-t="a5">Développeur web indépendant</h2><p class="lieu" data-t="b5">Var</p><p data-t="d5">Des sites pour les artisans et les commerces, en ligne en 3 jours.</p><a class="b" href="https://kikenzozo.github.io/" data-t="pf">Voir le portfolio</a><p class="astre" data-t="s5">Segin, à 410 années-lumière environ. Bleue, environ 15 000 °C.</p></div></section>
+<section id="savoir"><div class="vue"><h2 data-t="k0">Ce que je sais faire</h2><dl>
+<div><dt data-t="k1">Web</dt><dd data-t="v1">HTML, CSS, JavaScript, WebGL. Hébergement, nom de domaine, mise en ligne.</dd></div>
+<div><dt data-t="k2">Systèmes</dt><dd data-t="v2">Windows Server, Linux, Active Directory, machines virtuelles, PowerShell, Bash.</dd></div>
+<div><dt data-t="k3">Réseaux</dt><dd data-t="v3">LAN, WAN, VLAN, TCP/IP, DNS, DHCP, VPN, Wi-Fi d'entreprise.</dd></div>
+<div><dt data-t="k4">Équipe</dt><dd data-t="v4">Encadrement, relation client, support aux utilisateurs.</dd></div>
+<div><dt data-t="k5">Langues</dt><dd data-t="v5">Français maternel, anglais courant, japonais niveau N2.</dd></div>
+<div><dt data-t="k6">Certifications</dt><dd data-t="v6">Google IT Support, Cisco IT Essentials. CompTIA A+ en préparation.</dd></div></dl></div></section>
+<section id="contact"><h2 data-t="t0">On en parle&nbsp;?</h2><div class="qui"><img src="images/portrait.webp" width="360" height="360" alt="Enzo Bouarab" loading="lazy"><ul><li><a href="tel:+33743555679">07 43 55 56 79</a></li><li><a href="mailto:Bouarab.Enzo@proton.me">Bouarab.Enzo@proton.me</a></li></ul><p data-t="t1">Pour un site, dès maintenant. Pour un poste en systèmes et réseaux en région PACA, dès fin décembre 2026. Permis B.</p></div><div class="bs"><a class="b" href="enzo-bouarab-cv.pdf" data-t="t2">CV en PDF</a><a class="b v" href="https://kikenzozo.github.io/" data-t="pf">Voir le portfolio</a></div><footer><span data-t="f1">Les positions des étoiles sont réelles, les distances entre elles sont rapprochées.</span><a href="https://kikenzozo.github.io/#legal" data-t="f2">Mentions légales</a></footer></section>
+</main>
+<script>
+{
+const $ = s => document.querySelector(s), $$ = s => [...document.querySelectorAll(s)];
+const borne = (x, a = 0, b = 1) => Math.min(b, Math.max(a, x)), mix = (a, b, t) => a + (b - a) * t, doux = t => t * t * (3 - 2 * t);
+let garde = {}; try { garde = {anim: localStorage.anim, langue: localStorage.langue}; } catch {}
+const ANIM = garde.anim === '1' || !matchMedia('(prefers-reduced-motion:reduce)').matches;
+if (!ANIM) { $('#mvt').hidden = false; $('#mvt').onclick = () => { try { localStorage.anim = '1'; } catch {} location.reload(); }; }
 
-  <!-- Séquence de démarrage : jouée une fois par session (classe .boot posée dans le <head>), purement visuelle -->
-  <div class="boot" aria-hidden="true" data-boot>
-    <div class="boot__inner">
-      <ol class="boot__log">
-        <li>EB-BIOS 26.10 · POST <b>OK</b></li>
-        <li>Montage de /dev/enzo <b>OK</b></li>
-        <li>VLAN 10 · 20 · 99 en ligne <b>OK</b></li>
-        <li>Synchronisation GPO 24/24 <b>OK</b></li>
-        <li>Pare-feu · règles appliquées <b>OK</b></li>
-      </ol>
-      <p class="boot__name"><span>Enzo</span> <span>Bouarab</span></p>
-      <p class="boot__role">Technicien Supérieur Systèmes &amp; Réseaux</p>
-      <div class="boot__bar"><i></i></div>
-      <p class="boot__skip">Cliquez ou appuyez sur une touche pour passer</p>
-    </div>
-  </div>
+/* Langues : le français est dans la page */
+const T = {fr: {},
+en: {saut: 'Skip to my career', mvt: 'Turn on animations', contact: 'Contact', role: 'Web developer, systems and network technician. Based in the Var, southern France.', c1: 'Five stars, five steps', c2: 'Cassiopeia, seen from the Var on 20 December at 7 pm, facing north and very high up. Each star is a step in my career.', a1: 'Technological baccalaureate, STI2D', b1: 'Lycée Jean-Perrin', d1: 'Science and technology for industry and sustainable development. My first technical systems.', s1: 'Caph, 55 light years away. About 6,800 °C at the surface.', j2: 'to 2023', a2: 'General staff', b2: 'MSGEAR, motorsport', d2: 'A varied role in a motorsport company.', s2: 'Schedar, 228 light years away. An orange giant, about 4,300 °C.', j3: 'August', a3: 'Systems and network technician', b3: 'MODE 83, Draguignan', d3: 'Level 5 professional title (two years of higher education), ending in December 2026. Systems, networks, security and maintenance.', s3: 'Gamma Cassiopeiae, 550 light years away. It spins so fast that a disc of gas surrounds it.', a4: 'Placement, systems and network technician', b4: 'XEFI, Aubagne', d4: 'Eight weeks with an IT services provider for businesses, from 31 August to 23 October.', s4: 'Ruchbah, 99 light years away. White, about 7,700 °C.', j5: 'December', a5: 'Freelance web developer', b5: 'Var, France', d5: 'Websites for tradespeople and shops, online in 3 days.', pf: 'See the portfolio', s5: 'Segin, about 410 light years away. Blue, about 15,000 °C.', k0: 'What I can do', k1: 'Web', v1: 'HTML, CSS, JavaScript, WebGL. Hosting, domain names, launch.', k2: 'Systems', v2: 'Windows Server, Linux, Active Directory, virtual machines, PowerShell, Bash.', k3: 'Networks', v3: 'LAN, WAN, VLAN, TCP/IP, DNS, DHCP, VPN, business Wi-Fi.', k4: 'Team', v4: 'Team leadership, customer service, user support.', k5: 'Languages', v5: 'French (native), English (fluent), Japanese (N2).', k6: 'Certificates', v6: 'Google IT Support, Cisco IT Essentials. Preparing CompTIA A+.', t0: "Let's talk", t1: 'For a website, available now. For a systems and network job in the south of France, from the end of December 2026. Full driving licence.', t2: 'CV as PDF (French)', f1: 'Star positions are real, the distances between them are shortened.', f2: 'Legal notice'},
+ja: {saut: '経歴へ移動', mvt: 'アニメーションを有効にする', contact: '連絡先', role: 'Web開発者、システム・ネットワーク技術者。南フランス・ヴァール県。', c1: '五つの星、五つの歩み', c2: '12月20日19時、ヴァール県から見たカシオペヤ座。北の空、とても高い位置にあります。星のひとつひとつが、私の経歴の一歩です。', a1: '技術バカロレア（STI2D）', b1: 'ジャン・ペラン高校', d1: '産業技術と持続可能な開発を学び、初めて技術システムに触れました。', s1: 'カフ。55光年先、表面温度は約6,800℃。', j2: '〜2023', a2: '総合スタッフ', b2: 'MSGEAR（モータースポーツ）', d2: 'モータースポーツ関連の会社で、幅広い業務を担当しました。', s2: 'シェダル。228光年先、約4,300℃のオレンジ色の巨星。', j3: '8月', a3: 'システム・ネットワーク技術者', b3: 'MODE 83（ドラギニャン）', d3: '国家職業資格レベル5（高校卒業後2年相当）の課程を2026年12月に修了予定。システム、ネットワーク、セキュリティ、保守を学びました。', s3: 'カシオペヤ座ガンマ星。550光年先。自転がとても速く、ガスの円盤に囲まれています。', a4: 'システム・ネットワーク技術者の企業研修', b4: 'XEFI（オーバーニュ）', d4: '8月31日から10月23日までの8週間、企業向けITサービス会社で研修しました。', s4: 'ルクバー。99光年先、約7,700℃の白い星。', j5: '12月', a5: 'フリーランスWeb開発者', b5: 'フランス・ヴァール県', d5: '職人やお店のサイトを、3日で公開します。', pf: 'ポートフォリオを見る', s5: 'セギン。約410光年先、約15,000℃の青い星。', k0: 'できること', k1: 'Web', v1: 'HTML、CSS、JavaScript、WebGL。ホスティング、ドメイン、公開作業。', k2: 'システム', v2: 'Windows Server、Linux、Active Directory、仮想マシン、PowerShell、Bash。', k3: 'ネットワーク', v3: 'LAN、WAN、VLAN、TCP/IP、DNS、DHCP、VPN、企業向けWi-Fi。', k4: 'チーム', v4: 'チームの統率、接客、ユーザーサポート。', k5: '言語', v5: 'フランス語（母語）、英語（流暢）、日本語（N2）。', k6: '資格', v6: 'Google IT Support、Cisco IT Essentials。CompTIA A+は準備中。', t0: 'お話ししましょう', t1: 'Webサイトのご依頼は、今すぐ承ります。南フランスでのシステム・ネットワークの仕事は、2026年12月末から可能です。運転免許あり。', t2: '履歴書PDF（フランス語）', f1: '星の位置は実際のもの、星どうしの距離は縮めてあります。', f2: '法的表示'}};
+$$('[data-t]').forEach(e => { T.fr[e.dataset.t] = e.textContent; });
+const parle = l => {
+  if (!T[l]) l = 'fr';
+  document.documentElement.lang = l; $$('[data-t]').forEach(e => { e.textContent = T[l][e.dataset.t] ?? T.fr[e.dataset.t]; });
+  $$('[data-l]').forEach(b => b.setAttribute('aria-pressed', b.dataset.l === l)); mesure();
+};
 
-  <!-- Océan « Dark Hour » rendu en WebGL (js/ocean.js) ; le décor CSS reste en dessous en repli -->
-  <canvas class="ocean" aria-hidden="true" data-ocean></canvas>
-  <div class="grain" aria-hidden="true"></div>
+/* Les cinq étoiles. x, y : position dans le ciel du Var le 20/12/2026 à 19 h (projection centrale, agrandie 8 fois) */
+const E = [{n: 'Bac STI2D', a: '2019', x: -.790, y: .434, z: 8, r: .5, c: [[.78, .42, .14], [1, .80, .50], [1, .97, .88]], m: 1},
+ {n: 'MSGEAR', a: '2022', x: -.127, y: .624, z: 13, r: .62, c: [[.40, .07, .015], [.93, .33, .07], [1, .78, .42]], m: 1.08},
+ {n: 'MODE 83', a: '2026', x: -.062, y: -.027, z: 19, r: .36, c: [[.22, .40, .84], [.62, .78, 1], [.96, .98, 1]], m: 1.1, disque: 1},
+ {n: 'XEFI', a: '2026', x: .418, y: -.186, z: 25, r: .5, c: [[.36, .46, .70], [.74, .82, .96], [1, 1, 1]], m: .9},
+ {n: 'Web', a: '2026', x: .561, y: -.846, z: 32, r: .52, c: [[.10, .22, .62], [.42, .62, 1], [.90, .95, 1]], m: .78}];
+E.forEach(e => { e.p = [e.x * e.z, e.y * e.z, e.z]; e.r *= .1; });
+let w, h, F, tel, sale = true, A = [], Z = [];
+/* Les neuf arrêts de la caméra : le sol, la constellation, cinq étoiles, la constellation, le sol */
+const arret = i => {
+  if (i === 0 || i === 8) return {p: [0, 0, 0], tilt: 2.25, sx: 0, sy: 0, roll: 0};
+  if (i === 1 || i === 7) return {p: [0, 0, 0], tilt: 0, sx: tel ? .06 : i === 1 ? .17 : .27, sy: tel ? (i === 1 ? -.16 : -.2) : 0, roll: 0};
+  const e = E[i - 2], cote = i % 2 ? -1 : 1, H2 = h / 2 / F, L2 = w / 2 / F;
+  const taille = (tel ? Math.min(.74 * L2, .34 * H2) : .92 * H2) * e.r / .05, d = e.r / taille;
+  const ex = cote * (tel ? L2 * .3 : Math.max(L2 * .52, taille - L2 * .03)), ey = tel ? H2 * .58 : -H2 * .06;
+  return {p: [e.p[0] - ex * d, e.p[1] - ey * d, e.p[2] - d], d, cote, e, tilt: 0, sx: 0, sy: 0, roll: 0};
+};
+const sections = ['#accueil', '#cassiopee', '#e1', '#e2', '#e3', '#e4', '#e5', '#savoir', '#contact'].map($), vues = sections.map(s => s.querySelector('.vue') || s);
+const mesure = () => {
+  w = innerWidth; h = $('#ciel').clientHeight || innerHeight; tel = w <= 860; F = Math.min(h / 2, w * (tel ? .6 : .29));
+  A = sections.map((_, i) => arret(i));
+  const vh = innerHeight, fin = document.documentElement.scrollHeight - vh;
+  Z = sections.map((s, i) => { const t = s.getBoundingClientRect().top + scrollY, b = Math.max(t, t + s.offsetHeight - vh); return i === 0 ? [0, vh * .06] : i === 8 ? [Math.min(t, fin - 1), 1e9] : [t, b]; });
+  sale = true;
+};
+const etat = y => {
+  let i = 0; while (i < 8 && y >= Z[i + 1][0]) i++;
+  const [a, b] = Z[i];
+  if (y <= b || i === 8) return {i, j: i, t: 0, u: i === 8 ? 0 : borne((y - a) / Math.max(1, b - a))};
+  return {i, j: i + 1, t: borne((y - b) / (Z[i + 1][0] - b)), u: 1};
+};
+const pres = (a, k) => a.e ? a.p.map((v, n) => a.e.p[n] + (v - a.e.p[n]) * k) : a.p;
+const camera = ({i, j, t, u}) => {
+  if (i === j) return {...A[i], p: pres(A[i], 1.035 - .07 * u)};
+  if (!ANIM) return A[t < .5 ? i : j];
+  const a = A[i], b = A[j], g = doux(t), pa = pres(a, .965), pb = pres(b, 1.035), o = {};
+  for (const k of ['tilt', 'sx', 'sy', 'roll']) o[k] = mix(a[k], b[k], g);
+  let s = g;
+  /* d'une étoile à l'autre : on s'éloigne doucement, on accélère, on ralentit */
+  if (a.e && b.e) { const k = (pb[2] - pa[2]) / 2 / a.d, f = x => (k ** x - 1) / (k - 1); s = g < .5 ? .5 * f(2 * g) : 1 - .5 * f(2 - 2 * g); }
+  else if (b.e) { const L = pb[2] - pa[2] + b.d; s = 1 - (L * (b.d / L) ** g - b.d) / (L - b.d); }
+  else if (a.e) { const L = pa[2] - pb[2] + a.d; s = (a.d * (L / a.d) ** g - a.d) / (L - a.d); }
+  /* d'abord se placer en face de l'étoile suivante, puis plonger vers elle */
+  const cap = a.e && b.e ? 1 - (1 - s) * (1 - doux(borne((g - .06) / .32))) : s;
+  o.p = pa.map((v, n) => mix(v, pb[n], n < 2 ? cap : s));
+  if (a.e && b.e) { const q = t * (1 - t) ** 3 / .1055; o.p[0] -= a.cote * a.e.r * 4.4 * q; o.p[2] -= .5 * a.d * q; o.roll = a.cote * .16 * Math.sin(Math.PI * g); }
+  return o;
+};
 
-  <a class="skip-link" href="#contenu">Aller au contenu principal</a>
-  <div class="scroll-meter" aria-hidden="true"></div>
+/* WebGL */
+const toile = $('#ciel'), gl = toile.getContext('webgl', {antialias: false, alpha: false, powerPreference: 'high-performance'});
+let G = null, ech = 1;
+const BRUIT = `precision highp float;
+float ha(vec3 p){p=fract(p*.1031);p+=dot(p,p.zyx+31.32);return fract((p.x+p.y)*p.z);}
+float no(vec3 x){vec3 i=floor(x),f=fract(x);f=f*f*(3.-2.*f);return mix(mix(mix(ha(i),ha(i+vec3(1,0,0)),f.x),mix(ha(i+vec3(0,1,0)),ha(i+vec3(1,1,0)),f.x),f.y),mix(mix(ha(i+vec3(0,0,1)),ha(i+vec3(1,0,1)),f.x),mix(ha(i+vec3(0,1,1)),ha(i+vec3(1,1,1)),f.x),f.y),f.z);}
+float fb(vec3 p){float s=0.,a=.5;for(int i=0;i<5;i++){s+=a*no(p);p=p*2.03+vec3(3.1,1.7,5.3);a*=.5;}return s;}
+`;
+const PLEIN = 'attribute vec2 a;varying vec2 v;void main(){v=a;gl_Position=vec4(a,0.,1.);}';
+/* Le ciel, peint une seule fois dans une texture : x de -2.9 à 2.9, y de -3.6 à 2.2 */
+const CIEL = BRUIT + `varying vec2 v;
+void main(){vec2 p=vec2(v.x*2.9,v.y*2.9-.7);
+ float ligne=p.x+.72*p.y+.62+.16*sin(p.y*1.4+1.);float larg=.62+.16*sin(p.y*1.1);
+ vec3 q=vec3(p*1.15,2.);vec3 w1=vec3(fb(q*1.6+4.),fb(q*1.6+9.),0.);
+ float nua=fb(q*2.1+w1*1.7);float fin=fb(q*7.+w1*3.);float b=ligne/1.23;
+ float voie=exp(-b*b/(larg*larg*.42));float coeur=exp(-b*b/.05);
+ float pou=no(vec3(p*150.,3.))*no(vec3(p*63.,8.));float lum=voie*(.26+.74*smoothstep(.26,.80,nua)*(.55+.9*fin))+coeur*.22*smoothstep(.3,.7,fin);lum*=.80+.95*pou;
+ float pous=smoothstep(.5,.72,fb(vec3(p.x*1.5+p.y*.5,p.y*1.3-p.x*.4,7.)*1.7+w1*1.5))*exp(-(b+.06)*(b+.06)/.075);
+ lum*=1.-.86*pous;
+ vec3 fond=mix(vec3(.052,.083,.135),vec3(.094,.148,.215),smoothstep(1.4,-2.6,p.y));
+ fond=mix(fond,vec3(.235,.285,.335),smoothstep(-2.35,-3.35,p.y)*.75);
+ vec3 teinte=mix(vec3(.40,.46,.62),vec3(.80,.62,.50),smoothstep(.12,.75,lum));
+ vec3 c=fond+teinte*lum*.47*smoothstep(-3.5,-2.3,p.y);
+ float em=smoothstep(.62,.82,fb(q*3.3+21.))*voie;c+=vec3(.34,.07,.16)*em*.55;
+ c+=vec3(.10,.16,.34)*smoothstep(.5,.85,fb(q*1.3+33.))*.22;
+ c-=vec3(.03,.026,.02)*pous*voie;
+ gl_FragColor=vec4(max(c,0.),1.);}`;
+const FOND = `precision highp float;varying vec2 v;uniform sampler2D s;uniform vec2 dem,dep,rot;
+float h(vec2 p){return fract(sin(dot(p,vec2(12.9898,78.233)))*43758.5453);}
+void main(){vec2 p=v*dem;p=vec2(p.x*rot.x+p.y*rot.y,-p.x*rot.y+p.y*rot.x)+dep;vec2 u=vec2(p.x/2.9,(p.y+.7)/2.9)*.5+.5;
+ gl_FragColor=vec4(texture2D(s,u).rgb+(h(gl_FragCoord.xy)-.5)/110.,1.);}`;
+const PTS = `attribute vec4 a;attribute vec3 c;uniform vec2 dem,rot,dec;uniform vec3 cam;uniform float mode,ech,tps;varying vec3 k;varying float g;
+void main(){vec2 p;float s=a.w,op=1.;
+ if(mode<.5){p=a.xy-cam.xy;op=.82+.18*sin(tps*(1.+fract(a.z*7.)*2.)+a.z*40.);}
+ else{vec3 r=a.xyz-cam;if(r.z<.02){gl_Position=vec4(9.);gl_PointSize=0.;return;}p=r.xy/r.z;s=max(.9,a.w*min(3.4,2.6/r.z));op=smoothstep(.02,.6,r.z)*smoothstep(34.,12.,r.z);}
+ p=vec2(p.x*rot.x-p.y*rot.y,p.x*rot.y+p.y*rot.x)+dec;gl_Position=vec4(p/dem,0.,1.);gl_PointSize=s*ech;k=c*op;g=s;}`;
+const PTF = `precision highp float;varying vec3 k;varying float g;
+void main(){vec2 p=gl_PointCoord*2.-1.;float d=dot(p,p);if(d>1.)discard;float i=exp(-d*5.5);if(g>15.){float q=sqrt(d);i=exp(-d*260.)*3.+exp(-q*9.)*.72+(exp(-abs(p.x)*75.)*exp(-abs(p.y)*5.5)+exp(-abs(p.y)*75.)*exp(-abs(p.x)*5.5))*.30;}i*=1.-d;gl_FragColor=vec4(k*i+vec3(max(i-.8,0.)*.6),1.);}`;
+const SOV = 'attribute vec2 a;varying vec2 v;uniform vec2 c,dem;uniform float r,et;void main(){v=a*et;gl_Position=vec4((c+a*et*r)/dem,0.,1.);}';
+const SOF = BRUIT + `varying vec2 v;uniform vec3 c0,c1,c2;uniform float px,tps,gra,disque,gain;
+void main(){float d=length(v);float aa=1.6/px;vec3 col=vec3(0.);float al=0.;
+ if(d<1.+aa){float z=sqrt(max(0.,1.-d*d));vec3 n=vec3(v,z);float t=tps*.02+gra;n=vec3(n.x*cos(t)+n.z*sin(t),n.y,-n.x*sin(t)+n.z*cos(t));
+  vec3 q=n*3.2+gra*5.;vec3 wa=vec3(fb(q+tps*.015),fb(q+11.),fb(q+23.));
+  float gros=fb(q*1.3+wa*2.2);float fin=fb(n*17.+wa*3.+tps*.03);float cel=abs(no(n*46.+wa*4.)-.5)*2.;
+  float grain=no(n*95.+wa*6.);
+  float i=.60+(gros-.5)*.60+(fin-.5)*.62+(1.-cel-.5)*.20+(grain-.5)*.16;
+  float act=smoothstep(.62,.80,gros*.8+fin*.34);float tache=smoothstep(.345,.25,gros*.75+fin*.22);
+  float lim=.34+.66*pow(z,.62);i=i*lim+act*.34*(1.25-.5*z);i*=1.-.66*tache;
+  col=mix(c0*.5,c1,smoothstep(.06,.56,i));col=mix(col,c2,smoothstep(.50,1.,i));
+  col=mix(c0*.75,col,smoothstep(0.,.5,z));col+=c1*pow(1.-z,6.)*.38;al=smoothstep(1.+aa,1.-aa,d);col*=al;}
+ float an=atan(v.y,v.x);float e=max(d-1.,0.);
+ float jet=fb(vec3(cos(an)*2.4,sin(an)*2.4,gra+tps*.02-e*.8));
+ float cour=exp(-e*(5.2-jet*3.8))*(.34+jet*.5)+exp(-e*26.)*.55;
+ float pro=smoothstep(.56,.74,fb(vec3(v*5.5,tps*.03+gra)))*smoothstep(.17,.0,e)*smoothstep(-.001,.012,d-1.);
+ col+=(1.-al)*(mix(c1,c0,.35)*cour*smoothstep(3.1,1.6,d)+mix(c0,vec3(1.,.34,.22),.45)*pro*.9)*gain;
+ if(disque>.5){vec3 N=normalize(vec3(.34,.90,.27));vec3 p=vec3(v,-(v.x*N.x+v.y*N.y)/N.z);float r=length(p);
+  if(r>1.3&&r<4.2){float a=atan(p.x,p.z);float ang=a+tps*.05/pow(r,1.5);vec3 s=vec3(cos(ang)*r*.7,sin(ang)*r*.7,r*3.4);
+   float den=(.35+.9*fb(vec3(r*7.,cos(ang)*1.2,sin(ang)*1.2)))*(.55+.7*fb(s*1.5));
+   den*=smoothstep(1.3,1.62,r)*exp(-(r-1.4)*.95)*smoothstep(4.2,2.8,r)*(1.+.35*sin(a+.8));
+   float dev=(d<1.&&p.z<sqrt(max(0.,1.-d*d)))?0.:1.;float o=clamp(den*1.5,0.,.93)*dev;
+   vec3 k=mix(vec3(.98,.28,.42),vec3(1.,.86,.90),smoothstep(2.4,1.35,r));k=mix(k,vec3(.36,.34,.86),smoothstep(2.2,4.,r)*.7);
+   col=col*(1.-o)+k*den*1.45*dev;al=max(al,o);}}
+ gl_FragColor=vec4(col,al);}`;
+const prog = (vs, fs, at) => {
+  const p = gl.createProgram();
+  for (const [t, s] of [[gl.VERTEX_SHADER, vs], [gl.FRAGMENT_SHADER, fs]]) { const o = gl.createShader(t); gl.shaderSource(o, s); gl.compileShader(o); if (!gl.getShaderParameter(o, gl.COMPILE_STATUS)) throw new Error(gl.getShaderInfoLog(o)); gl.attachShader(p, o); }
+  at.forEach((n, i) => gl.bindAttribLocation(p, i, n)); gl.linkProgram(p); if (!gl.getProgramParameter(p, gl.LINK_STATUS)) throw new Error(gl.getProgramInfoLog(p));
+  const u = {}; for (let i = 0, n = gl.getProgramParameter(p, gl.ACTIVE_UNIFORMS); i < n; i++) { const k = gl.getActiveUniform(p, i).name; u[k] = gl.getUniformLocation(p, k); }
+  return {p, u};
+};
+let graine = 7; const al = () => (graine = graine * 16807 % 2147483647) / 2147483647, nor = () => Math.sqrt(-2 * Math.log(al() + 1e-9)) * Math.cos(6.2832 * al());
+const tampon = d => { const b = gl.createBuffer(); gl.bindBuffer(gl.ARRAY_BUFFER, b); gl.bufferData(gl.ARRAY_BUFFER, new Float32Array(d), gl.STATIC_DRAW); return b; };
+const teintes = [[.72, .82, 1], [.86, .91, 1], [1, 1, 1], [1, .95, .86], [1, .82, .62]];
+const carre = () => { gl.bindBuffer(gl.ARRAY_BUFFER, G.q); gl.vertexAttribPointer(0, 2, gl.FLOAT, false, 0, 0); };
+const prepare = () => {
+  const N = tel ? 6000 : 24000, M = 2600, ciel = [], vol = [];
+  for (let k = 0; k < N; k++) {
+    const y = -3.4 + al() * 5.4, x = al() < .58 ? -.62 - .72 * y - .16 * Math.sin(y * 1.4 + 1) + nor() * .40 : -2.9 + al() * 5.8;
+    const l = al() ** 9, t = teintes[al() * 5 | 0], br = (.14 + .42 * al() + l * 1.5) * borne((y + 3.4) / .9, .1);
+    ciel.push(x, y, al() * 10, 1.5 + al() * .9 + l * 5.5, t[0] * br, t[1] * br, t[2] * br);
+  }
+  for (let k = 0; k < M; k++) { const z = 1 + al() * 46, t = teintes[al() * 5 | 0], br = .4 + .6 * al(); vol.push((al() * 2 - 1) * (3 + z * 1.5), (al() * 2 - 1) * (3 + z * 1.2), z, 1.2 + al() * 2.2, t[0] * br, t[1] * br, t[2] * br); }
+  const tx = gl.createTexture(), cote = tel ? 1024 : 1536; gl.bindTexture(gl.TEXTURE_2D, tx); gl.texImage2D(gl.TEXTURE_2D, 0, gl.RGBA, cote, cote, 0, gl.RGBA, gl.UNSIGNED_BYTE, null);
+  for (const [a, b] of [[gl.TEXTURE_MIN_FILTER, gl.LINEAR], [gl.TEXTURE_MAG_FILTER, gl.LINEAR], [gl.TEXTURE_WRAP_S, gl.CLAMP_TO_EDGE], [gl.TEXTURE_WRAP_T, gl.CLAMP_TO_EDGE]]) gl.texParameteri(gl.TEXTURE_2D, a, b);
+  G = {q: tampon([-1, -1, 1, -1, -1, 1, 1, 1]), ciel: [tampon(ciel), N], vol: [tampon(vol), M], feu: gl.createBuffer(), fond: prog(PLEIN, FOND, ['a']), pts: prog(PTS, PTF, ['a', 'c']), sol: prog(SOV, SOF, ['a'])};
+  const pc = prog(PLEIN, CIEL, ['a']), fbo = gl.createFramebuffer(); gl.bindFramebuffer(gl.FRAMEBUFFER, fbo); gl.framebufferTexture2D(gl.FRAMEBUFFER, gl.COLOR_ATTACHMENT0, gl.TEXTURE_2D, tx, 0);
+  gl.disable(gl.BLEND); gl.viewport(0, 0, cote, cote); gl.useProgram(pc.p); gl.enableVertexAttribArray(0); carre(); gl.drawArrays(gl.TRIANGLE_STRIP, 0, 4); gl.bindFramebuffer(gl.FRAMEBUFFER, null);
+};
+const points = (b, n) => { gl.bindBuffer(gl.ARRAY_BUFFER, b); gl.enableVertexAttribArray(1); gl.vertexAttribPointer(0, 4, gl.FLOAT, false, 28, 0); gl.vertexAttribPointer(1, 3, gl.FLOAT, false, 28, 16); gl.drawArrays(gl.POINTS, 0, n); gl.disableVertexAttribArray(1); };
+const decale = c => [c.sx * w / F, -c.sy * h / F + c.tilt];
+const projette = (c, p) => { const z = p[2] - c.p[2]; if (z <= .0005) return null; const x = (p[0] - c.p[0]) / z, y = (p[1] - c.p[1]) / z, co = Math.cos(c.roll), si = Math.sin(c.roll), [dx, dy] = decale(c); return [x * co - y * si + dx, x * si + y * co + dy, z]; };
+const peint = (c, tps) => {
+  const d = Math.min(devicePixelRatio || 1, tel ? 2 : 1.5) * ech, W = Math.round(w * d), H = Math.round(h * d); if (toile.width !== W || toile.height !== H) { toile.width = W; toile.height = H; }
+  const dem = [w / 2 / F, h / 2 / F], rot = [Math.cos(c.roll), Math.sin(c.roll)], pan = [c.p[0] * .016, c.p[1] * .016], dec = decale(c);
+  gl.viewport(0, 0, W, H); gl.disable(gl.BLEND);
+  let o = G.fond; gl.useProgram(o.p); gl.uniform2fv(o.u.dem, dem); gl.uniform2fv(o.u.rot, rot); gl.uniform2f(o.u.dep, pan[0] - dec[0], pan[1] - dec[1]); carre(); gl.drawArrays(gl.TRIANGLE_STRIP, 0, 4);
+  gl.enable(gl.BLEND); gl.blendFunc(gl.ONE, gl.ONE); o = G.pts; gl.useProgram(o.p); gl.uniform2fv(o.u.dem, dem); gl.uniform2fv(o.u.rot, rot); gl.uniform2fv(o.u.dec, dec); gl.uniform1f(o.u.ech, d); gl.uniform1f(o.u.tps, tps);
+  gl.uniform1f(o.u.mode, 0); gl.uniform3f(o.u.cam, pan[0], pan[1], 0); points(...G.ciel);
+  if (c.tilt < 1.2) { gl.uniform1f(o.u.mode, 1); gl.uniform3fv(o.u.cam, c.p); points(...G.vol); }
+  /* les cinq étoiles, de loin puis de près */
+  const P = E.map(e => ({e, q: projette(c, e.p)})).filter(s => s.q).map(s => ({...s, r: s.e.r / s.q[2]})).sort((a, b) => b.q[2] - a.q[2]), loin = [];
+  for (const {e, q, r} of P) { const px = r * F, f = borne(1 - (px - 16) / 50); if (f > 0) { const k = f * (.55 + .45 * e.m); loin.push(q[0], q[1], 1, (tel ? 96 : 150) * e.m + px * 3, ...e.c[1].map(v => (v * .75 + .25) * k)); } }
+  if (loin.length) { gl.bindBuffer(gl.ARRAY_BUFFER, G.feu); gl.bufferData(gl.ARRAY_BUFFER, new Float32Array(loin), gl.DYNAMIC_DRAW); gl.uniform1f(o.u.mode, 0); gl.uniform3f(o.u.cam, 0, 0, 0); gl.uniform2f(o.u.rot, 1, 0); gl.uniform2f(o.u.dec, 0, 0); points(G.feu, loin.length / 7); }
+  gl.blendFunc(gl.ONE, gl.ONE_MINUS_SRC_ALPHA); o = G.sol; gl.useProgram(o.p); gl.uniform2fv(o.u.dem, dem); gl.uniform1f(o.u.tps, tps); carre();
+  for (const {e, q, r} of P) {
+    const px = r * F; if (px < 6 || Math.abs(q[0]) - r * (e.disque ? 4.2 : 3.1) > dem[0] || Math.abs(q[1]) - r * (e.disque ? 4.2 : 3.1) > dem[1]) continue;
+    gl.uniform2f(o.u.c, q[0], q[1]); gl.uniform1f(o.u.r, r); gl.uniform1f(o.u.et, e.disque ? 4.2 : 3.1); gl.uniform1f(o.u.px, px * d); gl.uniform1f(o.u.gra, e.z * .37); gl.uniform1f(o.u.disque, e.disque ? 1 : 0); gl.uniform1f(o.u.gain, borne((px - 6) / 30));
+    e.c.forEach((k, n) => gl.uniform3fv(o.u['c' + n], k)); gl.drawArrays(gl.TRIANGLE_STRIP, 0, 4);
+  }
+};
 
-  <!-- Ambiance « sous la surface » : rais de lumière, purement décoratifs -->
-  <div class="ambient" aria-hidden="true">
-  </div>
-
-  <!-- HUD éphémère : annonce visuelle de la section atteinte (l'info est déjà portée par aria-current) -->
-  <p class="hud" aria-hidden="true" data-hud><span class="hud__num"></span><span class="hud__label"></span></p>
-
-  <!-- ═════════ BARRE SUPÉRIEURE ═════════ -->
-  <header class="topbar">
-    <a class="brand" href="#accueil">
-      <span class="brand__mark" aria-hidden="true">EB</span>
-      <span class="brand__name">Enzo <b>Bouarab</b><span class="sr-only"> — accueil</span></span>
-    </a>
-
-    <nav class="quicknav" aria-label="Navigation rapide">
-      <ul role="list">
-        <li><a href="#profil">Profil</a></li>
-        <li><a href="#competences">Compétences</a></li>
-        <li><a href="#parcours">Parcours</a></li>
-        <li><a href="#experiences">Expériences</a></li>
-        <li><a href="#contact">Contact</a></li>
-      </ul>
-    </nav>
-
-    <div class="topbar__actions">
-      <button class="theme-btn" type="button" data-theme-toggle>
-        <svg class="ico theme-btn__sun" aria-hidden="true"><use href="#i-sun"/></svg>
-        <svg class="ico theme-btn__moon" aria-hidden="true"><use href="#i-moon"/></svg>
-        <span class="theme-btn__label" data-theme-label>Mode clair</span>
-      </button>
-      <a class="chip-link" href="cv.html">
-        <svg class="ico" aria-hidden="true"><use href="#i-file"/></svg>CV
-      </a>
-      <button class="menu-btn" type="button" aria-haspopup="dialog" aria-controls="menu" commandfor="menu" command="show-modal" data-menu-open>
-        <span class="menu-btn__bars" aria-hidden="true"></span>
-        <span class="menu-btn__label">Menu</span>
-      </button>
-    </div>
-  </header>
-
-  <!-- ═════════ MENU PLEIN ÉCRAN (dialog natif + View Transitions) ═════════ -->
-  <dialog class="menu" id="menu" aria-labelledby="menu-title">
-    <div class="menu__inner">
-      <div class="menu__meta">
-        <p class="menu__clock" aria-live="off">
-          <span data-clock-date>—</span>
-          <strong data-clock-time>--:--</strong>
-        </p>
-        <div class="menu__side">
-          <p class="menu__status"><span class="led" aria-hidden="true"></span>Statut : disponible</p>
-          <button class="menu__close" type="button" commandfor="menu" command="close" data-menu-close>
-            <span aria-hidden="true">✕</span> Fermer <kbd>Échap</kbd>
-          </button>
-        </div>
-      </div>
-
-      <h2 class="menu__title" id="menu-title">Menu</h2>
-
-      <nav aria-label="Menu principal">
-        <ol class="menu__list" role="list">
-          <li style="--i:0"><a href="#profil"><span class="mi__num">01</span><span class="mi__label">Profil</span><span class="mi__sub">Qui suis-je</span></a></li>
-          <li style="--i:1"><a href="#competences"><span class="mi__num">02</span><span class="mi__label">Compétences</span><span class="mi__sub">Stack technique</span></a></li>
-          <li style="--i:2"><a href="#parcours"><span class="mi__num">03</span><span class="mi__label">Parcours</span><span class="mi__sub">Formation &amp; scolarité</span></a></li>
-          <li style="--i:3"><a href="#formation"><span class="mi__num">04</span><span class="mi__label">Certification</span><span class="mi__sub">Titre pro TSSR</span></a></li>
-          <li style="--i:4"><a href="#experiences"><span class="mi__num">05</span><span class="mi__label">Expériences</span><span class="mi__sub">Stage &amp; emplois</span></a></li>
-          <li style="--i:5"><a href="#objectif"><span class="mi__num">06</span><span class="mi__label">Objectif</span><span class="mi__sub">Premier emploi</span></a></li>
-          <li style="--i:6"><a href="#contact"><span class="mi__num">07</span><span class="mi__label">Contact</span><span class="mi__sub">Travaillons ensemble</span></a></li>
-        </ol>
-      </nav>
-    </div>
-  </dialog>
-
-  <main id="contenu" tabindex="-1">
-
-    <!-- ═════════ HERO ═════════ -->
-    <section class="hero" id="accueil" aria-labelledby="hero-title">
-      <div class="hero__slab" aria-hidden="true"></div>
-
-      <div class="hero__copy">
-        <p class="status-pill"><span class="led" aria-hidden="true"></span>En ligne · Disponible fin décembre 2026</p>
-
-        <h1 class="hero__name" id="hero-title">
-          <span class="sr-only">Enzo Bouarab</span>
-          <span class="hero__first" aria-hidden="true"><span class="ch" style="--l:0">E</span><span class="ch" style="--l:1">n</span><span class="ch" style="--l:2">z</span><span class="ch" style="--l:3">o</span></span>
-          <span class="hero__last" aria-hidden="true"><span class="ch" style="--l:4">B</span><span class="ch" style="--l:5">o</span><span class="ch" style="--l:6">u</span><span class="ch" style="--l:7">a</span><span class="ch" style="--l:8">r</span><span class="ch" style="--l:9">a</span><span class="ch" style="--l:10">b</span></span>
-        </h1>
-
-        <p class="hero__role"><span>Technicien Supérieur Systèmes &amp; Réseaux</span></p>
-
-        <p class="hero__lead">
-          Formé au titre professionnel <strong>TSSR niveau 5</strong> chez MODE 83 et tout juste sorti
-          d'un stage chez <strong>XEFI Aubagne</strong>, je recherche mon premier emploi de technicien
-          systèmes &amp; réseaux dès la fin de ma formation, fin décembre 2026.
-        </p>
-
-        <div class="hero__cta">
-          <a class="btn btn--primary" href="#contact">Me contacter <svg class="ico" aria-hidden="true"><use href="#i-arrow"/></svg></a>
-          <a class="btn btn--ghost" href="cv.html"><svg class="ico" aria-hidden="true"><use href="#i-file"/></svg> Voir mon CV</a>
-        </div>
-
-        <dl class="hero__stats">
-          <div><dt>Semaines de stage</dt><dd><span data-count="8" data-pad="2">08</span></dd></div>
-          <div><dt>Langues</dt><dd><span data-count="3" data-pad="2">03</span></dd></div>
-          <div><dt>Titre pro</dt><dd>N5</dd></div>
-        </dl>
-      </div>
-
-      <figure class="hero__console glass tilt" aria-labelledby="console-cap">
-        <div class="console__bar" aria-hidden="true">
-          <span></span><span></span><span></span>
-          <code>enzo@infra:~$ topology --live</code>
-        </div>
-        <svg class="topology" viewBox="0 0 400 300" role="img" aria-labelledby="topo-title">
-          <title id="topo-title">Schéma d'une infrastructure : pare-feu, routeur, commutateur, serveurs et postes clients</title>
-          <g class="topo__links">
-            <path d="M200 40 V95"/>
-            <path d="M200 125 V160"/>
-            <path d="M200 175 L70 235"/>
-            <path d="M200 175 L160 235"/>
-            <path d="M200 175 L240 235"/>
-            <path d="M200 175 L330 235"/>
-          </g>
-          <g class="topo__packets" aria-hidden="true">
-            <path d="M200 40 V95"/>
-            <path d="M200 125 V160"/>
-            <path d="M200 175 L70 235"/>
-            <path d="M200 175 L330 235"/>
-          </g>
-          <g class="topo__nodes">
-            <g transform="translate(200 28)"><rect x="-46" y="-14" width="92" height="28" rx="3"/><text>WAN · FW</text></g>
-            <g transform="translate(200 110)"><rect x="-46" y="-14" width="92" height="28" rx="3"/><text>ROUTEUR</text></g>
-            <g transform="translate(200 172)" class="is-core"><rect x="-52" y="-12" width="104" height="24" rx="3"/><text>SWITCH L3</text></g>
-            <g transform="translate(70 250)"><rect x="-36" y="-14" width="72" height="28" rx="3"/><text>AD · DNS</text></g>
-            <g transform="translate(160 250)"><rect x="-36" y="-14" width="72" height="28" rx="3"/><text>ESXi</text></g>
-            <g transform="translate(240 250)"><rect x="-36" y="-14" width="72" height="28" rx="3"/><text>BACKUP</text></g>
-            <g transform="translate(330 250)"><rect x="-36" y="-14" width="72" height="28" rx="3"/><text>VLAN 20</text></g>
-          </g>
-        </svg>
-        <figcaption id="console-cap" class="console__log">
-          <span><b>OK</b> vlan10 · vlan20 · vlan99 up</span>
-          <span><b>OK</b> gpo.sync → 24/24 postes</span>
-          <span><b>OK</b> backup.sha256 vérifié</span>
-        </figcaption>
-      </figure>
-
-      <a class="hero__scroll" href="#profil">Défiler <span aria-hidden="true">↓</span></a>
-      <div class="hero__waves" aria-hidden="true"></div>
-    </section>
-
-    <div class="band" aria-hidden="true">
-      <p class="band__row">SYSTÈMES ✦ RÉSEAUX ✦ SÉCURITÉ ✦ MAINTENANCE ✦ SUPPORT ✦ SYSTÈMES ✦ RÉSEAUX ✦ SÉCURITÉ ✦ MAINTENANCE ✦ SUPPORT ✦ SYSTÈMES ✦ RÉSEAUX ✦ SÉCURITÉ ✦ MAINTENANCE ✦ SUPPORT ✦ </p>
-      <p class="band__row band__row--rev">ACTIVE DIRECTORY ✦ POWERSHELL ✦ BASH ✦ TCP/IP ✦ DNS · DHCP ✦ ACTIVE DIRECTORY ✦ POWERSHELL ✦ BASH ✦ TCP/IP ✦ DNS · DHCP ✦ ACTIVE DIRECTORY ✦ POWERSHELL ✦ BASH ✦ TCP/IP ✦ DNS · DHCP ✦ </p>
-    </div>
-
-    <!-- ═════════ 01 · PROFIL ═════════ -->
-    <section class="section" id="profil" aria-labelledby="profil-title">
-      <header class="sec-head">
-        <span class="sec-head__num" aria-hidden="true">01</span>
-        <p class="kicker">// À propos de moi</p>
-        <h2 class="sec-head__title" id="profil-title"><span>Profil</span> &amp; motivations</h2>
-      </header>
-
-      <div class="profile">
-        <div class="profile__text glass reveal">
-          <p class="lead">
-            Je m'appelle <strong>Enzo Bouarab</strong>. Je termine ma formation de
-            <strong>Technicien Supérieur Systèmes et Réseaux</strong> — titre professionnel de niveau 5 (bac+2) —
-            au centre MODE 83, et je sors d'un stage de huit semaines chez <strong>XEFI Aubagne</strong>.
-          </p>
-          <p>
-            Ma formation couvre l'administration des systèmes et réseaux, l'installation et la configuration
-            d'infrastructures informatiques, la gestion de la sécurité, la maintenance et la résolution
-            des incidents techniques.
-          </p>
-          <p>
-            Avant l'informatique, j'ai été <strong>manager chez McDonald's</strong> pendant deux ans&nbsp;: encadrer
-            une équipe sous forte charge d'activité m'a appris l'organisation, la fiabilité et la relation client.
-            Rigoureux et motivé, je recherche mon <strong>premier emploi</strong> de technicien dès la fin
-            de ma formation, fin décembre 2026.
-          </p>
-        </div>
-
-        <aside class="idcard glass tilt reveal" aria-label="Fiche d'identité">
-          <div class="idcard__head">
-            <span class="idcard__avatar" aria-hidden="true">EB</span>
-            <div>
-              <p class="idcard__name">Enzo Bouarab</p>
-              <p class="idcard__role">TSSR · Junior</p>
-            </div>
-          </div>
-          <dl class="idcard__rows">
-            <div><dt><svg class="ico" aria-hidden="true"><use href="#i-pin"/></svg>Base</dt><dd>Saint-Maximin-la-Sainte-Baume (83)</dd></div>
-            <div><dt><svg class="ico" aria-hidden="true"><use href="#i-school"/></svg>Formation</dt><dd>TSSR · MODE 83</dd></div>
-            <div><dt><svg class="ico" aria-hidden="true"><use href="#i-server"/></svg>Stage</dt><dd>XEFI Aubagne · 2026</dd></div>
-            <div><dt><svg class="ico" aria-hidden="true"><use href="#i-clock"/></svg>Dispo</dt><dd>Fin décembre 2026</dd></div>
-            <div><dt><svg class="ico" aria-hidden="true"><use href="#i-car"/></svg>Mobilité</dt><dd>Permis B</dd></div>
-            <div><dt><svg class="ico" aria-hidden="true"><use href="#i-lang"/></svg>Langues</dt><dd>Français · anglais courant · japonais N2</dd></div>
-            <div><dt><svg class="ico" aria-hidden="true"><use href="#i-target"/></svg>Poste</dt><dd>Technicien systèmes &amp; réseaux</dd></div>
-          </dl>
-          <p class="idcard__geo" aria-label="Coordonnées : 43,45 degrés nord, 5,86 degrés est">43.4527° N · 5.8617° E</p>
-        </aside>
-      </div>
-
-      <h3 class="subhead reveal">Pourquoi me choisir&nbsp;?</h3>
-      <ol class="assets" role="list">
-        <li class="asset reveal"><h4>Expérience en entreprise</h4><p>Huit semaines de stage chez XEFI Aubagne, au sein d'un prestataire de services informatiques.</p></li>
-        <li class="asset reveal"><h4>Leadership</h4><p>Deux ans de management chez McDonald's&nbsp;: encadrer une équipe dans un environnement à forte charge.</p></li>
-        <li class="asset reveal"><h4>Méthode &amp; fiabilité</h4><p>Respect des procédures, sens de l'organisation et fiabilité au quotidien.</p></li>
-        <li class="asset reveal"><h4>Relation client</h4><p>Habitué au contact client et à expliquer clairement, y compris des sujets techniques.</p></li>
-        <li class="asset reveal"><h4>Trilingue</h4><p>Français maternel, anglais courant et japonais N2&nbsp;: à l'aise avec la documentation et les équipes internationales.</p></li>
-      </ol>
-    </section>
-
-    <!-- ═════════ 02 · COMPÉTENCES ═════════ -->
-    <section class="section" id="competences" aria-labelledby="competences-title">
-      <header class="sec-head">
-        <span class="sec-head__num" aria-hidden="true">02</span>
-        <p class="kicker">// Compétences</p>
-        <h2 class="sec-head__title" id="competences-title"><span>Stack</span> technique</h2>
-        <p class="sec-head__desc">Compétences développées en formation TSSR et en entreprise. Niveaux auto-évalués, sur 10.</p>
-      </header>
-
-      <figure class="radar glass" aria-labelledby="radar-cap">
-        <svg viewBox="-70 -10 440 330" role="img" aria-labelledby="radar-title">
-          <title id="radar-title">Profil de compétences sur 10 : Systèmes 6,6 ; Réseaux 6,9 ; Support 8,0 ; Méthode 7,3 ; Équipe 8,2</title>
-          <g class="radar__grid"><polygon points="150.0,128.0 170.9,143.2 162.9,167.8 137.1,167.8 129.1,143.2"/><polygon points="150.0,106.0 191.8,136.4 175.9,185.6 124.1,185.6 108.2,136.4"/><polygon points="150.0,84.0 212.8,129.6 188.8,203.4 111.2,203.4 87.2,129.6"/><polygon points="150.0,62.0 233.7,122.8 201.7,221.2 98.3,221.2 66.3,122.8"/><polygon points="150.0,40.0 254.6,116.0 214.7,239.0 85.3,239.0 45.4,116.0"/><line x1="150" y1="150" x2="150.0" y2="40.0"/><line x1="150" y1="150" x2="254.6" y2="116.0"/><line x1="150" y1="150" x2="214.7" y2="239.0"/><line x1="150" y1="150" x2="85.3" y2="239.0"/><line x1="150" y1="150" x2="45.4" y2="116.0"/></g>
-          <polygon class="radar__shape" points="150.0,77.4 222.2,126.5 201.7,221.2 102.8,215.0 64.2,122.1"/>
-          <g class="radar__dots"><circle cx="150.0" cy="77.4" r="4"/><circle cx="222.2" cy="126.5" r="4"/><circle cx="201.7" cy="221.2" r="4"/><circle cx="102.8" cy="215.0" r="4"/><circle cx="64.2" cy="122.1" r="4"/></g>
-          <g class="radar__labels"><text x="150.0" y="14.0" text-anchor="middle">Systèmes <tspan>6,6</tspan></text><text x="279.3" y="108.0" text-anchor="start">Réseaux <tspan>6,9</tspan></text><text x="229.9" y="260.0" text-anchor="start">Support <tspan>8,0</tspan></text><text x="70.1" y="260.0" text-anchor="end">Méthode <tspan>7,3</tspan></text><text x="20.7" y="108.0" text-anchor="end">Équipe <tspan>8,2</tspan></text></g>
-        </svg>
-        <figcaption id="radar-cap">Moyenne par domaine · auto-évaluation</figcaption>
-      </figure>
-
-      <div class="stats">
-        <article class="stat-panel glass reveal" aria-labelledby="st-sys">
-          <header class="stat-panel__head">
-            <svg class="ico ico--lg" aria-hidden="true"><use href="#i-server"/></svg>
-            <h3 id="st-sys">Systèmes</h3>
-          </header>
-          <ul class="stat-list" role="list">
-            <li style="--lvl:7"><span>Active Directory</span><span class="bar" role="meter" aria-valuemin="0" aria-valuemax="10" aria-valuenow="7" aria-label="Active Directory, niveau 7 sur 10"></span><b>LV7</b></li>
-            <li style="--lvl:8"><span>Déploiement de postes</span><span class="bar" role="meter" aria-valuemin="0" aria-valuemax="10" aria-valuenow="8" aria-label="Déploiement de postes, niveau 8 sur 10"></span><b>LV8</b></li>
-            <li style="--lvl:7"><span>Machines virtuelles</span><span class="bar" role="meter" aria-valuemin="0" aria-valuemax="10" aria-valuenow="7" aria-label="Machines virtuelles, niveau 7 sur 10"></span><b>LV7</b></li>
-            <li style="--lvl:6.5"><span>Scripting PowerShell</span><span class="bar" role="meter" aria-valuemin="0" aria-valuemax="10" aria-valuenow="6.5" aria-label="Scripting PowerShell, niveau 6,5 sur 10"></span><b>LV6</b></li>
-            <li style="--lvl:6"><span>Scripting Bash</span><span class="bar" role="meter" aria-valuemin="0" aria-valuemax="10" aria-valuenow="6" aria-label="Scripting Bash, niveau 6 sur 10"></span><b>LV6</b></li>
-          </ul>
-          <p class="stat-panel__foot">Active Directory · PowerShell · Bash · VM</p>
-        </article>
-
-        <article class="stat-panel glass reveal" aria-labelledby="st-net">
-          <header class="stat-panel__head">
-            <svg class="ico ico--lg" aria-hidden="true"><use href="#i-network"/></svg>
-            <h3 id="st-net">Réseaux</h3>
-          </header>
-          <ul class="stat-list" role="list">
-            <li style="--lvl:7"><span>Réseaux LAN / WAN</span><span class="bar" role="meter" aria-valuemin="0" aria-valuemax="10" aria-valuenow="7" aria-label="Réseaux LAN / WAN, niveau 7 sur 10"></span><b>LV7</b></li>
-            <li style="--lvl:7.5"><span>TCP/IP</span><span class="bar" role="meter" aria-valuemin="0" aria-valuemax="10" aria-valuenow="7.5" aria-label="TCP/IP, niveau 7,5 sur 10"></span><b>LV7</b></li>
-            <li style="--lvl:7"><span>DNS · DHCP</span><span class="bar" role="meter" aria-valuemin="0" aria-valuemax="10" aria-valuenow="7" aria-label="DNS · DHCP, niveau 7 sur 10"></span><b>LV7</b></li>
-            <li style="--lvl:6"><span>SMTP</span><span class="bar" role="meter" aria-valuemin="0" aria-valuemax="10" aria-valuenow="6" aria-label="SMTP, niveau 6 sur 10"></span><b>LV6</b></li>
-            <li style="--lvl:8"><span>Résolution d'incidents</span><span class="bar" role="meter" aria-valuemin="0" aria-valuemax="10" aria-valuenow="8" aria-label="Résolution d'incidents, niveau 8 sur 10"></span><b>LV8</b></li>
-          </ul>
-          <p class="stat-panel__foot">LAN / WAN · TCP/IP · DNS · DHCP · SMTP</p>
-        </article>
-
-        <article class="stat-panel glass reveal" aria-labelledby="st-team">
-          <header class="stat-panel__head">
-            <svg class="ico ico--lg" aria-hidden="true"><use href="#i-target"/></svg>
-            <h3 id="st-team">Méthode &amp; équipe</h3>
-          </header>
-          <ul class="stat-list" role="list">
-            <li style="--lvl:8.5"><span>Management d'équipe</span><span class="bar" role="meter" aria-valuemin="0" aria-valuemax="10" aria-valuenow="8.5" aria-label="Management d'équipe, niveau 8,5 sur 10"></span><b>LV8</b></li>
-            <li style="--lvl:8"><span>Relation client</span><span class="bar" role="meter" aria-valuemin="0" aria-valuemax="10" aria-valuenow="8" aria-label="Relation client, niveau 8 sur 10"></span><b>LV8</b></li>
-            <li style="--lvl:8"><span>Respect des procédures</span><span class="bar" role="meter" aria-valuemin="0" aria-valuemax="10" aria-valuenow="8" aria-label="Respect des procédures, niveau 8 sur 10"></span><b>LV8</b></li>
-            <li style="--lvl:7"><span>Communication technique</span><span class="bar" role="meter" aria-valuemin="0" aria-valuemax="10" aria-valuenow="7" aria-label="Communication technique, niveau 7 sur 10"></span><b>LV7</b></li>
-            <li style="--lvl:7"><span>Veille technologique</span><span class="bar" role="meter" aria-valuemin="0" aria-valuemax="10" aria-valuenow="7" aria-label="Veille technologique, niveau 7 sur 10"></span><b>LV7</b></li>
-          </ul>
-          <p class="stat-panel__foot">Management · procédures · veille</p>
-        </article>
-      </div>
-
-      <div class="marquee reveal" aria-labelledby="tools-title">
-        <h3 class="subhead" id="tools-title">Technologies &amp; savoir-faire</h3>
-        <div class="marquee__track">
-          <ul class="marquee__list" role="list">
-            <li>Active Directory</li><li>PowerShell</li><li>Bash</li><li>TCP/IP</li><li>DNS</li><li>DHCP</li>
-            <li>SMTP</li><li>LAN / WAN</li><li>Machines virtuelles</li><li>Déploiement de postes</li><li>Sécurité</li><li>Maintenance</li>
-          </ul>
-          <ul class="marquee__list" role="list" aria-hidden="true">
-            <li>Active Directory</li><li>PowerShell</li><li>Bash</li><li>TCP/IP</li><li>DNS</li><li>DHCP</li>
-            <li>SMTP</li><li>LAN / WAN</li><li>Machines virtuelles</li><li>Déploiement de postes</li><li>Sécurité</li><li>Maintenance</li>
-          </ul>
-        </div>
-      </div>
-    </section>
-
-    <!-- ═════════ 03 · PARCOURS ═════════ -->
-    <section class="section" id="parcours" aria-labelledby="parcours-title">
-      <header class="sec-head">
-        <span class="sec-head__num" aria-hidden="true">03</span>
-        <p class="kicker">// Parcours</p>
-        <h2 class="sec-head__title" id="parcours-title"><span>Formation</span> &amp; scolarité</h2>
-        <p class="sec-head__desc">Un bac technologique, plusieurs années sur le terrain, puis la formation TSSR pour faire de l'infrastructure mon métier.</p>
-      </header>
-
-      <div class="journey">
-        <ol class="timeline" role="list">
-          <li class="tl-item reveal">
-            <p class="tl-item__date"><time datetime="2026">2026</time> — fin <time datetime="2026-12">décembre 2026</time></p>
-            <h3>Titre professionnel TSSR — Technicien Supérieur Systèmes &amp; Réseaux (bac+2)</h3>
-            <p class="tl-item__org">MODE 83 · Centre de formation · Draguignan (83)</p>
-            <p>Administration des systèmes et réseaux, installation et configuration d'infrastructures informatiques, gestion de la sécurité, maintenance et résolution des incidents techniques. Stage de huit semaines chez XEFI Aubagne.</p>
-            <ul class="tags" role="list"><li>Active Directory</li><li>PowerShell</li><li>Bash</li><li>TCP/IP</li><li>DNS · DHCP</li><li>Virtualisation</li></ul>
-          </li>
-          <li class="tl-item reveal">
-            <p class="tl-item__date"><time datetime="2019">2019</time></p>
-            <h3>Baccalauréat technologique STI2D</h3>
-            <p class="tl-item__org">Lycée Jean-Perrin</p>
-            <p>Sciences et technologies de l'industrie et du développement durable&nbsp;: une première approche des systèmes techniques et du numérique.</p>
-            <ul class="tags" role="list"><li>STI2D</li><li>Systèmes techniques</li></ul>
-          </li>
-        </ol>
-
-        <aside class="journey__side">
-          <div class="glass panel reveal">
-            <h3 class="panel__title">Langues</h3>
-            <dl class="langs">
-              <div><dt>Français</dt><dd>Maternel</dd></div>
-              <div><dt>Anglais</dt><dd>Courant</dd></div>
-              <div><dt>Japonais</dt><dd>N2</dd></div>
-            </dl>
-          </div>
-          <div class="glass panel panel--accent reveal">
-            <p>Après plusieurs années sur le terrain, dont deux comme <strong>manager</strong>, j'apporte à l'IT une vraie culture du service, de l'organisation et du travail en équipe.</p>
-          </div>
-        </aside>
-      </div>
-    </section>
-
-    <!-- ═════════ 04 · CERTIFICATION ═════════ -->
-    <section class="section" id="formation" aria-labelledby="formation-title">
-      <header class="sec-head">
-        <span class="sec-head__num" aria-hidden="true">04</span>
-        <p class="kicker">// Certification</p>
-        <h2 class="sec-head__title" id="formation-title"><span>Titre pro</span> niveau 5</h2>
-        <p class="sec-head__desc">Technicien Supérieur Systèmes &amp; Réseaux (bac+2) · MODE 83, Draguignan · fin de formation en décembre 2026.</p>
-      </header>
-
-      <ol class="blocks" role="list">
-        <li class="block glass tilt reveal">
-          <span class="block__num" aria-hidden="true">B1</span>
-          <h3>Exploiter une infrastructure réseau</h3>
-          <p>Routeurs et commutateurs, VLAN, DHCP, DNS, VPN, Wi-Fi d'entreprise, supervision réseau.</p>
-        </li>
-        <li class="block glass tilt reveal">
-          <span class="block__num" aria-hidden="true">B2</span>
-          <h3>Administrer les systèmes</h3>
-          <p>Serveurs Windows et Linux, Active Directory, scripts PowerShell, gestion des utilisateurs et des postes.</p>
-        </li>
-        <li class="block glass tilt reveal">
-          <span class="block__num" aria-hidden="true">B3</span>
-          <h3>Superviser &amp; sécuriser</h3>
-          <p>Sondes et alertes, sauvegardes, durcissement des systèmes et continuité d'activité.</p>
-        </li>
-      </ol>
-
-      <div class="certs">
-        <div class="glass panel reveal">
-          <h3 class="panel__title">Diplômes &amp; certifications</h3>
-          <ul class="cert-list" role="list">
-            <li><span class="badge badge--live">En cours</span>Titre pro TSSR niv. 5 — MODE 83 <time datetime="2026-12">déc. 2026</time></li>
-            <li><span class="badge">Obtenu</span>Google IT Support — Coursera</li>
-            <li><span class="badge">Obtenu</span>Cisco NetAcad — IT Essentials</li>
-            <li><span class="badge">Obtenu</span>Baccalauréat STI2D — Lycée Jean-Perrin <time datetime="2019">2019</time></li>
-            <li><span class="badge badge--prep">Prépa</span>CompTIA A+</li>
-          </ul>
-        </div>
-        <div class="glass panel reveal">
-          <h3 class="panel__title">Compétences transversales</h3>
-          <ul class="tags tags--soft" role="list">
-            <li>Adaptabilité</li><li>Autonomie</li><li>Sens de l'organisation</li>
-            <li>Fiabilité</li><li>Relation client</li><li>Communication technique</li>
-            <li>Travail en équipe</li><li>Respect des procédures</li><li>Veille technologique</li>
-          </ul>
-        </div>
-      </div>
-    </section>
-
-    <!-- ═════════ 05 · EXPÉRIENCES ═════════ -->
-    <section class="section" id="experiences" aria-labelledby="experiences-title">
-      <header class="sec-head">
-        <span class="sec-head__num" aria-hidden="true">05</span>
-        <p class="kicker">// Expériences</p>
-        <h2 class="sec-head__title" id="experiences-title"><span>Expérience</span> terrain</h2>
-        <p class="sec-head__desc">Un stage en entreprise informatique et plusieurs années d'expérience professionnelle, dont deux comme manager.</p>
-      </header>
-
-      <ol class="blocks xps" role="list">
-        <li class="block xp xp--featured glass tilt reveal">
-          <span class="block__num" aria-hidden="true">2026</span>
-          <p class="xp__when"><time datetime="2026-08-31">31 août</time> → <time datetime="2026-10-23">23 oct. 2026</time> · 8 semaines</p>
-          <h3>Stage technicien systèmes &amp; réseaux</h3>
-          <p class="xp__org">XEFI · Aubagne (13)</p>
-          <p>Stage de formation TSSR chez XEFI, prestataire de services informatiques pour les entreprises&nbsp;: mise en pratique de l'administration systèmes et réseaux aux côtés des équipes techniques.</p>
-          <ul class="tags" role="list"><li>Stage TSSR</li><li>Entreprise IT</li><li>8 semaines</li></ul>
-        </li>
-        <li class="block xp glass tilt reveal">
-          <span class="block__num" aria-hidden="true">23–25</span>
-          <p class="xp__when"><time datetime="2023">2023</time> — <time datetime="2025">2025</time></p>
-          <h3>Manager</h3>
-          <p class="xp__org">McDonald's</p>
-          <p>Encadrer et manager une équipe dans un environnement à forte charge d'activité.</p>
-          <ul class="tags" role="list"><li>Management</li><li>Organisation</li><li>Relation client</li></ul>
-        </li>
-        <li class="block xp glass tilt reveal">
-          <span class="block__num" aria-hidden="true">22–23</span>
-          <p class="xp__when"><time datetime="2022">2022</time> — <time datetime="2023">2023</time></p>
-          <h3>Employé polyvalent</h3>
-          <p class="xp__org">MSGEAR · Sport automobile</p>
-          <p>Poste polyvalent dans une entreprise du secteur du sport automobile.</p>
-          <ul class="tags" role="list"><li>Polyvalence</li><li>Fiabilité</li><li>Travail en équipe</li></ul>
-        </li>
-      </ol>
-    </section>
-
-    <div class="band" aria-hidden="true">
-      <p class="band__row">DISPONIBLE ✦ MOTIVÉ ✦ RIGOUREUX ✦ FIABLE ✦ DISPONIBLE ✦ MOTIVÉ ✦ RIGOUREUX ✦ FIABLE ✦ DISPONIBLE ✦ MOTIVÉ ✦ RIGOUREUX ✦ FIABLE ✦ </p>
-      <p class="band__row band__row--rev">PREMIER EMPLOI ✦ RÉGION PACA ✦ CDI · CDD ✦ FIN 2026 ✦ PREMIER EMPLOI ✦ RÉGION PACA ✦ CDI · CDD ✦ FIN 2026 ✦ PREMIER EMPLOI ✦ RÉGION PACA ✦ CDI · CDD ✦ FIN 2026 ✦ </p>
-    </div>
-
-    <!-- ═════════ 06 · OBJECTIF ═════════ -->
-    <section class="section" id="objectif" aria-labelledby="objectif-title">
-      <header class="sec-head">
-        <span class="sec-head__num" aria-hidden="true">06</span>
-        <p class="kicker">// Objectif professionnel</p>
-        <h2 class="sec-head__title" id="objectif-title"><span>Premier</span> emploi</h2>
-      </header>
-
-      <blockquote class="manifesto">
-        <p><span class="ink-reveal">Prêt à mettre mon énergie, ma rigueur et mon sens du service au cœur de votre infrastructure.</span></p>
-      </blockquote>
-
-      <div class="goal">
-        <div class="goal__text reveal">
-          <p>Ma formation se termine <strong>fin décembre 2026</strong>. Je recherche un <strong>CDI ou un CDD</strong>
-          de technicien systèmes &amp; réseaux dans une DSI, une ESN, une PME ou une collectivité de la région PACA
-          (Var, Bouches-du-Rhône, Alpes-Maritimes) — idéalement une équipe qui fait confiance et cherche quelqu'un
-          de motivé et rigoureux.</p>
-          <a class="btn btn--primary" href="#contact">Me contacter <svg class="ico" aria-hidden="true"><use href="#i-arrow"/></svg></a>
-        </div>
-
-        <ul class="missions" role="list">
-          <li class="mission glass reveal"><svg class="ico ico--lg" aria-hidden="true"><use href="#i-server"/></svg><h3>Administration systèmes</h3><p>Active Directory, déploiement de postes, machines virtuelles, scripting PowerShell / Bash</p></li>
-          <li class="mission glass reveal"><svg class="ico ico--lg" aria-hidden="true"><use href="#i-network"/></svg><h3>Administration réseaux</h3><p>LAN / WAN, TCP/IP, DNS, DHCP, SMTP</p></li>
-          <li class="mission glass reveal"><svg class="ico ico--lg" aria-hidden="true"><use href="#i-terminal"/></svg><h3>Support utilisateurs</h3><p>Résolution d'incidents, maintenance, relation client</p></li>
-          <li class="mission glass reveal"><svg class="ico ico--lg" aria-hidden="true"><use href="#i-lock"/></svg><h3>Sécurité &amp; maintenance</h3><p>Gestion de la sécurité, respect des procédures, veille technologique</p></li>
-        </ul>
-      </div>
-    </section>
-
-    <!-- ═════════ 07 · CONTACT ═════════ -->
-    <section class="section" id="contact" aria-labelledby="contact-title">
-      <header class="sec-head">
-        <span class="sec-head__num" aria-hidden="true">07</span>
-        <p class="kicker">// Contact</p>
-        <h2 class="sec-head__title" id="contact-title"><span>Travaillons</span> ensemble</h2>
-        <p class="sec-head__desc">Vous cherchez un technicien systèmes &amp; réseaux junior, motivé et rigoureux&nbsp;? Je réponds sous 24&nbsp;h.</p>
-      </header>
-
-      <div class="contact">
-        <form class="form glass reveal" action="mailto:enzo.bouarab1@gmail.com" method="post" enctype="text/plain" novalidate data-contact-form data-formspree="">
-          <div class="form__grid">
-          <div class="field">
-            <label for="f-name">Nom</label>
-            <input id="f-name" name="name" type="text" autocomplete="name" required>
-            <p class="field__err">Indiquez votre nom.</p>
-          </div>
-          <div class="field">
-            <label for="f-company">Entreprise <span class="opt">(facultatif)</span></label>
-            <input id="f-company" name="company" type="text" autocomplete="organization">
-          </div>
-          <div class="field">
-            <label for="f-email">E-mail</label>
-            <input id="f-email" name="email" type="email" autocomplete="email" required>
-            <p class="field__err">Saisissez une adresse e-mail valide.</p>
-          </div>
-          <div class="field">
-            <label for="f-subject">Sujet <span class="opt">(facultatif)</span></label>
-            <input id="f-subject" name="subject" type="text">
-          </div>
-          <div class="field field--full">
-            <label for="f-msg">Message</label>
-            <textarea id="f-msg" name="message" rows="5" required></textarea>
-            <p class="field__err">Écrivez votre message.</p>
-          </div>
-          <div class="form__foot field--full">
-            <button class="btn btn--primary" type="submit"><svg class="ico" aria-hidden="true"><use href="#i-send"/></svg> Envoyer</button>
-            <p class="form__status" role="status" aria-live="polite" data-form-status></p>
-          </div>
-          </div>
-        </form>
-
-        <ul class="channels" role="list">
-          <li class="channel glass reveal">
-            <svg class="ico ico--lg" aria-hidden="true"><use href="#i-mail"/></svg>
-            <div><p class="channel__label">E-mail</p><a href="mailto:enzo.bouarab1@gmail.com">enzo.bouarab1@gmail.com</a></div>
-          </li>
-          <li class="channel glass reveal">
-            <svg class="ico ico--lg" aria-hidden="true"><use href="#i-phone"/></svg>
-            <div><p class="channel__label">Téléphone</p><a href="tel:+33743555679">07 43 55 56 79</a></div>
-          </li>
-          <li class="channel glass reveal">
-            <svg class="ico ico--lg" aria-hidden="true"><use href="#i-pin"/></svg>
-            <div><p class="channel__label">Localisation</p><p>Saint-Maximin-la-Sainte-Baume (83) — région PACA</p></div>
-          </li>
-          <li class="channel glass reveal">
-            <svg class="ico ico--lg" aria-hidden="true"><use href="#i-bolt"/></svg>
-            <div><p class="channel__label">Disponibilité</p><p>Fin décembre 2026 · CDI / CDD</p></div>
-          </li>
-        </ul>
-      </div>
-    </section>
-  </main>
-
-  <footer class="footer">
-    <div class="footer__brand">
-      <span class="brand__mark" aria-hidden="true">EB</span>
-      <p>Enzo Bouarab<br><span>Technicien Supérieur Systèmes &amp; Réseaux</span></p>
-    </div>
-    <p class="footer__status"><span class="led" aria-hidden="true"></span>Tous les systèmes sont opérationnels</p>
-    <p class="footer__legal">© <span data-year>2026</span> Enzo Bouarab · Formé chez <a href="https://mode83.net/site/" rel="noopener">MODE 83</a>, Draguignan · HTML &amp; CSS natifs, zéro framework.</p>
-  </footer>
+/* Étiquettes et tracé de la constellation */
+$('#etis').innerHTML = E.map((e, i) => `<button type="button" class="eti" data-i="${i}" tabindex="-1"><b>${e.a}</b>${e.n}</button>`).join('');
+const etis = $$('.eti'), fil = $('#fil'), trait = $('#fil path'), sol = $('#sol'), coteE = [[-1, -1], [1, -1], [-1, 1], [1, -1], [-1, 1]];
+const va = i => scrollTo({top: i === 8 ? 1e9 : i > 1 && i < 7 ? mix(...Z[i], .4) : Z[i][0] + 2, behavior: ANIM ? 'smooth' : 'auto'});
+etis.forEach((b, i) => { b.onclick = () => va(i + 2); });
+$$('a[href^="#"]').forEach(a => a.addEventListener('click', e => { const i = sections.findIndex(s => '#' + s.id === a.getAttribute('href')); if (i >= 0) { e.preventDefault(); va(i); } }));
+let lisse = null, deb = 0, dernier = 0, lent = 16, avant = -1;
+const image = t => {
+  requestAnimationFrame(image); if (document.hidden) return; deb ||= t;
+  const y = scrollY; if (lisse === null || !ANIM) lisse = y; const ecart = y - lisse; lisse = Math.abs(ecart) < .4 ? y : lisse + ecart * .14;
+  if (!ANIM && !sale && y === avant) return; avant = y; sale = false;
+  const s = etat(lisse), c = camera(s), fixe = s.i === s.j;
+  vues.forEach((v, k) => { const o = k === 8 || (k === 7 && tel) ? 1 : fixe ? +(k === s.i) : k === s.i ? borne(1 - s.t * 5) : k === s.j ? borne((s.t - .76) / .2) : 0; v.style.opacity = o; v.style.visibility = o > .01 ? '' : 'hidden'; });
+  const ciel = k => k === 1 || k === 7, W1 = fixe ? +ciel(s.i) : ciel(s.j) ? borne((s.t - .72) / .25) : ciel(s.i) ? borne(1 - s.t * 5) : 0;
+  const pos = E.map(e => { const q = projette(c, e.p); return q && [w / 2 + q[0] * F, h / 2 - q[1] * F]; });
+  fil.style.opacity = W1 * .62;
+  etis.forEach((b, k) => { const p = pos[k], vu = W1 > .02 && p; b.style.opacity = W1; b.style.visibility = vu ? 'visible' : 'hidden'; b.tabIndex = W1 > .5 ? 0 : -1; if (vu) { const [a, d] = tel && !k ? [1, 1] : coteE[k], g = tel ? 8 : 16; b.style.transform = `translate(${p[0] + (a < 0 ? -b.offsetWidth - g : g)}px,${p[1] + (d < 0 ? -b.offsetHeight + 8 : -8)}px)`; } });
+  if (W1 > .01 && pos.every(Boolean)) trait.setAttribute('d', pos.slice(1).map((p, k) => { const a = pos[k], n = 16 / Math.hypot(p[0] - a[0], p[1] - a[1]), f = s.j === 1 && s.i === 0 ? borne(W1 * 4 - k) : 1, m = n + (1 - 2 * n) * f; return f ? `M${mix(a[0], p[0], n)} ${mix(a[1], p[1], n)}L${mix(a[0], p[0], m)} ${mix(a[1], p[1], m)}` : ''; }).join(''));
+  const bas = 1 - c.tilt / 2.25; sol.style.translate = `0 ${bas * h * .95}px`; sol.style.visibility = bas > .8 ? 'hidden' : '';
+  document.documentElement.classList.toggle('parti', s.i > 0);
+  if (!ANIM) toile.style.opacity = fixe ? 1 : Math.abs(2 * s.t - 1) ** .6;
+  if (G) { peint(c, ANIM ? (t - deb) / 1000 : 20); if (ANIM) { lent = mix(lent, Math.min(80, t - dernier), .05); if (lent > 27 && ech > .5 && t - deb > 3000) { ech *= .8; lent = 16; } } }
+  dernier = t;
+};
+addEventListener('resize', mesure); parle(new URLSearchParams(location.search).get('lang') || garde.langue || 'fr');
+$$('[data-l]').forEach(b => { b.onclick = () => { parle(b.dataset.l); try { localStorage.langue = b.dataset.l; } catch {} }; });
+if (gl) {
+  try { prepare(); } catch (e) { console.error(e); G = null; }
+  toile.addEventListener('webglcontextlost', e => { e.preventDefault(); G = null; }); toile.addEventListener('webglcontextrestored', () => { prepare(); sale = true; });
+}
+document.fonts?.ready.then(mesure); addEventListener('load', mesure); requestAnimationFrame(image);
+}
+</script>
 </body>
 </html>

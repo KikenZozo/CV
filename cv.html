@@ -1,129 +1,55 @@
-<!doctype html>
-<html lang="fr" dir="ltr">
+<!DOCTYPE html>
+<html lang="fr">
 <head>
-  <meta charset="utf-8">
-  <meta name="viewport" content="width=device-width, initial-scale=1">
-  <title>CV — Enzo Bouarab · Technicien Systèmes &amp; Réseaux</title>
-  <meta name="description" content="CV d'Enzo Bouarab, Technicien Supérieur Systèmes et Réseaux (TSSR niveau 5), Saint-Maximin-la-Sainte-Baume — version imprimable.">
-  <meta name="author" content="Enzo Bouarab">
-  <link rel="canonical" href="https://kikenzozo.github.io/CV/cv.html">
-  <meta name="color-scheme" content="light">
-  <meta name="theme-color" content="#eef1f5">
-  <link rel="icon" href="images/favicon.svg" type="image/svg+xml">
-  <link rel="icon" href="images/favicon-32x32.png" sizes="32x32" type="image/png">
-  <link rel="apple-touch-icon" href="images/apple-touch-icon.png">
-  <link rel="preload" href="fonts/barlow-400.woff2" as="font" type="font/woff2" crossorigin>
-  <link rel="preload" href="fonts/barlow-600.woff2" as="font" type="font/woff2" crossorigin>
-  <link rel="stylesheet" href="css/cv.css">
+<meta charset="utf-8">
+<title>Enzo Bouarab, CV imprimable</title>
+<meta name="description" content="CV d'Enzo Bouarab sur une page A4 : développeur web, technicien systèmes et réseaux dans le Var.">
+<meta name="viewport" content="width=device-width, initial-scale=1"><meta name="color-scheme" content="light">
+<link rel="canonical" href="https://kikenzozo.github.io/CV/cv.html"><link rel="icon" href="images/favicon.svg" type="image/svg+xml">
+<link rel="preconnect" href="https://fonts.googleapis.com"><link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Shippori+Mincho:wght@400;500;600&family=Zen+Kaku+Gothic+New:wght@400;500;700&display=swap" rel="stylesheet">
+<style>
+@page{size:A4;margin:0}
+*{box-sizing:border-box;min-width:0}
+html{background:#dfe4ea;-webkit-print-color-adjust:exact;print-color-adjust:exact}
+body{margin:0;color:#14202f;font:400 9.6pt/1.5 "Zen Kaku Gothic New",system-ui,sans-serif}
+h1,h2,h3,p,ul,dl,dd{margin:0;padding:0;font-weight:400}ul{list-style:none}a{color:inherit;text-decoration:none}
+nav{max-width:210mm;margin:auto;padding:14px 16px;display:flex;flex-wrap:wrap;justify-content:space-between;gap:10px;font-size:16px}
+nav a{min-height:44px;display:inline-flex;align-items:center;text-decoration:underline;text-underline-offset:.25em}
+main{width:100%;max-width:210mm;min-height:297mm;margin:0 auto 30px;background:#fff}
+.tete{background:#14202f;color:#f4f2ec;display:grid;grid-template-columns:1fr 78mm;align-items:center;padding:11mm 14mm 10mm 16mm}
+h1{font:400 43pt/.92 "Shippori Mincho",Georgia,serif;letter-spacing:-.05em;margin-left:-.04em}
+.tete p{font-size:11.5pt;line-height:1.4;margin-top:5mm}
+svg{overflow:visible;width:100%;height:auto;display:block}svg text{font:500 8.5px "Shippori Mincho",serif;fill:#f4f2ec}
+.corps{display:grid;grid-template-columns:50mm 1fr;gap:0 12mm;padding:10mm 16mm 0}
+h2{font:500 14pt/1.1 "Shippori Mincho",Georgia,serif;letter-spacing:-.02em;margin:0 0 3mm;padding-top:2.4mm;border-top:.35mm solid #14202f}
+aside section,.droite section{margin-bottom:7.5mm}
+aside img{width:34mm;height:34mm;display:block;margin-bottom:6mm}
+aside li{margin-bottom:1.1mm}
+.etape{display:grid;grid-template-columns:25mm 1fr;margin-bottom:4.2mm}
+.etape time{font:500 12pt/1.25 "Shippori Mincho",serif;letter-spacing:-.02em}
+h3{font-weight:700;font-size:10.4pt;line-height:1.45}
+dl div{display:grid;grid-template-columns:25mm 1fr;margin-bottom:1.6mm}dt{font-weight:700}dd{margin:0}
+@media screen and (max-width:760px){body{font-size:16px}main{min-height:0}.tete,.corps{grid-template-columns:minmax(0,1fr);padding:26px 18px}h1{font-size:15vw}.tete svg{margin-top:20px}.etape,dl div{grid-template-columns:minmax(0,1fr)}h2{font-size:24px}h3,.tete p{font-size:17px}.etape time{font-size:20px}.droite{order:-1}}
+@media print{html{background:#fff}nav{display:none}main{margin:0;height:296.5mm;min-height:0;overflow:hidden}}
+</style>
 </head>
 <body>
-  <header class="toolbar">
-    <a class="toolbar__back" href="index.html"><span aria-hidden="true">←</span> Retour au portfolio</a>
-    <button class="toolbar__print" type="button" onclick="window.print()">Imprimer / enregistrer en PDF</button>
-  </header>
-
-  <main class="sheet" aria-label="Curriculum vitæ">
-    <header class="head">
-      <img class="photo" src="images/portrait.webp" width="360" height="360" alt="Photo d'Enzo Bouarab">
-      <div class="head__id">
-        <h1><span class="head__last">BOUARAB</span> Enzo</h1>
-        <p class="head__role">Technicien Systèmes et Réseaux</p>
-        <ul class="head__contact" role="list">
-          <li><a href="mailto:enzo.bouarab1@gmail.com">enzo.bouarab1@gmail.com</a></li>
-          <li><a href="tel:+33743555679">07 43 55 56 79</a></li>
-          <li>St-Maximin-la-Sainte-Baume</li>
-          <li>Permis B</li>
-        </ul>
-      </div>
-    </header>
-
-    <section aria-labelledby="cv-profile">
-      <h2 id="cv-profile">Profil</h2>
-      <p class="profile">
-        En fin de formation TSSR (titre professionnel bac+2) et après un stage de huit semaines chez XEFI Aubagne,
-        je développe des compétences en administration systèmes et réseaux. Rigoureux et motivé, fort d'une
-        expérience de manager, je recherche un premier emploi de technicien à l'issue de ma formation, fin décembre 2026.
-      </p>
-    </section>
-
-    <section aria-labelledby="cv-skills">
-      <h2 id="cv-skills">Compétences professionnelles</h2>
-      <ul class="cols" role="list">
-        <li>Administrer des réseaux LAN/WAN</li>
-        <li>Configurer des réseaux TCP/IP</li>
-        <li>Maîtrise des protocoles (TCP/IP, DNS, DHCP, SMTP)</li>
-        <li>Gérer des annuaires (Active Directory)</li>
-        <li>Déployer des postes de travail</li>
-        <li>Utiliser et exploiter des machines virtuelles</li>
-        <li>Scripting (PowerShell, Bash)</li>
-        <li>Résoudre des problèmes</li>
-        <li>Respecter des procédures</li>
-        <li>Veille technologique</li>
-        <li>Encadrer et manager une équipe dans un environnement à forte charge d'activité</li>
-        <li>Travailler en équipe</li>
-      </ul>
-    </section>
-
-    <section aria-labelledby="cv-xp">
-      <h2 id="cv-xp">Expérience professionnelle</h2>
-      <ol class="entries" role="list">
-        <li>
-          <p class="entry__title">Stage technicien systèmes et réseaux, XEFI (Aubagne)</p>
-          <p class="entry__date">31/08/2026 – 23/10/2026</p>
-          <p class="entry__desc">Stage de formation TSSR de huit semaines chez un prestataire de services informatiques pour les entreprises.</p>
-        </li>
-        <li>
-          <p class="entry__title">Manager, McDonald's</p>
-          <p class="entry__date">2023 – 2025</p>
-          <p class="entry__desc">Encadrer et manager une équipe dans un environnement à forte charge d'activité.</p>
-        </li>
-        <li>
-          <p class="entry__title">Employé polyvalent, MSGEAR (sport automobile)</p>
-          <p class="entry__date">2022 – 2023</p>
-        </li>
-      </ol>
-    </section>
-
-    <section aria-labelledby="cv-edu">
-      <h2 id="cv-edu">Formation</h2>
-      <ol class="entries" role="list">
-        <li>
-          <p class="entry__title">Titre professionnel Technicien Supérieur Systèmes et Réseaux (bac+2), MODE 83</p>
-          <p class="entry__date">2026 – déc. 2026</p>
-          <ul class="entry__list" role="list">
-            <li>Administration des systèmes et réseaux, installation et configuration d'infrastructures informatiques,
-              gestion de la sécurité, maintenance et résolution des incidents techniques.</li>
-          </ul>
-        </li>
-        <li>
-          <p class="entry__title">Bac technologique STI2D, Lycée Jean-Perrin</p>
-          <p class="entry__date">2019</p>
-        </li>
-        <li>
-          <p class="entry__title">Certifications : Google IT Support (Coursera) · Cisco NetAcad IT Essentials · CompTIA A+ (en préparation)</p>
-        </li>
-      </ol>
-    </section>
-
-    <div class="split">
-      <section aria-labelledby="cv-soft">
-        <h2 id="cv-soft">Savoir-être</h2>
-        <ul class="cols cols--plain" role="list">
-          <li>Adaptabilité / Autonomie</li>
-          <li>Relation client</li>
-          <li>Sens de l'organisation et fiabilité</li>
-          <li>Communication technique</li>
-        </ul>
-      </section>
-      <section aria-labelledby="cv-langs">
-        <h2 id="cv-langs">Langues</h2>
-        <ul class="cols cols--plain" role="list">
-          <li>Français (maternel)</li>
-          <li>Anglais (courant)</li>
-          <li>Japonais (N2)</li>
-        </ul>
-      </section>
-    </div>
-  </main>
-</body>
-</html>
+<nav><a href="./">Retour au CV en ligne</a><a href="enzo-bouarab-cv.pdf" download>Télécharger le PDF</a></nav>
+<main>
+<header class="tete"><div><h1>Enzo<br>Bouarab</h1><p>Développeur web,<br>technicien systèmes et réseaux</p></div><svg viewBox="0 0 220 116" aria-hidden="true"><path d="M34.9 25.0L103.3 14.7M109.2 18.9L115.0 49.4M120.8 55.2L167.6 63.4M174.5 68.8L187.5 100.5" fill="none" stroke="#fff" stroke-opacity=".55" stroke-width=".7"/><circle cx="30.0" cy="25.8" r="2.1" fill="#fff"/><text x="23.0" y="20.8" text-anchor="end">2019 Bac</text><circle cx="108.2" cy="14.0" r="2.1" fill="#fff"/><text x="115.2" y="15.0" text-anchor="start">2022 MSGEAR</text><circle cx="115.9" cy="54.4" r="2.1" fill="#fff"/><text x="108.9" y="63.4" text-anchor="end">2026 MODE 83</text><circle cx="172.5" cy="64.2" r="2.1" fill="#fff"/><text x="179.5" y="61.2" text-anchor="start">2026 XEFI</text><circle cx="189.4" cy="105.1" r="2.1" fill="#fff"/><text x="182.4" y="111.1" text-anchor="end">2026 Web</text></svg></header>
+<div class="corps">
+<aside><img src="images/portrait.webp" width="360" height="360" alt="Enzo Bouarab">
+<section><h2>Contact</h2><ul><li><a href="tel:+33743555679">07 43 55 56 79</a></li><li><a href="mailto:Bouarab.Enzo@proton.me">Bouarab.Enzo@proton.me</a></li><li><a href="https://kikenzozo.github.io/CV/">kikenzozo.github.io/CV</a></li><li>Saint-Maximin-la-Sainte-Baume</li><li>Permis B</li></ul></section>
+<section><h2>Langues</h2><ul><li>Français, maternel</li><li>Anglais, courant</li><li>Japonais, niveau N2</li></ul></section>
+<section><h2>Certifications</h2><ul><li>Google IT Support (Coursera)</li><li>Cisco NetAcad, IT Essentials</li><li>CompTIA A+, en préparation</li></ul></section></aside>
+<div class="droite">
+<section><h2>Profil</h2><p>En fin de formation TSSR, après un stage de huit semaines chez XEFI Aubagne. Je crée aussi des sites web pour les artisans et les commerces. Disponible fin décembre 2026 pour un poste en région PACA.</p></section>
+<section><h2>Parcours</h2>
+<div class="etape"><time>Déc. 2026</time><div><h3>Développeur web indépendant, Var</h3><p>Sites pour les artisans et les commerces, en ligne en 3 jours.</p></div></div>
+<div class="etape"><time>2026</time><div><h3>Stage technicien systèmes et réseaux, XEFI Aubagne</h3><p>Du 31 août au 23 octobre, chez un prestataire de services informatiques pour les entreprises.</p></div></div>
+<div class="etape"><time>2026</time><div><h3>Titre professionnel TSSR, MODE 83, Draguignan</h3><p>Technicien supérieur systèmes et réseaux, niveau 5 (bac+2). Fin de formation en décembre 2026.</p></div></div>
+<div class="etape"><time>2022 à 2023</time><div><h3>Employé polyvalent, MSGEAR</h3><p>Entreprise du sport automobile.</p></div></div>
+<div class="etape"><time>2019</time><div><h3>Bac technologique STI2D, Lycée Jean-Perrin</h3></div></div></section>
+<section><h2>Compétences</h2><dl><div><dt>Web</dt><dd>HTML, CSS, JavaScript, WebGL, hébergement, nom de domaine</dd></div><div><dt>Systèmes</dt><dd>Windows Server, Linux, Active Directory, déploiement de postes, machines virtuelles, PowerShell, Bash</dd></div><div><dt>Réseaux</dt><dd>LAN, WAN, VLAN, TCP/IP, DNS, DHCP, SMTP, VPN, Wi-Fi d'entreprise</dd></div><div><dt>Support</dt><dd>Résolution d'incidents, maintenance, respect des procédures</dd></div><div><dt>Équipe</dt><dd>Encadrement, relation client, organisation</dd></div></dl></section>
+</div></div></main></body></html>

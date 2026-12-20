@@ -1,11 +1,11 @@
 {
-  "name": "Enzo Bouarab — Portfolio TSSR",
+  "name": "Enzo Bouarab — CV",
   "short_name": "Enzo B.",
   "lang": "fr",
   "start_url": "./",
   "display": "standalone",
-  "background_color": "#050a1c",
-  "theme_color": "#050a1c",
+  "background_color": "#14202f",
+  "theme_color": "#14202f",
   "icons": [
     { "src": "images/favicon-192x192.png", "sizes": "192x192", "type": "image/png" },
     { "src": "images/favicon-512x512.png", "sizes": "512x512", "type": "image/png" },
